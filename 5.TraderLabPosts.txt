@@ -1,0 +1,926 @@
+07-05-2009, 01:49 PM 
+---------------------
+Volume leads Price. Always. And without exception.
+
+In order to comprehend how the above statement (both in concept and in practice) represents a true and accurate assessment of market dynamics, a trader needs to understand the basic structure of all markets and how such markets operate. Since all markets represent a fractal nature, it turns out, Mandelbrot had it right all along. By correctly and thoroughly applying a framework, in an effort to ‘see’ the various fractals operating on a market, a trader can begin to see the Price / Volume Relationship at work – all day, every day.
+
+Succinctly, unless and until the components of one fractal reach completion, the next slower fractal cannot begin. It trading terms, unless and until the Volume Cycle Sequences reach completion, the current Price Trend cannot end.
+
+In general terms: if Volume is increasing, then the Price Trend is continuing.
+
+Such is the essence of the Price / Volume Relationship.
+
+Much debate has ensued over the years with respect to whether or not Volume represents helpful and / or useful information with respect to understanding Price change. In addition, those individuals who do find value in Volume analysis have long argued their viewpoint for the best methodology for divining the information from Volume itself. For those interested in continuing such discussions, I recommend reviewing the plethora of threads already in existence as I have no plans to engage in yet another long drawn out Lincoln-Douglas, Presidential or Academic style debate.
+
+Rather than create yet another environment for posting opinions or sowing the seeds for epic battles over dogmatic philosophies, my goal here is to provide a framework, for anyone with an interest, to learn how to learn to ‘see’ the Price / Volume Relationship at work as shown through the fractal nature of all markets. In other words, this thread isn’t about me teaching people to trade, ‘calling’ trades or seeking converts to a new religious cult. This thread is about the individual trader developing the skills needed, and the knowledge required, to learn to trade based on what the market says, instead of what the trader believes (or I post).
+
+So, what can one expect from this thread?
+
+Over the next few posts, I plan to detail the fundamental building blocks used in order for a trader to thoroughly, correctly and consistently annotate a chart across three separate trading fractals. By learning to see the visual cues provided by Price and Volume (Trend Lines and Gaussians), a trader can develop the ability to see the Price / Volume Relationship at work. I expect a number of questions with respect to the need for me providing clarification on a number of posts moving forward. Everyone should feel free to post as frequently as necessary in order to completely comprehend the various aspects of The Price Volume Relationship as presented. I encourage active participation from those attempting to learn.
+
+In addition, everyone can expect to see plenty of information which flies in the face of conventional wisdom and long held belief systems. Contradicting conventional orthodoxy and religious dogma, when it comes to individual trader beliefs, often creates an almost visceral response from those who feel (for some unknown reason) threatened by the mere discussion of alternative viewpoints than exposed in the mainstream literature. Again, I have no desire to debate the validity of that which I use to trade on a daily basis. Anyone who feels they ‘know best’ or simply considers the information already presented devoid of value, should stop reading immediately.
+
+To reiterate, this thread will not teach you to trade. If you are looking for a canned set of rules for entry and exit, look elsewhere. However, this thread will teach you to learn how to teach yourself to trade using the only tools you’ll ever need – a chart and your own brain.
+
+Lastly, the market speaks on every single bar delivering its signals to the trader in a timely fashion – and well in advance of the next trend. It turns out; one need not know how long a particular trend will last. One only need know the signals for when a particular trend has come to an end. As all trends overlap, where one trend ends, the next trend begins.
+
+The basic principles involved in learning The Price / Volume Relationship require no more than a few paragraphs to 
+
+07-05-2009, 01:50 PM 
+---------------------- 
+Monitor, Analyze, Decide, Act. This four part paradigm represents the process by which individuals choose to enter into a trade. We will spend the vast majority of the time focusing on, and learning to, properly Monitor the market in an effort to thoroughly, completely and correctly annotate a chart. Although The Price / Volume Relationship operates across every trading instrument, for the purposes of this discussion, we will use the S & P 500 E-mini futures contract (commonly referred to as ‘The ES’). Please use a Five minute ‘Bar (OHLC) Chart’ (set for RTH [9:30 AM to 16:15 Eastern]) - only showing Price and Volume – you’ll require nothing else.
+
+07-05-2009, 01:52 PM 
+---------------------
+Some Vocabulary which might come up from time to time …
+
+LTR – Left to Right
+RTL – Right to Left
+LTL – Left Trend Line
+RTL – Right Trend Line
+BO – Break Out of a Trend
+FTP – Flat Top Pennant
+FBP – Flat Bottom Pennant
+Sym – Symmetrical Pennant
+Fractal – a geometric pattern that is repeated at every scale
+VE – Volatility Expansion – ‘pushing out’ of the Left Trend Line
+
+https://web.archive.org/web/20181014014024/http://www.traderslaboratory.com/forums/uploads/monthly_2009_07/TrendLines.jpg.b64fdd70c0b4e52a6cbe5db36e8bf97e.jpg
+
+07-05-2009, 01:55 PM
+------------------------
+Trend Lines
+
+Accurately drawn trend lines in a chart Price Pane represent ‘containers’ of trend on the three trading fractals. We represent the fastest trading fractal using skinny lines (described as ‘tapes’) which, in turn, build the next slower fractal (represented by ‘medium’ weight lines) – known as a Traverse. These Medium fast trends (Traverses) build the slowest fractal (thick line weight) known as a ‘channel.’
+
+https://web.archive.org/web/20180727103346im_/http://www.traderslaboratory.com/forums/uploads/monthly_2009_07/threefractals.jpg.a1fe0526ece3b02b22707d5ea11f9afb.jpg
+
+--
+Attached, please find ten scenarios which cover the number of two bar (or more) formations (the smallest tape) possible as formed by the market. The market creates each trend (skinny, medium and thick [or fast, medium and slow, if you prefer]) by forming a Point One, Point Two, Point Three trend between the Right and Left Trend Lines.
+
+https://web.archive.org/web/20180727103346im_/http://www.traderslaboratory.com/forums/uploads/monthly_2009_07/tentapes.jpg.86165e983aa91088616efcc5ce643b89.jpg
+
+--
+Gaussians
+
+The Volume Sequences (represented by Dominant and Non-Dominant Gaussian Formation) when matched with the above drawn trend lines for each trading fractal create the B2B 2R 2B (uptrend) cycle, as well as, the R2R 2B 2R (downtrend) cycle. Increasing Volume in the direction of the current trend represents dominant Volume. We represent such phenomenon with an increasing Gaussian line in our Volume Pane with the goal of syncing our trend lines with our Gaussian lines of equal weight See Attached.
+
+https://web.archive.org/web/20180727103346im_/http://www.traderslaboratory.com/forums/uploads/monthly_2009_07/B2B.jpg.dbfdbae28042855dd7e3b30a17723b47.jpg
+https://web.archive.org/web/20180727103346im_/http://www.traderslaboratory.com/forums/uploads/monthly_2009_07/VolSequence.jpg.6598511121fd618220c962a1529f17af.jpg
+
+--
+Steer and Focus
+
+While additional tool sets allowing for finer and finer granularity can be used in an effort to perform the M-A-D-A Process Intra-Bar, for the purposes of this discussion, one only need annotate at the end (or close) of a ES 5 minute Bar. Feel free to practice on static (EOD) if need be, but ultimately, the goal needs to be real time annotations which alert the trader to what must come next in terms of Volume Sequences. Remember, much more information exists in a Price Chart than what most people readily notice. Through the process of differentiation a trader can learn to see that which they have missed (and what many claim doesn’t even exist).
+
+--
+The Journey Begins
+
+What sequences the market requires completing today often continues over from the previous day. As such, placing ‘carryover’ tapes, traverses and channels from the previous trading day alerts the trader as to which sequences the market still needs to produce / complete. Since these Volume Sequences continuously move from one day to the next (as well as throughout an entire trading day), for all intents and purposes, ‘gaps’ do not exist. Sure, anyone can plainly see Price gap one direction or another, but in terms of Volume Sequences markets represent a continuous stream of information. In order to create the proper visual ‘scene’ for viewing the Volume Sequences, simply mentally (or use software which automatically adjusts the market for you) slide the Opening (current day) Price up to the previous trading day closing Price (16:15 Eastern Time). While some might consider my comments on gaps utter heresy, logically, one can show many examples of trends which continue from one day to the next (Wednesday to Thursday last representing one such example). In addition, one can, quite frequently see the market begin the first part of the day heading off in one direction, only to reverse course and spend the rest of the day heading in another (See Wednesday morning until 10:35 Eastern Time for a recent example). Again, unless and until the Volume Sequences complete, the current trend cannot end, nor can the next trend begin. Therefore, if trends have the ability cross a multi-day boundary, logically, the sequences of the Price / Volume relationship must also have the ability to continue across the EOD. This ability of the Price / Volume Relationship to extend beyond close of business renders gaps unimportant and irrelevant. As such, they do not exist. To reiterate, with respect to ‘gaps’ in Price, I realize a number of trading methodologies exist, and a significant number of authors have written books describing, the exact opposite of what I have written here. We are not discussing those methodologies here. I am not saying one cannot develop probability based methodologies which can produce profit (hell, I used to trade an ‘opening gap’ strategy years ago). What I am saying is, for the purposes of ‘seeing’ the Price / Volume Relationship at work, gaps (and any probabilistic methodologies associated with them) serve no purpose and play no role in how one views the ‘right’ side of the market.
+
+Finally, when a trader begins the process of learning to differentiate that which they believe exists from that which actually does exist operating under the ‘correct’ mental state augments the learning process. In other words, ‘learning to learn’ begins with observing the market (almost in a scientific sense) in order to see that which exists, rather than, in an effort to prove or disprove pre-conceived notions. I do not expect anyone to blindly follow along, nor to I demand any great ‘leap of faith’ in order to participate. I’ve simply shown you how and where to go and look. Whether or not one chooses to actually go and see for themselves, remains a matter of individual choice.
+
+Should any of the above posted information seem unclear, or if anyone requires additional clarification, please do not hesitate to let me know.
+
+More to come as we move forward, and Good Trading to you all.
+
+--
+Q:So price and volume move in sync, as you have illustrated, with price and volume peaking at the the same moment. No argument with that. How do get from this to "volume leads price".
+A:Unless and until the Volume Sequences complete on each and every fractal then (and only then) can the Price trend change.
+
+1. Sequences Complete.
+2. The market provides a signal for change.
+3. The trend changes direction.
+4. The process repeats - this time in a different direction.
+
+Volume leads Price. Always.
+
+
+--
+Q:And price continues in a straight line while these "volume sequences" complete?
+I don't recall mentioning anything about Price moving in a 'straight line.'
+
+A:Price continues within the trend unless (and until) the Volume Sequences complete.
+
+Q:I'm questioning your terminology here.
+A:Always a good idea to understand the vocabulary words before moving forward.
+
+Q:You've not shown any volume sequence that isn't coloured by price
+A:Perhaps, viewing Volume Bar coloration through the lense of Price bar Open and Close isn't the path you should be taking.
+
+Q:For me that's a price and volume sequence.
+A:Default settings on charting software do not necessarily provide the best view of all the information the market conveys.
+
+Q:Do you understand what I am saying?
+A:I think so. It appears as if you 'see' these Volume 'colors' as a function of Price (however one's software chooses to color the individual bars). If using 'color' causes a roadblock for you, another set of vocabulary words also provides sufficient direction. In the attached, substitute 'deceleration / acceleration & deceleration / acceleration' for 'B2B 2R 2B' or 'R2R 2B 2R' in the Volume panes.
+
+The vocabulary words used to describe the Volume Sequences do not play as important a role as the sequences themselves.
+
+Some have even described the sequences as "hiking up and down mountains."
+
+07-06-2009
+--------------
+We begin the process of learning to annotate tapes (skinny lines) onto a chart simply by applying the template shown in the 'ten tapes' attachment posted earlier in the thread. As the focus is about learning to contain Price at the fastest trading fractal (and since the focus, at this point, is to develop the skills required to annotate correctly and consistantly) No need to focus on volume at this time. Simply, go along - bar by bar - in an effort to place tapes across the entire trading day. No need to build traverses or channels at this point. For now, just focus on tapes. Since the market was kind enough to provide at least one example of every type of tape, we have all the possible combinations of two bars shown in one trading day. For practice, Do the entire day.
+
+--
+For those interested in Volume compared to Volatility, please see the attached results. Anyone interested in replicating these results can do so in the following fashion:
+
+Take 20 days of ES 5 minute data using Volume and Volatility (around 1600 bars). Sort the data from highest to lowest (by Volume) - in descending order. Now break the data into deciles. Extreme represents the highest decile with VDU (Very Dry Up) representing the lowest decile (or lowest 10% of all Volume Bars). Fast, Medium, Slow and DU (Dry Up) each have 2 deciles as shown on the attached. Record the Volatilty levels for each decile and the number of bars at each Volatility level within each decile.
+
+As one can see on the chart, as Volume increases (from bottom left to top left) the individual bell curves for each decile shift to the right (increasing Volatility).
+
+- Spydertrader
+
+
+07-07-2009
+-----------
+We begin the process of learning to annotate tapes (skinny lines) onto a chart simply by applying the template shown in the 'ten tapes' attachment posted earlier in the thread. As the focus is about learning to contain Price at the fastest trading fractal (and since the focus, at this point, is to develop the skills required to annotate correctly and consistantly) No need to focus on volume at this time. Simply, go along - bar by bar - in an effort to place tapes across the entire trading day. No need to build traverses or channels at this point. For now, just focus on tapes. Since the market was kind enough to provide at least one example of every type of tape, we have all the possible combinations of two bars shown in one trading day. For practice, Do the entire day.
+
+https://web.archive.org/web/20180727103346im_/http://www.traderslaboratory.com/forums/uploads/monthly_2009_07/tapedrill.jpg.ffa268d9cf4c53780aa476faeb4cd239.jpg
+
+07-11-2009
+----------
+We define Tapes, Traverses and Channels by each having certain characteristics which represent various geometric shapes. Unfortuantely, many people attempt to compare and contrast based on a visual derived from the Price Pane. Such a paradigm, quite frequently, creates opportunity for error. I recommend the lower portion of your chart in order to determine whether or not one has a Tape, Traverse or Channel.
+
+By adding the correct Gaussian Formations within the Volume Pane, a trader can know when the market has reached Point Two of the particular trend, Point Three of the particular trend, as well as, the Point in time where the current trend fails - and the next trend begins.
+
+
+07-13-2009
+----------
+Q:So how do we define laterals then? Dominant and non-dominant?
+A:let's assume someone decided to define the two groups of Laterals by using Bar 1 'color' (Bar 1 as 'Up' or 'Down' based on the color of the Price Bar). Easily, one could place all seven laterals into one of two groups - using such a defintion. However (as we all know), the Price / Volume Relationship operates with respect to a neutral bias, and as as result, 'Up' or 'Down' does not represent a correct orientation.
+
+So, the trader learns 'Up' / 'Down' doesn't 'work' with resepct to differentiation, and a such, also learns the market requires another (more accurate) defintion.
+
+You've chosen to define the Laterals as either dominant or non-dominant.
+
+All that now remains is for you to check with the market in an effort to see whether or not such defintiions accurately represent all seven laterals on this specific day, as well as, on any other day.
+
+07-14-2009
+----------
+Q:Your "More" pic validates what has been said above except for the first Lateral which is not extended to include the termination pair. Is this a clerical oversight or is it a decision to group the second bar of the terminating pair with the next bar to form a pennant?
+A:Your post accurately describes the Lateral Formations as presented in this thread. The lateral formation continues until terminated with two closes outside the Lateral boundaries (created from the High / Low of Bar 1) - except where the 'two closes' form a 'flaw.' In such a case, we require a 'third' close outside the lateral boundary in order to have reached 'termination' of the previous lateral.
+
+I did not extend the lateral boundary ending the First Lateral (in the 'more' example) simply to prevent the annotation from 'covering' the next two bar closes (precipitated by the need to 'squish' the chart due to the day's extended range). I wanted everyone to have the ability to see the two closes, rather than, have them somewhat obscured by the Lateral Annotation.
+
+07-18-2009
+-----------
+The path to determing what something is or is not resides in the Volume Pane.
+
+A number of traders have fallen into a very bad habit over the years. They watch the Price Pane of their chart, rather than, spend the bulk of their time focusing on Volume. Let's face it. Price is a lot more fun to watch - especially if Price rockets off in the direction you entered the trade.
+
+Traders do this because they all want to see "how they are doing" in a trade. Enter short, and as long as the market keeps making lower lows you are making some very nice coin. After all, making money is the goal, right?
+
+Well, no. It really isn't.
+
+Sure. We all enjoy banking profits. However, 'Making Money' represents a consequence of the learning process - not the goal.
+
+Learning to see when the sequences of Price and Volume have reached completion across all fractals, learning to correctly and consistantly understand the fractal nature of the market, learning to stay on the right side of the market for one's specific trading fractal - these all represent goals.
+
+Learn these things and the result of doing so is profits.
+
+ 
+
+In other words, the 'mental image' everyone needs to develop, with respect to a tape, traverse or channel, comes not from the Price Pane, but instead resides in the Volume Pane.
+
+07-25-2009
+----------
+Drawing tapes to translating bars should rarely cause anyone difficulty. After all, connecting higher lows and higher highs (or lower highs and lower lows) represents the easiest of all tapes to draw. However, the majority of our trading day contains bars which do not show translation. We've already discussed some of these examples (Stitch & Lateral Formations), but what about the other internals?
+
+Perhaps, a bit of differentiation with respect to Pennants can provide some clarity. The quickest bit of differentiation results from what type of Pennant the market has created.
+
+Flat Top Pennant (FTP)
+
+Flat Bottom Pennant (FBP)
+
+Symmetrical Pennant (Sym)
+
+What else might differentiate these three - from each other and from the rest of the market?
+
+Grab a clean copy of Friday's 5 minute ES chart, and begin to look for subtle differences - again, between the three examples and between all three examples and the rest of the market day.
+
+I'll start you off with one ...
+
+Two of the three Pennants already have a 'built in' way to draw a trend line. The third example requires another bar in order to determine which trend line presents a correct view of the market.
+
+Group the various differences together in order to form a consistant view (based on context), and apply that view onto all congruent contexts.
+
+Take some time to focus on what develops after the market creates these pennants
+
+
+07-30-2009
+----------
+Q:I am confident that both dominant and non-dominant laterals exist.
+A:If I understand your post correctly ....
+After careful, thorough and purposeful obervation (Monitor), you notice subtle differences between two different types of laterals (Analysis) determining a dominant and non-dominant correlation exists (Decision) which results in holding one's current position (Action).
+Hmmm. Doesn't appear at all you need me to shed any light on anything.
+
+07-31-2009
+----------
+Q:Is there something I need to alter to understand the correct procedure please?
+A:1. In the Volume Pane, you'll need three fractals, not just two.
+2. In the Price Pane, your trend lines do not show a consistant application of the fractal nature of the market
+ 
+08-15-2009
+-----------
+Q:Can a Lateral Formation be terminated by an IBGS on Increasing Volume, but Close is only one tick higher than Open?
+A:We describe a specific Price Bar as an 'I.B.G.S' (Intra-Bar Gaussian Shift) if said Price Bar takes on certain characterisitics (a 'lower low' than the previous Price Bar with the current Price Bar having a close above the current bar open or a 'higher high' than the previous Price Bar with the current Price Bar having a close below the current bar open). No need to focus on "how many tics" seperate the open from the close. At one time, we described the the "one tic IBGS" as an 'If1' bar (back when the discussions focused on Intra-Bar Trading). Since a beginning trader executes all actions at the end of a bar, such distinctions for "how many tics seperate the open from the close" of a particular type of I.B.G.S. Bar, no longer apply.
+
+As to whether or not an I.B.G.S. on increasing Volume does or does not terminate a lateral, you should annotate your chart both ways. One where the lateral ends, and the other, where it does not end, but continues onward. In each case, the market must then provide the next set of sequences. Does it?
+
+In such a fashion can everyone arrive at the correct answer as provided by the market itself.
+
+Note: I.B.G.S. usually referst to reversal bars in which there is either a B2B or R2R shift within that bar.
+
+Q:Can Bar 24 which breaks a Formation (in this specific case, a SYM Formation; and in general, all types of Pennant Formation) become point 3 and termination of orange trendline (assumed Traverse) without confirmation from the following bar (including neutral bars like Spike and Doji) 0n Increasing Volume?
+A:Romanus and PointOne held a very productive discussion not too long ago. Within that exchange, one can learn what sequence of events must develop at each 'Point' (1, 2 or 3). In other words, something must happen on one fractal in order to form the 'Point' (1, 2, or 3) of the next slower fractal above it.
+
+Armed with this knowledge, a trader should then be able to know the answer to your question. Did such a thing develop at the point in time (Bar 24) indicated? If not, then you know the answer to your question. If what the market requires did develop, then you also have an answer to your question.
+
+What is more, you can flat out take a random guess at the answer to your question. Based on that 'flat out random guess', the market needs to provide the next domino in the sequence. Did the market do so? If the market failed to provide the next domino required of the sequences, then your 'flat out random as hell guess' cannot possibly be correct.
+
+If a trader finds themself arriving at an incorrect answer, then take another guess, and test again the validity of the new answer. Once one locates the correct answer, then all that remains is learning to correctly apply that answer to the same scenario moving forward.
+
+For your specific question, you have already provided two possible answers. Allow me to add a possible third answer. One, the other or neither can be correct. Both (of your possible answers) cannot be correct.
+
+Certainly, you know what to expect next if the market says you have a Traverse, a tape or a channel annotated on your chart. Did what must come next develop (for each) or did it not?
+
+09-08-2009
+-----------
+Q:The trouble with this is that volume also seems to be interpreted on the basis of channels. So we see increasing volume gaussians drawn while the volume bars are actually decreasing, and vice versa. Establishing the correct context seems a matter of judgment rather than rules.
+
+A:The market (any market) exists as a result of a fundamental set of priciples. These priciples do not require interpretation of any kind. By creating chart boundaries in an effort to contain various trends which correspond to several levels of line thickness, a trader has the ability to monitor the market in an effort to note the exact point in time where / when one set of events has ended and the next set of events has commenced. This order of events exists irrespective of line thickness, fractal or time frame.
+
+While I clearly understand why some have difficulty in observing the phenomena described in the previous paragraph, cnms2 provides some excellent advice as to a few of the reasons for traders experiencing difficulty. Moreover, cnms2's post (which preceded yours in time) appears to accurately have anticipated your statement / observation / conclusion prior to its posting and provided you with a method for adjusting your current (and incorrect) viewpoint with respect to judgement vs rules. In short, cnms2's post directly applies to you (along with many others, no doubt.
+
+In the past, I have frequently provided direct answers to specific questions. However, more often than not, many felt my answers cryptic, murky, ambiguous or (worse yet) unresponsive. In order to remove any possible orientation to personality (rather than, people doing as they should and orient to facts) I have in this thread attempted to illustrate a process by which a trader can learn everything required to see that which exists and thereby differentiate that which does exist, from that which does not.
+
+Unfortuantely, some still insist on a personality orientation.
+
+However, for you specifically (and anyone else following along in general), you continue to miss a major component of Monitoring. Now, this doesn't make you a bad person, and questioning whether not the fundamental priciples I have described actually do exist, represents a very healthy excercise. But the time has come for you do determine why you have arrived at this specific conclusion of yours, and in determining the 'why' of the question, you'll no doubt, understand where (and how) your thinking went off the reservation causing you to reach an improper (one not supported by facts) conclusion.
+
+Remember, just because something seems to be a certain way, does not mean that the something is a certain way
+
+10-11-2009
+----------
+Q:Is anybody making money using this methodology?
+A:Oh, O.K. I guess since you are 'just wondering' about things, we should all come clean. You see, over the last five years, I've spent countless hours, building a worldwide conspiracy of individuals who have nothing better to do than invent incredibly unbelievable stories of amazing trading prowess. By last count, we have men and women stationed near the Black Sea and within the former Soviet Union, in and around financial centers throughout London, New York and Kuwait, across Australia and New Zealand and spanning many of the countries in Southeast Asia, in addition to having numerous agents embedded throughout Europe and across The United States. In short, any continent not completely covered in ice, and we have someone there spending their entire day posting on web sites for the sheer enjoyment of 'tricking people' into believing annotating 'pretty lines' on a Price and Volume Pane actually mean something. This vast, global conspiracy of individuals spends nights, weekends and every market day looking for unsuspecting neophytes of the trading world in an effort to recruit new members into 'the cult.'
+
+Strangely enough, the above fictitious scenario represents a far more believable environment to most people who represent the 'just wondering' crowd than when I say (factually), "I sat with a gentleman 2 weeks ago who captured $22,000 USD in 5 days, and he considered that amount a bad week due to the low volatility of the market."
+
+Some of the people you've 'disagreed' with in this thread already make nice coin. They just don't feel the need to prove it to you - or anyone else. Interestingly, most of the 'just wondering' crowd often mistakes the 'refusal to post proof' choice as 'failure to profit' rather than 'failure to care whether or not people believe they can profit.'
+
+It's a binary choice world. Pick which scenario appears most plausable to you and let the rest of the world make their own choices as well.
+
+I have always remained quite comforatable knowing a significant number of people who post on web sites believe my posts lack value. Hell, some have even suggested I am completely full of shit.
+
+I'm cool with all of that. You should be too.
+
+Q:What was the contract size that the trader was trading?
+A:Ten Contracts, so if you do the math, that comes to about 44 points for the week (or just a bit less than 9 points per trading day)
+
+Q:If you care to let others make a claim and let it go unsubstantiated ....
+A:I have the ability to determine continuation or change on any fractal annotated on my chart. I can trade using course level tools only (meaning just a 5 minute ES Chart), or I can bring 'finer level' tools into the equation (YM, Str - Squ, DOM and Tic Charts). I can 'jump' fractals, or choose not to do so maintaining fractal integrity across an entire day and / or multiple days, weeks, months or years.
+
+To you, each of the above represents an "unsubsubstantiated claim." To those who have seen me trade live, the above statements represent absolute fact. Were I to choose to attempt to alter your perception (from one viewpoint to another), you'd still not have the information required to do for yourself that which, for me, represents an activity no more complicated than taking water from a fountain.
+
+I have instead chosen to provide all the information ever required (contained within this very thread), so an individual who chooses to work purposefully, can, under their own power, learn to do that which I 'claim' can be done.
+
+As a result, I do not orient to an individuals 'belief system.' As such I can (quite easily) choose not to worry about 'proving' I can do what I 'claim.' I've left behind a roadmap. The vast majority of people choose to see the map as too complicated, or more than likely, never bother to look at the map in the first place.
+
+I'm quite content with such things. However the decision (to ignore or dismiss as valueless that which I have provided) must be owned by the individual making it.
+
+Believe my words have merit, or believe I am completely full of shit. I do not care which, nor do I have a stake in whichever choice the individual makes. All I ask is that people own their decisions. 
+
+Q:Not to be too nit-picky, but what you are calling "Gaussians" would probably be more appropriately call "Histograms". If you've read "The Black Swan", you would have a high sensitivity to the word Gaussian
+A:According to mikeytrader, both Ireland and myself refuse to read books. In fact, the only trading book (if you can call it that) I have ever read was Reminiscences of a Stock Operator. If the word, 'Gaussians' bothers you (or the author of, "The Black Swan") then I recommend you call the lines goats.
+
+Goat herders aren't much for picking nits, so I don't think they will care
+-
+Note: In September 2009 while on his way to Tucson, Spydertrader stopped at my residence. We discussed this methodology for hours. During this time, he mentioned to me that he will be trading with Jack in which he will be donating the proceeds to a local school or school district. Afterwards, Spyder stated that he was making all the trading decisions as Jack appeared to be confused or indecisive at all times. 
+
+12-22-2009
+----------
+As a follow up to our Las Vegas Meeting, I will (from time to time) post a drill (or a chart section) chosen specificaly for its ability to illuminate the current environment.
+
+Attached, please find a Differentiation Drill which focuses on Lateral Formations. At first glance, many will see these three examples (highlighted in blue) as exactly the same and without difference. Feel free to work within this thread, offline, in small groups, in large groups or all by your lonesome - whatever way you feel best suites your needs.
+
+1. Do not overcomplicate.
+
+2. Do not overcomplicate.
+
+3. Do not overcomplicate.
+
+4. Locate the subtle (or not so subtle) differences.
+
+5. Determine what (if any) information the market provides based on these differences.
+
+6. Note what the market provided next.
+
+7. In the future, when 'seeing' a repeat of one of these examples, compare the outcome.
+
+8. Note what (if anything) you learned from the process.
+
+9. Wash. Rinse. Repeat.
+
+10. Do not overcomplicate.
+
+The above drill focuses only those Lateral Formations Highlighted in Blue. Done properly, this drill will point out a few items many have overlooked.
+
+Good Trading to you all.
+
+Note: Unfortuantely, the image was not archived on Wayback Machine's website.
+
+Response #1:
+---
+Spyder Drill Differentiation:
+
+1st examine the object:
+Laterals without volume data I would say are equal - no bias.
+
+2nd examine the container:
+Lateral 1 part of a faster dominant tape. - bias higher
+Lateral 2 & 3 are in a traverse from the dominant channel - bias higher
+Third lateral is after a pt2 has been closed above the second lateral - bias higher
+
+3rd examine the context
+Time of day etc - no bias
+Up gap from previous day - bias higher 
+
+Response #2:
+---
+Response to Spyder's Drill on Lat Form Differentiation:
+
+1. Keeping it simple: the Lateral Formations are differentiated according to where they form with regard to the PV sequence.
+
+2. Differences:
+a. Lat #1: Bar #1 formed pt2. At bar #3 we had pt2 needing pt3.
+b. Lat #2: Formed after pt3 and completed the sequence.
+c. Lat #3: Bar #1 formed pt3 and we completed the L1 sequence.
+
+3. Information (what to anticipate):
+a. Lat #1: Anticipate a BO up to form a pt3 and complete the sequence.
+b. Lat #2: Consider the Lat as potential Signal for Change
+c. Lat #3: Potential SFC on L1 but would also have to complete the L2. Since we didn’t have a L2 pt3, we would anticipate that the Lat would provide the L2 pt3 (i.e. BO up).
+
+4. What Did Come Next:
+a. Lat #1: BO up.
+b. Lat #2: SFC occurred, taped ended, Lat contained pt1 of new tape.
+c. Lat #3: BO up providing L2 pt3.
+
+5. What I learned: I had been attempting to view Lateral Formations with regard to the first bar that forms them. I believe I now see them (but need more observation) more accurately (better differentiated) as a sideways (with subtle but key vertical pieces) component to sequence completion - more wholistic.
+
+Response #3:
+---
+Here is my stab at it. These are some questions I asked myself when looking at the chart. The answers (ramblings) are a reflection of my current level of understanding and hopefully don't confuse others.
+
+Q1: How could the laterals have been anticipated?
+lateral 1: Volume accelerated to the highest volume of the day creating a peak. A lateral should be anticipated. On top of that this occured at 4:00 pm and the next bars usually have a volume drop off which would further make one anticipate that there wouldn't be enough volume to continue translating.
+lateral 2: Pace jumped to extreme levels after volume drop from the market open. Anticipate a lateral as volume continues to drop off.
+lateral 3: Pace accelerated creating a wide ranging OB, but the bar closed inside the previous bar. Anticipate more lateral movement with volume continuing to drop off.
+
+Q2: Where are we in the tape/traverse sequence?
+lateral 1: This is the third tape of the traverse (after pt. 3). The lateral is entered as we search for pt. 2 of the tape. This tape is later accelerated after pt. 3.
+lateral 2: The original traverse is VEed. This lateral is part of the non-dominant tape that occurs after the VE. An accelerated traverse is being created. The lateral is entered after the pt. 3 of the tape.
+lateral 3: This lateral ocurrs on the third tape of the accelerated traverse. The lateral is entered as we search for pt. 3 of the tape.
+
+Q3: Can tape level change occur within the lateral?
+lateral 1: No. We haven't reached the tape pt. 3 yet.
+lateral 2: Yes. The tape pt. 3 has already been reached.
+lateral 3: No. We are still moving laterally, looking for a return to dominance to confirm a tape pt. 3.
+
+Q4: Is this a dominant or non-dominant lateral?
+At my present level of understanding, I see non-dominant laterals as ones that create pt. 2 to pt. 3 movement. I see dominant laterals as ones that create pt. 1 to pt. 2 movement or post pt. 3 movement.. Hopefully this terminology doesn't contradict the working definition layed out in this thread and what was presented in Vegas.
+
+lateral 1: The first bar made a HH in the dominant tape direction. However, it did it on volume that peaked with an acceleration of the gaussian slope. Therefore, I view this lateral as beginning with a signal for change on the sub-fractal level which creates pt. 2 on the tape level. I view this as a non-dominant lateral which creates pt. 2 to pt. 3 movement. Anticipate a BO up and into the trend post tape pt. 3.
+lateral 2: The first bar made a LL in the dominant tape direction post tape pt. 3. I view this as a dominant lateral that can have a tape level signal for change in it.
+lateral 3: The first bar was an OB on increasing volume. However, it closed back inside the previous bar. Price hadn't finished moving laterally. I view this as a non-dominant lateral that continues the tape level pt. 2 to pt. 3 movement. Anticipate a BO up and into the trend which creates a tape pt. 3.
+
+Q5: What does volume tell us inside each lateral?
+lateral 1: decreasing non-dominant volume, followed by increasing dominant volume that takes us out of lateral. This is what is anticipated. I assume that there is a complete non-observalbe (on the ES 5min.) sub-fractal r2r2b2r within the lateral that gives us the 2r of the tape volume sequence. I know the sub-fractal sequence has completed once there is a return to dominant volume within the lateral.
+lateral 2: The 1st bar was followed by decreasing non-dom volume. The fourth bar was a return to dominant red volume. However, the bar FBOed the EH signalling change within the lateral. I view this as the accelerated tape r2r2b2r completing in the lateral. Next, increasing red turned to increasing black (change in dominance) and the accelerated tape was BOed. Therefore, volume telegraphed a tape level change within the lateral.
+lateral 3: decreasing non-dominant volume followed by increasing dominant volume that takes us out of the lateral. The sub-fractal r2r2b2r though not observable, must have completed with the return to dominant black volume.
+
+Q6: What role do the VEs seen on the first bars play in the laterals?
+lateral 1: the sub-fractal trend VEed on the first bar of the lateral. The non-dominate and then dominate sub-fractal movement following the VE can be unobservable on the ES 5min.
+lateral 2: The down tape was VEed on the first bar of the lateral. I anticipate non-dominate then dominate movement. This accelerated tape movement completed with the EH FBO on increasing volume.
+lateral 3: N/A 
+
+
+
+
+01-15-2010
+-----------
+Q:Spyder, why do think those Laterals are of utmost importance? What is special about them? TIA.
+A:Your question provides an excellent example of the difference between transference and translation.
+
+For many months, I have attempted to impress upon everyone the significant importance of learning the process of differentiation - to learn how to learn to see the differences between that which actually exists, and that which people might simply believe exists. Developing a fully differentiated mind allows a trader to see the market from a standpoint of certainty. In other words, monitoring the market involves much more than placing lines on a chart. One must know why a certain line (or a line of a certain weight) exists at a certain point in time on a chart.
+
+Still, many people (even to this day) stop well short of reaching the point of certainty with respect to differentiating the market sequences and / or formations. Often, these same people 'think' or 'believe' they have arrived at a correct answer, rather than (as I have often advised) allowing the market itself provide the answers required.
+
+So, here we are at yet another drill (a drill designed to force the process of differentiation onto anyone up to the challenge). The rules were very simple: One cannot move forward, one cannot pass 'Go,' One cannot 'collect $200.00 Dollars,' one cannot even think about any other types of laterals until a trader correctly (and completely) differentiates The Lateral Formation Drill (and follow up). It's a very simple drill (please note, I did not say 'easy'). Look at the examples and the locate other examples (as time moves forward) in an effort to 'see' how the market operates in an effort to know what must come next with respect to the market's formation of any Lateral.
+
+Already the discussion has glean one very important characteristic: Each of these specific laterals start with a Sym Pennant. But, is this the only characteristic of these specific types of Laterals? Surely, something else must set them apart from all other things which appear similar. In other words, why (on my own chart) have I annotated yesterday's midday period (1-14-2010 @ 12:35) as an example of these specific types of Laterals, but at EOD (1-14-2010 @ 15:15) I have not?
+
+You see. I haven't placed a greater importance on these specific types of Laterals, as much as I am forcing people to learn the process of differentiation - correctly and completely - before moving forward. Already (within the recent posts), we have questions and concerns surrounding a whole range of sub-topics, rather than, focusing on the step by step process of learning to see that which the market has provided.
+
+1. What makes all the examples provided by The Lateral Formation Drill (and follow up) exactly the same (meaning different from all other types of Laterals).
+
+2. Once you have the above answer, then you can determine the differences between the examples provided in The Lateral Formation Drill (and follow up). It is these subtle differences (when combined with Context and Order of Events) that provide the correct annotation required for your chart.
+
+How does this relate to the differences between translation and transference?
+
+While attempting to transfer to everyone how to go about learning the process of differentation, some have translated my efforts into placing an 'importance' level upon certain types of laterals (or even onto other areas totally unintended). Now, this doesn't make anyone a bad person. It's simply human nature. How we perceive things is colored by our own mental filters derived from our individual life experiences. I've done it many times myself.
+
+The point of all this?
+
+Always endeavor to understand the intended meaning of the information being conveyed. In such a fashion, you'll forever ensure you continue to head in the right direction.
+
+Q:In other words if you only showed the first and the last bar of the lateral would that still be enough information?
+A:No. Doing so omits Context and Order of Events - equally important as differentiating 'the thing' in order for differentiation to produce the correct chart annotations.
+
+Q:Could you tell us if you updated the rules for the termination of Lateral?
+A:I have always found it wise (when differentiating a certain 'thing') to first place one's focus upon the creation of the 'thing' before looking to see how a 'thing' might end.
+
+In other words, unless (and until) a trader has the ability to see the differences between the examples provided in The lateral Formation Drill (and follow up) and all other examples of Laterals provided by the market, nothing is gained by looking for how or when (or even why) a specific type of Lateral ends.
+
+The highlighted portions of The Lateral Formation Drill (and follow up) outline the locations of the individual examples (within the specific days in question) in an effort to make the examples easier to see (by avoiding 'overlap' of the examples). I did not intend the annotations to convey a location of Lateral Termination.
+
+01-26-2010
+-----------
+Q:Ezzy's lateral would be one that we knew would exit opposite from the direction from which it entered (entered going up, exit going down) because it was a dominant lateral, the first bar of the lateral being on decreasing volume,and having "created with" the upper boundary of the lateral?
+
+A:The Lateral to which you refer did form in the dominant direction (Bar 1 of the Sym), it did form on decreasing Volume (again, bar 1 of the Sym and the black bar which formed an equal high with the Sym Bar 1 ) and it did form by a third bar creating an 'upper boundary' with Bar 1 of the Sym. However, these are not the only things known at the time. With respect to Order of Events you had a completed sequence (across a non-dominant segment of a larger trend). Context also played a role (although not important in this specific example. As a result of these three things, Price had to exit through the lower part of the specific lateral in question.
+
+The day's second example (beginning at 12:50) formed in the same fashion (with subtle Volume differences), but the Order of Events was different (again context played next to no role in this specific example as well). As such, the outcome was different.
+
+Q:"What are those 3 ways"?
+
+that the boundaries of a lateral have bars that "create with"
+
+1. the upper boundary.?
+
+[EDIT] 1a. or more correctly, a boundary in the dominant direction (dominant boundary)?
+
+2. the lower boundary?
+
+[EDIT] 2a. a boundary in the non dominant direction (non-dom boundary)?
+
+3. both the upper and lower boundaries?
+
+A:Great. Dominant Boundary, Non-Dominant Boundary and Both Dominant and Non-Dominant Boundaries.
+
+01-26-2010
+----------
+Q:Seven Examples (Final Step in Similarities Section).
+
+See attached.
+
+Which Laterals listed comply (meets with the test provided) with those examples which exist in The Lateral Formation Drill? Why or Why not?
+
+Note: Again, the image was not archived.
+
+Response #1:
+------------
+A:Do Comply:
+
+1.Starts with Sym and because it has a bar which creates a Lateral boundary with Bar 1 of the Sym.
+
+4.Starts with Sym and because it has a bar which creates a lateral boundary with Bar 1 of the Sym.
+
+6.Starts with Sym and because it has a bar which creates a lateral boundary with Bar 1 of the Sym.
+
+7.Starts with Sym and because it has a bar which creates a lateral boundary with Bar 1 of the Sym.
+
+Do Not Comply:
+
+2. A bar does not create a lateral boundary with Bar 1 of the Sym, prior to a bar that exceeds the lateral boundary
+
+3. Lateral starts with a FBP.
+
+5. A bar does not create a lateral boundary with Bar 1 of the Sym, prior to a bar that exceeds the lateral boundary
+
+Response #2:
+------------
+Answers for 7 Examples:
+
+A) Laterals 1,4,6 and 7 comply with those examples which exist in The Lateral Formation Drill.
+
+Reason: No bar penetrated upper or bottom boundary before boundary testing.
+
+B) Laterals 2 and 5 don't comply with those examples which exist in The Lateral Formation Drill.
+
+Reason: One bar penetrated upper or bottom boundary before boundary testing.
+
+C)Lateral 3 doesn't comply with those examples which exist in The formation Drill.
+
+Reason: The 2nd bar of the Lateral is FBP; it's not SYM.
+
+01-26-2010
+----------
+Three individuals have (thus far) posted the correct answers. Hopefully (by now) everyone can see how each of these correct answers form in the exact same fashion - irrespective of the number of bars contained within it the lateral itself. Now, that we can see the similarities (ensuring everyone is speaking about the same object moving forward), we can begin to learn to spot the subtle differences which indicate exactly what the market wants us to know.
+
+However, before we head down that road, I encourage everyone to review the thread beginning with this post until now.
+
+I think you'll find the results of your review quite enlightening.
+
+01-27-2010
+-----------
+Seriously, folks. This ain't that damn hard.
+
+Start with a Sym pennant. At some point in the future another Bar creates a Lateral boundary with Bar 1 of The Sym Pennant. Said Bar does this to the Dominant side of the formation, Non-dominant side or Both. No limit exists between Bar 1 of the Sym and the bar which creates the lateral boundary as long as no bar between the two exceeds the extremes of Bar 1 of the Sym.
+
+Now, you have a set of Laterals on which you can place your focus. Laterals which form in a different way, you can differentiate at another point in time. For now, act as if they do not exist.
+
+We now have a group of Laterals where we can easily differentiate.
+
+1. Bar 1 Direction - Dom vs Non-Dom
+2. 'Forming Bar' Lateral boundary - Dom vs Non-Dom Side
+3. Volume (all bars)
+
+If it helps, you might try sketching things out on paper in an effort to 'see' the various situations which develop. However, do yourself a favor and start with a Three Bar Formation before moving onto any other types. Doing so, you'll soon see how many of the possible permutations do not have any effect in the overall outcome.
+
+Once you can see the various situations, you then focus on Order of Events (noting any differences from one situation to another). For example, the lateral which formed today beginning with the 11:10 Bar began at a completely different point along the continuum than 'Ezzy's Lateral.'
+
+Lastly, everyone needs to spend some time focusing on context in an effort to understand the differences which exist here.
+
+The end result of all this is you'll know (each and every time) based on the current context, and the current Order of Events, and finally, the actual formation of the Lateral itself exactly what Gausian Annotation the market has indicated for your chart. As such, you'll know what must come next with respect to the specific action required of you (the trader) - hold or reverse (if already in the market) or enter or wait (if you are sidelined.
+
+Q:Just to clarify something, defining the boundaries of the lateral as Dom or Non-dom appears to be contingent on the order of events.
+A:Then name the differences anything you like. Up / Down, Left / Right, Goat / Hedgehog or whatever other binary pattern suits you. The vocabulary isn't nearly as important as recognizing a subtle difference in the object itself (at this point in time). For example, the first example of a Lateral (today), moved in the opposite direction of the previous bar (Note, how I did not use Dominant nor Non-Dominant here). Whereas, yesterday's examples formed in the same direction as the previous bar (to the actual lateral). Clearly, such a thing would represent a subtle difference.
+
+At some point in the future (once you do have a better handle on Order of Events), you can always change the vocabulary.
+
+01-28-2010
+----------
+Q:Can volume sequences overlap?
+A:If you logically think this through, you'll realize you already know the answer to this question.
+
+All trends overlap at the FTT (Point One). No Trends overlap at Point Two. Ocassionally, some trends overlap at Point Three (what Jack and Neoxx discused as "the golden triangle").
+
+What Volume Sequences cause Price to move from Point One to an FTT?
+
+What Volume sequences push Price from Point One to Point Two? To Point Three?
+
+Once one arrives at an FTT of a specific fractal, then the non-stationary window (for that specific fractal) has closed. As such, 'sequences' are not shared in the fashion your question specifies
+ 
+02-03-2010
+----------
+Q:Spyder, when trading with complete certainty does one still make use of wash trades?
+A:Sure.
+
+Errors happen from time to time - even to the most experienced in any field.
+
+For me, a wash trade results out of two possible scenarios. The first scenario involves an error created by myself, while the second develops as a result of market geometry.
+
+In the first example, I (for any number of reasons) experience a momentary break in concentration (a family member steps into my office, my phone rings in the middle of analysis, someone sends me an IM [email, text or posts a question to a web site] or I simply have grown impatient with a long trending day). As a result of my own lack of focus, I annotate a chart incorrectly using an improper line weight. A bar or two later, my brain begins to think, "Hey Wait a minute here. This [the market] isn't acting like it should. Something must be wrong." Such thoughts cause me to 're-check' my chart anotations in very rapid fashion. Normally, I locate my error in plenty of time to correct (witha reversal trade) my annotation error placing me back on the right side of the market (for my trading fractal) - even profiting a little bit extra than I had anticipated. Sometimes, too much time has passed (or the market has moved too swiftly) for me to change direction without experiencing a small loss (1 to 3 tics). Although not a regular occurance, errors do happen (I still make them now and then), but most of the time, one's 'experience' provides the warning bells necessary to correct the incorrect annotation without taking a big hit.
+
+The second area where an experienced individual would see a wash trade (or even a small loss) results out of how a particular trend might develop. See attached. Should a trader find themselves in a High Pace environment with a strong trend (in either direction), noticing a completion of The Order of Events, a trader might choose to reverse in an effort to remain on their trading fractal throughout the day. When this Non-Dominant Trend coincides with a 'Drop Off' in Pace (often seen during the middle of a market day), the Non-dominant trend can develop with very little (sometimes zero) slope. If the trader executed a Reversal Trade Short at an IBGS Type Bar, and after completing The Order of Events required of the Non-Dominant Trend one executed a Reversal trade Long at another IBGS Type Bar, the Geometry of the market itself (where the respective bars closed relative to one another) might create a wash trade (or sometimes, a small (1 to 3 tic) loss. When I experience such a market environment, I don't even concern myself with it. After all, had I chosen to use a Medium Tool (the YM) during my trading day, I would have entered the market (on both ends of the Non-Dominant Trend) prior to any 'overlap' in Price. Since the YM isn't part of our trading arsenal (at this time), I shrug the whole deal off.
+
+Considering the trader in question (you, me - anybody) would have already banked that nice run upwards (before attempting to trade the Non-Dominant Trend) what ya' gonna' do? Cry over a three tic loss after a 15 point profit? I don't think so. :haha:
+
+Knowing one always has the ability to wash out of any trade allows the trader to not focus on things beyond his / her control. We can no more control the slope of the trend than we can the weather. And while errors do happen (from time to time) - even to those of us with the most experience with The Price / Volume relationship (including myself), developing the ability to quickly recognize and repair improper, incorrect or erroneous annotations should be your goal - vs striving for 100% error free annotation
+
+02-26-2010
+-----------
+Q:How does one arrive at developing a rule set to deal with the specific context of "The Blue Thing"?
+A:Start by understanding what you know to represent a Lateral Formation. In this specific thread, we have discussed a process for differentiating one specific type of Lateral Formation. While a trader may not have reasoned through all possible outcomes of The Lateral Formation Drill (and Follow Up), the trader does know subtle differences, within this specific type of Lateral Formation, do exist. The process, for the trader, then becomes learning how these differences translate (based on Context and Order of Events) to chart annotations. As such, moving beyond The Lateral Formation Drill (and Follow Up) to other types of Lateral Formations (prior to reaching a fully differentiated mindset) does not provide clarity. In fact, doing so adds unneeded complexity. Therefore, unless and until one has a complete understanding of one specific type of Lateral Formation, I recommend focusing exclusively on that alone. Place no other examples of Laterals on your chart. You might find that these 'other types' of Lateral Formations bias your thinking, rather than, provide the clarity they were intended. In other words, take things one step at a time.
+
+03-04-2010
+-----------
+Q:Do you consider a reversal trade on FBO after a FTT as being a wash tade or do you deem such trades as something each trader does numerous times during RTH just as a part of a routine?
+A:Wash trades, for the beginner (or learning trader, if you will) represent an entirely different matter, than for the experienced trader. For someone attempting to learn the language of the market, Wash Trades build confidence. Knowing one has the ability to exit (at any time) at break even removes fear and anxiety from the trading decision making process.
+
+For the experienced trader, a Wash Trade simply results out of market Geometry. Annotation error (should it come into play) occurs with deminished frequency as one gains experience. For example, yesterday's (03-04-2009) midday Lateral Point Three Container provides a great example of the type of 'Market Geometry' which, even if the trader executed their trades appropriately (reverse long at the container start and reverse back short at the container end), depending on one's fill (and slippage), a trader might end up with a very small profit, a breakeven trade, or even, a small loss. Please note, in this specific example, the trader executed flawlessly, but the 'Market Geometry' (along with the midday drop in Volume) prevented the trader from obtaining any significant profit. Moments later, however, Volume returned, Pace Accelerated and the market provided increased profits per unit time.
+
+In this scenario, the experienced trader does not concern themselves over any Wash Trade 'gradient level' result. "Bummer! I lost a tic!" Isn't on the table here. The experienced trader simply knows "these things" (flat or extremely low slope) happen from time to time, and as long as they remain on the "right side" of the market, profits will flow into their account like water flows from a fountain.
+
+The beginning trader still needs to build such levels of confidence. As a result, practicing 'The Wash Trade Drill" builds this much needed confidence - over time. The results of practicing The Wash Trade Drill, not only tells the trader he (or she) has the ability to exit at breakeven during all types of markets, but more importantly, the results of The Wash Trade Drill, alert the trader to the fact that more work may need to be done, across a variety of areas. In other words, one does not simply randomly enter when performing The Wash Trade Drill. One enters appropriately, then makes every effort to exit at breakeven. In other words, taking a profit or a loss when performing The Wash Trade Drill is not the goal. Done correctly breaking even on each trade is ver difficult to do.
+
+With respect to how I view an FBO, my answer would depend entirely upon the specific context in question. I could view it as A. Screw-up. B. Benefit (additional profit) C. Jumped Fractal D. Unnecessary Vocabulary E. Innaccurate description of market information. or F. Perfectly anticipated result.
+
+ 
+
+Personally, I do not see the need to describe such things as an FBO. I believe other (perhaps, phrases which provide additional clarity over the generic FBO ) descriptions exist which more accurately represent the information the market has attempted to convey
+
+
+03-13-2010, 08:28 PM
+------------------------
+Q:I'm reviewing some postings from past journals on ET.
+A:A wealth of information exists within the previous discussions and past journals. However, one must take great care to understand the context surrounding the discussion illuminated within those old posts.
+
+Q:Seems emphasis and perspectives have evolved to some degree. (just my opinion).
+A:Taking action within a five minute ES Bar (based on signals generated from a finer tool set) would appear to difer greatly (as a perspective or emphasis) than simply using Coarse Level Tools exclusively. However, in reality, the fractal on which the trader executes represents the only item which actually changes (other than the trader themself).
+
+Q:would you say the FTT is still the key or would it be volume sequence or something else----or is it different for each individual?
+A:Which piece of the overall puzzle finally aligns the tumblers within a trader's mind differs greatly for each individual taking this journey just as everyone's individual mental filters differ greatly due to their own life experience. As such, one person may easily grasp the concept of Lateral Differentiation but find great dificulty recognizing Volume Sequences. Whereas, another individual cannot complete the Lateral Formation Drill, but has no problem with Volume Sequences. Each piece of the puzzle represents no more or no less an important thing to the person who has yet to overcome their own specific obstacle.
+
+However, since all trends begin, and all trends end, in the exact same fashion. One need only have the ability to recognize this specific point in time in order to profit from the information provided by the market itself. As it turns out, the market signals this specific point in time by creating an FTT.
+
+Knowing when the market has provided an FTT provides the trader with the signal they require to enter, exit or reverse. I'd say that's pretty important.
+
+Q:Just curious as to the perspective that time and experience has created.
+A:I have already done, or a continue to do that which I have advised within the many pages of the current discussion. The market's ability to track sentiment over time has not changed since the invention of markets, nor will it change anytime in the foreseeable future.
+
+Having the ability to trade profitably represents a consequence of the fully differentiated mind.
+
+
+03-16-2010, 04:53 PM
+---------------------
+Q:Hi can anyone tell me are there any threads of people that still trade stocks using the jack Hershey/spydertrader method? I read all of the journals on Elite but was wondering if there was anything here?
+A:Whether one trades Equities, Options, Futures or The Currency Exchanges the Fractal nature of The Price / Volume Relationship remains exactly the same in Any Market; on Any Time Frame (and provided sufficient liquidity exists).
+
+I encourage you to learn to thoroughly (and correctly) annotate a chart, and then, apply what you have learned (from this process) unto any market of your choosing. The culling process (Equities Methods) simply allow for greater efficiency (making more money per unit time) in trading. Applying the P/V Relationship onto the Futures Markets improves on that efficiency (by increasing the money velocity).
+
+Good Journey to you.
+
+- Spydertrader
+
+
+02-24-2010, 08:36 PM 
+----------------------
+Q:The others are there for decoration at the moment.
+In order to determine whether (or not) such automated annotations add (or detract) value to your M - A - D - A, ask yourself, "What do I [you] think when those different color laterals appear on my [your] chart in real time?"
+
+Do you think, "Damn! I still need to differentiate these things, but lets check 'inside' to see what is happening."
+
+or, do you think, "O.K.. I'm in a certain type of Lateral (based on a certain color), so let's pay attention and see if I can learn something."
+
+A:One answer indicates the lack of the need for the annotation itself, the other answer indicates an incorrect focus (on Price, rather than, on Volume).
+
+Differentiation occurs after market hours. Applying the fruits of one's labor occurs during market hours. Make sure you are performing the correct tasks at the correct times. Again, since 'X' amount of time has passed since I first introduced you to, and provided the expected results from, thoroughly differentiating The Lateral Formation Drill (and Follow Up), and since you still appear to struggle with laterals which do not conform to those drills, I'm simply pointing out that looking at a problem from a different point of view, might provide some benefit.
+
+- Spydertrader
+
+
+04-14-2010, 08:42 PM
+----------------------
+Q:Originally Posted by MomentumMike View Post
+A:Comments desired, welcomed, appreciated, and, um... needed.
+Based on your annotations, you have a non-dominant movement (Points Two to Three) of a container beginning at 15:25 PM Tuesday and ending at 10:20 AM Wednesday (All times Eastern and [close of] ES bars). This movement represents a certain fractal level. Since all markets operate on a fractal basis, the market must have created the same fractal prior to said container, as well as, another (equal sized) container afterwards - in order to complete the sequence of dominant to non-dominant and back to dominant. Within each of these fractals, the market must also create faster fractals using the same exact rule set of dominant to non-dominant and back to dominant.
+
+Based on your Gaussian Annotations, you have 'jumped fractals' as a result of not having the ability to 'see' that which the market has indicated as continuation, rather than, change.
+
+Use the non-dominant container as a template. How does it differ from the annotations you have attributed to the same level container after the non-dominant container reached completion?
+
+- Spydertrader
+
+04-14-2010, 10:57 PM 
+----------------------
+You now have a hypothesis.
+
+More importantly, you have created a data set which you can apply to any like container in an effort to confirm (or invalidate) said hypothesis. All that remains is to determine whether (or not) you have assembled a sufficient data set.
+
+Note all possible parameters which enabled the creation of this container under discussion. At some point in the future, you will see either the exact same set of parameters create the exact same entity, or you'll see a subtle difference indicating that which the market is building has not yet completed.
+
+HTH.
+
+- Spydertrader
+
+04-19-2010
+-----------
+Q:can anyone explain what the 'P' in the chart, volume pane, represent? 
+A:The Blue Capital 'P' represents 'Peak Volume' as defined by an acceleration of a Gaussian Slope. And, yes, it is automated.
+
+05-21-2010, 12:51 PM 
+---------------------
+Q:has anyone used this system of finding laterals to predict a move in the market, or is it all reflective interpretation?
+A:As you continue reading, you'll eventually arrive at a drill involving Lateral Formations. By working through this drill you'll begin to see how the market provides subtle differences, which, when combined with context, and order of events, allow the trader to know what exactly has developed (in the past), what information the market is signalling (in the present), and what the market must do next (on each and every fractal).
+
+Q:does volume act independently, and can volume change show price change/ trend change ahead of time?
+A:Volume leads Price - always. Note the chart examples others have posted. Can you see a Pattern within the Volume Pane as shown by the accelerating and decelerating lines? Note how this very same Pattern repeats on every fractal (line thickness). By learning to thoroughly annotate a chart, one can learn to 'see' that which most people believe cannot possibly exist.
+
+Q:what seperates a ftp, fbp, and stitches.... they all look like stitches to me... The only pattern I could see was that ftp, and fbp have a flat top or bottom, and then shortly after those some trend lines are drawn?
+A:Pennants (FBP, FTP or SYM) and Stitches represent a few examples of Two Bar Formations. Pennants always have Bar Two (of the formation) showing less volatility than Bar One (of the Formation). Whereas, Stiches always have Bar Two (of its formation) showing increased Volatility (when compared to Bar One).
+
+Q:I'm just learning about volume... other then the obvious signs of large investors ..... How the heck can you tell weather the volume line goes up or down... it's not like his first example where they all go up a hill gradually and then down gradually.... they zig and zag... how can I tell which way the line is to be drawn over it, and what do the arrows pointing of the top of the volume bars mean? sigh.....pant.....sigh... ..
+A:Look closer to see that which currently eludes you. Continue reading in order to gain insight through the observations of those who travelled the road before you. Allow the market to provide the conclusions you seek.
+
+A:what is this methodology attempting to bring to light? what is the practical application of this so that I might try and reverse engineer it?
+Q:The Price / Volume Relationship tracks market sentiment on each and every trading fractal. By learning to differentiate between that which appears to be, from that which actually is, one can learn to extract the market's offer on any trading day one chooses.
+
+No need to reverse engineer, guess or predict. One simply needs to learn to understand the information provided by the market each and every day.
+
+The information, guidance, drills and advice contained within this thread attempts to show (those individuals with an interest) how to teach oneself the process of 'how to learn to trade.'
+
+Success is consequence of a fully differenciated mind.
+
+HTH.
+
+- Spydertrader
+
+
+05-22-2010, 03:47 PM 
+--------------------
+Q:What would be the right way to annotate this type of situations as I find that it does happen quite alot ?
+See attached.
+
+A:Based on your annotation convention, you appear to see the attached chart in terms of three equal containers which create a larger (light green) container. In other words, each of the three equal containers (two blue up and one down red) form in the exact same fashion and exist on equal footing - relative to one another. However (as cnms2 pointed out), your Gaussians fail to match the convention used in your Price Pane. Moreover, even with adjusting your Gaussians correctly, it appears as though you have yet to determine why the three equal weight containers exist in the manner presented.
+
+Remember, it is not enough to simply annotate lines onto a chart. One must strive to understand the 'why' behind the action.
+
+Begin with asking yourself whether (or not) you have accurately applied the order of events onto this specific chart in a manner applicable to the number of fractals observed.
+
+
+
+- Spydertrader
+
+
+05-23-2010, 04:14 PM 
+---------------------
+Q:Hope I am getting it close to getting the "why" correct.
+A:All markets exist fractally. Therefore, if one wishes to correctly (and thoroughly) annotate a chart in order to reflect this fractal nature, one must know why (according to your convention) the medium weight Red and Blue containers represent one fractal, the light green (thick) container represents a slower fractal, and the black and red (skinny) lines (inside the down medium red container) represents a third (but faster) fractal.
+
+**Please note, I have not defined these three containers as 'tapes' or 'traverses' or 'channels' (or even goats).
+
+Each of the containers annotated (irrespective of fractal) contains a Point One, Point Two and Point Three. Volume moves Price in a very specific way between these Points. Beginning with each of the Two Bar cases (posted earlier in this thread) expand on what you know as additional bars arrive on scene. At some Point, you'll fail to see that which the market has provided. A short period of time later, you'll ask yourself the question, "How should I have known (or seen) that which I must have missed?"
+
+Once you have the ability to form the question, you'll find you already know the answer.
+
+- Spydertrader
+
+05-23-2010
+----------
+All markets exist fractally. Therefore, if one wishes to correctly (and thoroughly) annotate a chart in order to reflect this fractal nature, one must know why (according to your convention) the medium weight Red and Blue containers represent one fractal, the light green (thick) container represents a slower fractal, and the black and red (skinny) lines (inside the down medium red container) represents a third (but faster) fractal.
+
+**Please note, I have not defined these three containers as 'tapes' or 'traverses' or 'channels' (or even goats).
+
+Each of the containers annotated (irrespective of fractal) contains a Point One, Point Two and Point Three. Volume moves Price in a very specific way between these Points. Beginning with each of the Two Bar cases (posted earlier in this thread) expand on what you know as additional bars arrive on scene. At some Point, you'll fail to see that which the market has provided. A short period of time later, you'll ask yourself the question, "How should I have known (or seen) that which I must have missed?"
+
+06-02-2010
+----------
+Q:Since each day may be a continuation of a sequence and then completion, how common is it that one would see more then one or two completed volume sequences for an entire day?
+A:As a trader begins to learn how to thoroughly annotate a chart, one's mental calibration exists at a certain observational level. By bringing into the analysis the market's fractal nature, the learning trader begins to learn to see mulitple sequences complete nested within a larger orientation. Pace often determines how many fractals one has the ability to see. As a result, it is far more rare to see only one completed order of events on any given trading day. However, many individuals (just beginning the learning process) often have yet to develop the ability to see that which the market has provided.
+
+Note the ES for today.
+
+Moving forward from 9:55 (Eastern Time and Close of Bar), one can 'see' a number of fractals completing - some faster and some slower - as time progresses. Once a trader determines which fractal best mirrors their skill level and trading goals, then that trader simply 'waits' until said fractal moves through the order of events.
+
+As an individual gains additional experience by reaching various 'knowledge plateaus' with respect to the learning process, what once seemed obscured or 'impossible' transitions to ordinary and mundane.
+
+Once you have the ability to form the question, you'll find you already know the answer.
+
+06-03-2010
+----------
+Q:I am curious as to how you developed your personal skill. Did you have a mentor at one time?
+A:About ten years ago, I traded stocks using nothing but Price Action as my guide. At that time, I focused on the SPY, DIA and QQQ as my trading vehicles of choice (Hence the username - Spydertrader). After stumbling across some posts on USENET by Jack Hershey, I felt something about his writings resonated with me - in that, I had seen something (in the markets ) which appeared to correspond to the information delineated within his posts. Although quite a number of individuals within the USENET Groups of MISC.INVEST.STOCKS and MISC.INVEST.FUTURES argued (vehemently) that his verbose contributions made no sense, I felt otherwise. At that point, I began my own journey (the vast majority of which I cronicled on the Elitetrader.com web site). However, Jack has always insisted I use the market as my guide.
+
+Q:I would be very interested as to how you approach the market as a trader. Do you trade the intraday tapes, or are you looking more to postion for traverses, and channels, or all of the above?
+A:I focus on remaining on the fractal best described as a 'tape' - almost exclusively. I do, on occassion, intentionally "jump fractals" because doing so remains my first recourse (based on how I originally learned these methods). When I first learned to follow the Price / Volume Relationship, I used all tools available (Coarse, Medium and Fine). As a result, a "signal for change" represented a reason to reverse (irrespective of fractal chosen for trading). It isn't an 'easier' path by any means. It was simply the only path availble at the time (to me, based on my own mental filters).
+
+Over the years, I've attempted to make life somewhat easier (some may argue that I haven't succeeded in that regard) by encouraging people to focus on one tool (Coarse) before moving onto another.
+
+While I agree, actually trading these methods involves far more than simply drawing lines on a chart, profitable trading represents the consequence of a fully differentiated mind. In other words, unless one knows why someone has placed a specific line on a specific chart, at a specific point in time, then one might as well flip a coin. However, a complete and thoroughly annotated chart does indeed provide all the answers anyone ever needs.
+
+Q:You said you trade the "tape" almost exclusively. Do you always wait for a 5min candle to complete before acting, or will you close or open a position sometimes in anticipation of the candles outcome? 
+A:While I often enter prior to the close of a five minute bar, doing so certainly isn't a requirement. "At some point" before the close of a 5 minute bar, the market 'locks into place' the next step in the order of events. While the "at some point" time develops at a different point in time (relative to the close) for every bar, one can learn to correctly anticipate 'what must come next' by using medium and / or fine level tools. However, on most days I trade, I am in no rush, and since I prefer to chat on the phone or sit outside, rather than, glue myself to a computer chair, I'm perfectly content to wait until the close of a bar before I take action.
+
+Q:I would think that as price reaches a target, one might want to exit even though a candle has not closed. Or do you ever drop down to a 1 or 3 minute chart?
+A:I don't use 'candlestick' charts. I use OHLC 'Bar' Charts.
+
+I don't set 'Price Targets' before entering a trade. I have no idea how long a particular trend will last, nor any clue as to how far Price will move when I enter. I only know how trends begin and how they end. Trends begin and end in the exact same fashion, it turns out. Of course, this answer also depends on 'context'. For example, if I see the market has reached 'Point Two' of a specific container at 3:50 PM Eastern Time, well, I'm going to exit, rather than hold between Points Two and Points Three.
+
+With respect to 'dropping down' to faster time frames, unless I have the Medium Level Tools on my computer screen (two minute YM / STR - SQU), I have no need to use anything other than an ES 5 minute chart. Remember, this whole deal works (quite effectively) on a daily chart (and any other time frame for that matter). Effectiveness and Efficiency come into play once one has mastered the initial steps needed to see that which the market has provided.
+
+06-03-2010
+----------
+Q:You stated you did not use price targets, so I am curious as to whether you use stops?.
+A:I do not regularly use stops. However, If I place a trade, and decide to run up to the bank, or to the liquor store, I'll place a stop in case I am delayed and the market completes its order of events prior to my return.
+
+Q:My guess is you just let structure guide you, and will exit a trade if and when the information provided refutes the reason you originally entered the trade. Is that correct?.
+A:Of course. Time is always on your side here. A minimum number of Bars must develop before an order of events can complete. While no 'maximum' number of bars required for an order of events completion exists, by understanding where one sits with respect to the right side of the market, one can simply relax and wait patiently (or respond to questions online :) ) while the market arrives at the next logical domino required to fall.
+
+Q:As regards volume sequences, are we most concerned with relative volume, meaning the volume of one candle relative to the last, or how volume relates to the previous trend.
+A: Since the market exists fractally, all manner of sequences will make themselves known to the trader who has learned to see them. And therein lies the problem for most people - remaining on the same fractal throughout the trading day. Since 10:05 (Eastern Time [06-03-2010] and Close of ES 5 minute Bar), the market has headed lower. It did so slowly at first - appearing almost to struggle as the order of events began to take shape - and then, the market seemed to pick up momentum and move a bit faster as we headed to the noon hour. Again, a trader has the ability to know that all manner of sequences (on several different fractals) have developed across this period of time. While one can often 'see' numerous fractals on any given trading day, the market provides very specific information allowing the trader to annotate their chart by simply focusing on three fractals on any given day. I annotate these fractals by using a skinny line, medium line and thick lined convention. Over time, traders learn to 'filter out' information which does not pertain to them (or more specifically, their trading fractal). Until one arrives at such a point, take in all the information available, and review during debrief.
+
+Q:To highlight what I mean, if you look at the candle today on es at 10:50 est it closed above the prior candle on higher volume, yet the subsequent limited up tape occurred on volume lower then the preceeding down tape. (I would post the chart if I knew how to do that on this site). The move was terminated on the 11:10 candle, and the subsequent down tape while it did have increasing volume on two of the bars, the volume of this downtrend was lower then the volume of the preceeding up trend.
+A:The market moves in dominant and non-dominant fashion. Focus on what you believe you see, and later (during debrief) learn if your conclusions drawn from specific observations panned out correctly, or do you still have more to learn about a specific area.
+
+Q:So what should I be focused on. The volumes as they relate to each tape as either increasing or decreasing, or the volume as it relates to the preceeding tapes or both?.
+A:I cannot 'see' through your eyes, but I can 'see' where your brain sits by reading the questions you have asked. You need to take it all in right now. Look for an order of events completion on several fractals throughout the day. Note how the fractal nature of the market exists throughout the trading day, and how each fractal nests within another.
+
+Earlier in this thread I delineated how to go about the process of learning to learn. I encourage you to follow those guidelines. Everyone wants to learn it all (all at once), and, as fast as possible. Unfortunately, the human brain doesn't function quite that way.
+
+Crawl. Walk. Run. (and then) Fly.
+
+08-26-2010
+-----------
+Q:When you say RTL and LTL are you now talking about merging the individual tape pairings into trends or are you simply saying when drawing in the tapes for individual pairs to start with the RTL tape first and then move on to the LTL tape?
+A:All containers have two trend lines - a right trend line (RTL) and a left trend line (LTL). Price annotations begin with an RTL, and end with an LTL. For each case (A - J on page one of this thread), you must annotate an RTL and an LTL. When combining these cases, you must annotate an RTL and an LTL. When annotating the slower fractals (traverses, channels), you must annotate an RTL and an LTL. Every container you build must have an RTL and an LTL. In addition, your Volume Pane must contain the Gaussian annotation which match the Price containers.
+
+08-28-2010
+---------
+Q:Spyder - a question about your personal trading style...
+If I am not mistaken you only monitor and annotate the 5 minute ES - is that correct?
+A:For the vast majority of trading days, yes
+
+Q:What other charts/time frames do you look at (if any)?
+A:For the vast majority of trading days, none. While I have the ability to use a 'medium' or 'fine' toolset, I simply don't feel like working that hard. As such, I put away the YM (one less chart to annotate[less work]), I no longer need The STR-SQU (I'd much rather chat on the phone than trade within laterals and Outside Bars), and I have put away the OTR charts (I don't feel like trading within internal formations - again, too much work).
+
+I do have the DOM up, but for Order Entry purposes only. If i get board, I'll monitor the DOM Walls for a spell - watching them move back and forth while big money plays its games - but again, I'm only watching because I am board and I need something to keep me busy
+
+Q:Roughly how many trades per day do you make (on a day when you trade through a whole day)?
+A:The number of trades varies depending on the type of market. For example, an 'M' or 'W' day provides far more opportunity (more trades) than a trending day. I've entered the market long at the Open of Bar One and held until 4:00 PM Eastern time quite frequently, but on other days, I've reversed direction every 30 minutes to an hour. As such, my 'range' of trades falls between 1 and 12 on any day with a mode of 5 -6.
+
+Q:Do you employ an SCT style where you always have a position open?
+If I trade on any given day (and plan to trade the entire day), I have a position on for the entire day. I enter at the open of Bar One and I am always flat at 4:00 PM eastern time (close of bar).
+I may exit the market early on any given day if the market signals it has reached a Point Two within 20 minutes of 4:00 PM.
+I also rarely trade the entire day in the summertime. I'd rather be fishing.;)
+
+10-10-2010
+----------
+Q:If your Gaussians show you R2R, where are you with respect to the order of events?
+You are at the top of an upchannel (or traverse). You have created a point 1 for a new downchannel, and that point one is the FTT of the old upchannel (or it bounced off the LTL of the old upchannel).
+A:Incorrect. R2R places you squarely at a Point Two
+
+Q:If your Gaussians show you R2R 2B, where are you with respect to the order of events? You have now created a point 2
+A:Incorrect. The market has moved from Point Two through a non-dominant retrace and to the Point Three.
+
+Q:If your Gaussians show you R2R 2B 2R, where are you with respect to the order of events (and what then do you want to see to tell you this order of events has ended)?
+you have now created a point 3... you now want to see increasing red volume for the next dominant traverse of the new down channel??
+A:Incorrect. The market has moved from the Point Three and has headed back toward the Left Trend Line (LTL). The time has arrived for you to locate an FTT on your trading fractal.
+
+You've equated decreasing Volume with non-dominant movement.
+
+
+
+10-11-2010
+----------
+Q:My understanding is that the nesting choice depends on the layout of RTLs.
+A:Remember the goal of this exercise: Accuracy and Precision. In other words, we want to annotate correctly and consistantly - all day - every day we look at a chart.
+You've arrived at an answer based on a 'context oriented' solution. In order to know whether your rationale for this context applies to all other contexts, one must then locate a scenario where you feel a different solution applies and test accordingly.
+Keep in mind the possibility your mind may have merged several concepts together (such as Point One's always overlap, Point Three's occassionally overlap, but Point Two's never overlap) in an effort to arrive at a solution to an old problem. I'm merely suggesting a better way to know whether (or not) a solution represents the solution.
+
+Q:I can see that for a single fractal case, B2B's through is located at the right trendline of previous down container just before it broke out with increasing volume.
+A:Ever see Price shoot straight down (like a rocket) on super high increasing Volume directly after an FTT of an Up container? Does your solution work for such a scenario?
+
+Q:This could happen at the first volume trough or 2nd volume trough of lower fractal, as long as it is within the previous container.
+A:The market (for whatever reason) might not provide a trough until well after Price crossed my previous right trend line (RTL). Now what do I do?
+
+ 
+
+One must always allow the market to provide the answers.
+
+10-13-2010
+----------
+Q:I saw a very "clear" B2B yesterday afternoon and have been lost this morning as a result.
+A:Didn't you see a VE just prior to the area you referenced?
+
+What must come next after the market creates a VE?
+
+What did the market then provide?
+
+10-25-2010
+-----------
+Q:Could you give us a bit of a primer on what exactly Pace is?!
+A:See those lines in the Volume Pane? Those are different Pace Levels (VDU, DU, Slow, Medium, Fast and Extreme). In the beginning of this thread (First couple of pages), I posted a graphic showing the relationship between Volitility (Price) and Pace levels (Volume). Others (cnms2's posts come to mind, along with a few others) have provided guidance with respect to what one can expect with certain types of Pace Changes.
+
+
+10-25-2010
+----------
+Q:Are you trading it successfully or are you just the president and not a client?
+A:I've traded using the Price / Volume Relationship since 2006 - first with equities, and now, exclsuively with futures. Trading, currently (and for the last 6 years), represents my only source of income.
+
+You can locate an entire year of my equities trades (and their execution reports) on ET.
+
+You can locate several of my futures trades over on ET using 20 - 40 ES contracts.
+
+You can locate trades made by people who studied the Price / Volume relationship in this thread, in other threads on this web site, and also, over at ET.com's web site.
+
+I don't make a dime if you read the information I have shared, and I don't lose a dime if you don't read it. Nothing is for sale here. When I present at the Traders Expos (NYC or Las Vegas), I do not charge for my time. Any fees ($50 bucks at the NYC Expo and $100 at the Vegas Event) went to defray the cost of room rental, lunch, dinner, dessert and drinks.
+
+Read what's here, or don't. It really makes no difference to me. Either way, may you enjoy success in your future endeavors.
+
+10-26-2010
+----------
+Q:All I notice is that the non-dom 'subtapes' (blue lines) typically start with vol well below extreme pace, even after the transition to extreme vol in the 14:50 dom bar.
+A:A significant amount of information exists with the creation of each and every Volume Bar. Similarly, the market provides far more information, with respect to Pace Changes, than just how 'non-dom sub tapes' present themselves.
+
+Q:From this (more volume-oriented) point of view, how do I know that the b2bs after sequence completion (14:50) but before the pt2 (10:00)? Is that where the VE's come in?
+A:Context, always has been, and always will be, king. You cannot make decisions in a vacuum. VE's must always be handled in a consistant fashion. Fanning must always be handled in a consistant fashion. Pace changes must always be handled in a consistant fashion. Order of events must always be handled in a consistant fashion. Dominance and Non-dominance must always be handled in a consistant fashion.
+
+The current Traverse under discussion exists within a known entity called a channel. Annotate all components of the channel in a consistant fashion and you'll understand the answers you seek existed right in front of you all along.
+
+Q:So- just to get this clear in my head: we are talking about 4 fractals, and the sequences have to complete in each-correct.
+A:We want to always annotate three fractal levels. Sometimes, we have the ability to see more than three fractal levels. Sometimes it is difficult just to see three levels.
+The market provides clues as to when one can expect difficulty seeing three levels, as well as, times when we can expect to see more than three levels.
+
+10-27-2010
+-----------
+Q:Here you go... what is called a tape in the image I took to be a traverse.
+A: Listen. You need to fight the urge to overcomplicate things. In the beginning stages of attempting to learn this material, everyone (including myself) tries to 'invent' different ways they 'feel' might best suite their needs, but the reality is, far different than one expects. You currently find yourself 'hung up' on vocabulary. Your prior educational experience dictates you need to understand vocabulary in order to understand a concept. This is true only in cases where vocabulary is the differentiating factor.
+
+In this specific case the words "tape, traverse, channel, bbt, sub bbt sub-sub bbt (or however many fractals down the rabbit hole one wishes to travel)" have zero relevance to understanding. One could just as easily use "thin, medium, thick, dotted, dashed, dot-dashed" or even "pig, goat, cow, spider, insect, bateria" to describe the exact same events. You understand the "pig, goat, cow" analogy because you know the absolute definition of each organism. You therefore assume, using the same approach, all you need is to understand the absolute definition of "tape, traverse, channel or bbt," What the reality is you have yet to understand that the market often speaks in a language which (while sometimes providing absolutes) most frequently transfers information in a relative sense.
+
+In other words, you should focus on when you have a completed container compared to when the market continues to build the same container. In such a fashion, you need not know what to call the container itself, but by applying the fractal nature of all markets, you can know when one container has ended, and another has begun.
+
+10-30-2010
+----------
+Q:I have tryed a strategy in NT based on fast changes in volume coupled with price action but longterm backtesting yielded always no profit.
+A: Without the ability to accurately reflect market sentiment in a binary fashion, one cannot expect to locate a positive result from neither back testing nor walk forward analysis.
+
+In addition, how fast (a gradient measurement) cannot override the market signals of 'change' or 'continue.' (binary measurement).
+
+
+
+

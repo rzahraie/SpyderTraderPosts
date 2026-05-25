@@ -1,0 +1,1587 @@
+Today we want to delve a bit more into Price Volume Analysis (PVA) history, introduce the most successful practitioner of it, and how he proved that it can model the markets with astonishing accuracy.
+
+As written about in the 'JH Stock Trading Framework', the late Jack Hershey introduced this methodology to the USENET community of misc.invest.stocks in the summer of 1999. After that several readers started their own journeys of equities trading using this methodology. 
+
+In September of 2004 an individual with the moniker Spydertrader posted a message to the above newsgroup in which he stated that he has been so successful in trading Jack's equities method that he resigned from his pharmacutical sales job in northern Ohio. His income is now derived from this endeavor. He further stated that he is interested in conversing with others who are either studying or using this method. Naturally, I was intriguied and contacted him via e-mail. That started a friendship between us from that point forward.
+
+Spydertrader started an equities journal on Elitetrader.com on September 25, 2024. In his initial post, he wrote the following:
+
+----
+I have traded The Jack Hershey Equities Method for little over a year = full time for the past 2 months. I have found my results to be quite extraordinary = enabling me to quit my full time job and trade these methods as my only source of income.
+
+Due to several requests, and in an effort to further refine my own trading results, I have decided to use this forum to document my trades using The Jack Hershey Equities Method. In the spirit of =iterative refinement,= I welcome all participants = especially commentary that helps to improve upon my own results. Feel free to use this journal to post your own trades, to submit ideas, to contribute helpful techniques or to learn more about The Jack Hershey Equities Method in general.
+
+To provide a framework for others to follow, test the strategy for themselves, and to allow for meaningful on topic discussion, the methods I will use for stock selection criteria can be found in the next post.
+
+I hope you find the information contained in this journal useful.
+-----
+
+In his second post, he wrote:
+
+1.ETEquities102005.txt
+2.ETEquities.txt
+3.ETEquities.txt
+
+
+
+
+Spydertrader proceeded to continue trading this methodology in 2006 and as in 2005, he journaled most of his trades. Although I could not find an Excel sheet for this journal as I did for the previous, it appears that the results for this year were even better! He privately told me that he made more money shorting these stocks but since JH's teachings were only for going long on these stocks, he did not journal these trades.
+
+Starting in summer of 2006, Spydertrader made several trips to Tucson, AZ to meet personally with Jack and learn as much as he could about the advanced concepts of PVA. He became intrigued with futures trading in particular EMini S&P 500 futures contract (ES). He began to exhuastively study both PVA advanced and ES. In early November 2006 he called me and asked if I knew a simulator for such a trading. I told him the best I knew of was a InteractiveBrokers (IB) paper trading account and connecting it to then early versions of Ninjatrader (NT). He was not thrilled with that idea. :) A few days later he stated to me that he is ready to start trading 2 contracts of ES. Late in November, he contacted me on the MSN instant messaging app (I used Trillo to connect Yahoo and MSN) and wrote the following:
+
+Would you like to know the secret to making a million dollar in futures trading?
+
+Obviously I responded with Yes! He replied by typing "FTT!" :))
+
+I called him and immediately and he stated that he was making 30 points per day in ES. He said soon he will start a futures trading journal on ET in he which he will outline the full methodology of advanced PVA. That he did:
+
+4.ETEquities.txt
+---
+
+Spydertrader provided background material by Jack on trendlines, determining trends, and Jack's tutorial document on channels. The following glossary was also provided:
+
+FTT = Failure to Traverse
+CCC = Congestion, Convergence, Centering
+HVS = High Volatility Stall
+LTR = Left to Right
+RTL = Right to Left
+LTL = Left Trend Line
+RTL = Right Trend Line
+Flaws = Not an FTT (examples: Hitch, Dip, Stall, HVS, CCC)
+FBO = Failure to Break Out of a channel
+BO = Break Out of a channel
+
+Another post on the same day:
+
+---
+We begin by creating a chart of the S & P Futures Contract (ES07H Currently) using a five-minute time frame (fractal). In addition to price, we want to include volume bars as well. In addition, please place a 20 period Simple moving Average in the price window (referred to later as 20 SMA). Add nothing else at this time. Your chart is ready to begin.
+
+If you have a charting platform, which allows you to manually scale the price pane, set the scale to two (2) ES points. If possible, move the entire section of price bars to the left in order to have a section of white space to the right of the price bars. Extend any channel lines drawn into this area.
+
+Using the instructions outlined in the links above, locate Point Three Trends and draw in the channel lines. Within those channels, look for the FTT formation. Follow price from that point. Once you locate an FTT and begin to follow price from that location, look for three possible End Effects and take appropriate action.
+
+1. Another FTT (Reverse)
+2. An FBO (Exit)
+3. A BO (Hold)
+
+At this time, one should only monitor the markets looking for the FTT and following price action. No need for a simulator. Doing so begins the process of Training the Brain to spot the FTTs quickly and easily in the future.
+---
+
+Spydertrader on the same day provided a syllabus for the topics that he will cover in his journal:
+
+January 1 - ES Chart: Price, Volume, Channels and the FTT
+February 1 - YM Chart: The YM leads the ES?
+March 1 - STR / SQU (Stretch - Squeeze)
+April 1 - DOM (Depth of Market) / Time and Sales
+May 1 - TIC Charts and Two Pairs
+June 1 - Flaws Summary
+July 1 - Putting it all together
+Aug 1 - Real Time Video Example Trades
+Sept 1 - Dec 20 - Final Exam
+
+---
+12/31/2006
+
+I refer to BO and FBO as end effects (along with another FTT). In other words, I look for what occurs after an FTT. For the purposes of this Journal, I define an FBO as failing to break out of the right side trend line, or after doing so, fails to remain outside the trend line (right side) for one bar. I define a BO as price breaking through the right side trend line, and remaining outside the channel for at least one bar. 
+
+---
+
+Another post
+
+---
+12/31/2006
+
+I encourage you to "forget what you think you know" for the time being. I do not intend the statement to be taken in an argumentative tone. I realize you disagree with the assumption that volume leads price, but the answer to your question (at this stage of the learning process) is volume. At other stages of the learning process the answer is Volume and another tool alert the trader to what is and what is not an FTT.
+
+There are no errors with an FTT signal. However, You appear to be operating under the assumption that FTT's sometimes present themselves outside the basic rule set:
+
+1. FTT to FTT (reverse)
+2. FTT to FBO (exit)
+3. FTT to BO (hold)
+
+Understand please what I mean to say:
+
+100% of the time an FTT results in one of three end effects:
+
+1. Another FTT
+2. An FBO
+3. A BO
+
+Read the above again.
+
+100% of the time.
+
+This is the fundamental basis for the entire methodology.
+
+I fully realize how posting such a statement flies in the face of all things known to be true based on trading probability and statistics. I completely understand the almost visceral response generated by uttering the above phrase. I have no intention of debating the often religious truisms which exist in an environment of a trader's mindset.
+
+One could (in hindsight) take a chart, find all the FTT's, and 100% of the time, locate the appropriate trade and profit potential based on the above rule set. However, doing so serves no purpose to the trader. Since I know of no brokerage company which owns a Time Machine, we can at least agree that one cannot trade in hindsight, nor can a trader profit from hindsight. The goal then becomes, how quickly can one identify and properly react to an FTT. What input parameters does one use to correctly identify the FTT, or as the case may be, identify when a trader has made an error in identifying an FTT.
+
+Right now, we use 2 tools to identify the FTT - ES Price and Volume. Using only these two tools will result in (real time) misidentification. Having errors of misidentification at this point is not a bad thing. It simply means one of two things:
+
+1. A trader has not yet learned to correctly spot an FTT, or
+2. A trader needs another tool to spot the FTT faster
+
+As we add more tools (and gain confidence in their usage) the flaws become easier to distinguish from an actual FTT.
+
+---
+
+Continuing
+
+---
+12/31/2006
+
+Consolidation (another flaw), or as Jack terms it CCC, occurs between one FTT and the three End Effects metioned previously. Beginning traders also hold through this flaw - as all the other flaws.
+
+At the beginner stages, a trader holds through an HVS. At intermediate and advanced stages, a trader trades through an HVS - entering and reversing based on the signals given via tools not yet brought into the discussion. For the sake of this discussion, let's assume you did think the HVS was an FTT (bar 5 or 6 [you pick]). The very next bar (seven) provides another FTT (in the opposite direction). Since an FTT followed by another FTT calls for a reverse, the trader who mistakenly identified the HVS as an FTT, would then be back on the right side of the market - after profiting from their misidentification.
+
+---
+
+A question was asked:
+
+---
+Can an FTT also occur when traversing left to right? 
+
+
+No. FTT's occur when price fails to reach the Left trend line on a RTL Traverse. Attached please find a snip of the ES chart in question. I have gone ahead and removed the prior annotations and replaced them with incorrect annotations to better clarify my statement you quoted. If a trader felt bar 5 was an FTT - The first FTT (Green) - they would have added in the appropriate down channel lines (red thick). On bar seven, we see a second FTT form (Red) in the newly created down channel when price fails to traverse from right to left. At this point, the trader would then find themselves back on the 'right' side of the market. See attached snip.
+
+Again, I need to place a great deal of emphasis on this point. The above description is incorrect with respect to the actual market dynamics. At the point in time highlighted in yellow, we have an HVS (a flaw). I simply wanted to point out how a trader, even when getting the annotations very wrong, can often profit from their errors by simply following the rule set.
+
+I hope the above provided the clarification you needed.
+
+https://www.elitetrader.com/et/attachments/wrongway-jpg.36784/
+---
+
+Continuing
+
+---
+01/01/2007
+
+Let's take a look at Volume as a tool for trading the ES ....
+
+If you notice my charts, you'll see several lines drawn through the volume bars.
+
+Red Line - 2500 level
+Blue Lines - 4500 and 7000 levels
+Green Lines - 9000 and 19,000 levels
+
+Everyone should add these levels (or an iteration there of) to their ES Charts.
+
+These various levels represent the 'pace' of the market (I may have the levels slightly off, but Jack can provide the exact levels he uses). Think of it as what to expect from price when volume reaches these levels. The greater the level of volume, the greater the movement of price.
+---
+
+Spydertrader referred to a post by poster 'makosgu' who wrote the following:
+
+Note: IF1 = prepare for a reverse as price passes the previous close against you. IF2 = reverse when price passes the previous bar's extreme against you. Once you execute IF2 or if you reverse/trade for some other reason ON THAT PARTICULAR BAR you then use APA. APA = reverse if price moves against your trade price. You can only do each action once per bar. If you wish, you can then also shift to a faster bar (5' to 1') after APA but only for the duration of the original bar. Then you use IF2 and APA for the remaining time of the original bar using the bars of the faster timeframe. The exception is HVS trading. You stay in the faster timeframe mode until HVS mode is done. Certainly more to talk about but this is a start.
+
+---
+04/09/06
+
+Attached you will find a small table I have built regarding pace settings. As usual I will go through my thought processes. In PV, once I jump on the right side of the market, I am then specifically looking for volume to carry the current B/A pair away from my entry pair. It is my strong belief that alot of people get screwed right off the bat because they do not give any consideration to volume whatsoever. Just as with STR.SQU, some of you may be seeing volume as a leading indicator for the first time. The PRV tool a few pages back is showing you the projected 5M volume that we are expecting by the end of the 5M bar. For me, this pace setting is fairly critical for a number of reasons. I regard it as a profit projection. :cool:!
+
+So how is it that so many can get screwed? If you take a look at the attached chart, you will see a table of data generated from 5M volume bars that occur between 9:45 AM EST and 3:45 PM EST. I plot each bars VOLATILITY (H-L) against it's VOLUME. The reason this works is because of the correlation between Price and Volume. As a result of this correlated relations, we can run projections of Volume that can be mapped to an expected Volatility. It is not necessary to get into specifics here, it is just enough to know that because of PV and specifically the correlation between P and V, we can PRV and sneak a peak into the segments anticipated volatility and the amount of skill that is required to realize the bar's potential.
+
+After plotting each bar's volatility against it's volume, I arrived at the following table which I believe pretty much sums up why alot of people can get screwed when they get into a trade. As usual, not knowing where you are or what's happening can be very problematic for us as traders. The following chart is divided into VOLUME DECILE vs VOLATILITY. When you look at the bottom VOLUME DECILE (bottom 10% of volume bars), you find 161 bars who's volume ranged between 369 contracts and 2401 contracts. LOLLLLLLLL. That 2401 number look familiar, it is nearly dead on with the 2500 number Grob posts for the random drift arena. Of course, we all know this to be the VDU zone. It is a killer zone to trade in because as you can see, 73 of the 161 bars are in the loss arena; in other words there are no pairs of entries and exits that will yield a profit within the 5M that the bar ensues.
+
+At the other EXTREME ( :cool: ), we find 161 bars with volume in the 18K+ zone. Most of the FOMC bars are in that zone. Every FOMC day, I read countless posts saying stay out of the market on these days. You can circle every single FOMC day and just pick them apples with little to no risk. An IF1 and IF2 easily get the job done on these type of bars. You see that the volatility distribution of these bars ranges from about 1 to 6 pts. The total sum of just these bars alone are roughly 300pts. The data is from the last month or so of trading... I designate the extreme zone as easy money since directionality does not fluctuate as much. I understand that Grob used indicators as a starting point to get oriented with most ETer's. I view this PV chart as an additional way to get folks to understand the relation between Price and Volume.
+
+The attachment is a sort of pure PV layout. As you move down the PACE spectrum from EXTREME to VDU, the amount of skill required increases. So at the top, it takes very little skill to pull out what is available. As you move down the PACE spectrum, it takes more and more skill and sharper pictures to be able to handle the reduction in volume and conversely, the increase in risk (ie. frequent adjustments to keep on the right side of the market). Eventually, you wind up in the VDU zone where it is nearly 50/50 that you are in a losing opportunity from the get go...
+
+As far as a big picture, you can view the attachment kind of like an apple tree. The EXTREME apples are the easiest to collect. Working your way up the tree so to speak requires additional tools (ie. a ladder, balance, etc...). By just picking the EXTREME apples, you stay in great shape bounty wise. All the other levels are just icing on the cake...
+
+https://www.elitetrader.com/et/attachments/prv-settings-gif.24836/
+
+---
+
+Continuing
+
+---
+01/01/2006
+
+Correct. One enters on an FTT (in the opposite direction of the current trend) then awaits for the market to provide one of the three End Effects (FTT, FBO, BO). The actions for each End Effect are as follows:
+
+1. FTT (reverse)
+2. FBO (Exit [beginner level])
+3. BO (hold)
+
+Keep in mind, we are only monitoring at this point - drawing trendlines, annotating price and adding volume peaks and valleys. If, for any reason, you felt you had an FTT, but realized later you did not, you place yourself back on the right side of the market by reversing - immediately. No need to wait. Mark the chart location for review and determine why you thought the price action created an FTT. Compare this chart point to known FTT's of the past. What differs between them?
+
+Following this debriefing paradigm allows you to know where you made your error:
+
+Did you forget to check Volume?
+Were you simply impatient?
+Were the trendlines incorrect?
+Was it simply a flaw?
+
+Jack advises an IF1 / IF2 'emergency exit' process for reversing if all else fails and a trader fails to recognize the signals provided by the market. We will discuss the IF1 / IF2 process after we have learned all the tools (prior to the 'Final Exam').
+
+---
+
+He answers the following questions
+---
+01/01/2007
+
+While it is in congested area that FTT battle with FBO & etc, do you take a break and wait to see for a clearer direct then act?
+
+Since I never know when the next FTT will turn into a BO (and just keep on running), I try to take every FTT in these 'congested' areas. Sometimes (after six or seven FBO's in a row) I might get tired of monitoring and sideline myself. Nothing says a trader must take every FTT presented.
+
+Is there a guild line for you about the amount of USD in reference of time(bars) to exit your trade and what is the longest length of time that you stay on in one trade?
+
+The market tells me when to enter, and the market tells me when to exit. The market's job is to provide signals, and my job is to push buttons. I let the market do its job, so I have time to do mine. As to 'how long' a particular trade might last, here are my own personal extremes - three trades within a single 5 min bar (FOMC day) for the shortest trade. Two hour hold for the longest trade.
+
+Can we clear up the distinction between a tape and a channel. I assume a tape is a series of bars of the same length so to get a channel we need a bo of the rtl of the tape which creates a point 3 and then we have a channel?
+
+A tape is a channel which uses the first two bars to form the trend lines instead of three bars needed in a "point three" channel. In other words, the skinny lines on my charts.
+
+For an ftt to go to another ftt, I assume we would have to use a different channel then the one the ftt occurred in, is that correct?
+
+Correct. You would need another channel in the opposite direction of the channel where the first FTT occurred.
+
+If I understand this concept correctly (maybe not). You enter when FTT occurs. SO you enter when the trend line is broken? 
+
+No this is not correct. You enter immediately after locating an FTT.
+
+And last but not least, when do you exit? After the FTT occurs again....so meaning you change your position with a trend?
+
+Each of the three End Effects has a corresponding action.
+
+1. FTT (reverse)
+2. FBO (Exit [beginner level])
+3. BO (hold)
+
+Q:There is a channel drawn with the help of points 1, 2 and 3. How were those points found? Is point 2 always at the 2nd bar after point 1 and point 3 always at the 2nd bar after point 2? I don't think so. Is point 2 found when the next bar is a lower bar? Then is point 3 found when the next bar is a higher bar? Maybe, but suppose the market began at the 6th bar? Does the distance between the right and left lines have to be equal, i.e., do the right and left lines have to be parallel? 
+
+A: 1. Select the period of consideration: the long term (months to years), the intermediate term (weeks to months), or the short term (days to weeks).
+
+2. For an uptrend within the period of consideration, draw a line from the lowest low, up to the highest minor low point PRECEDING THE HIGHEST HIGH such that the line DOES NOT PASS THROUGH PRICES IN BETWEEN THE TWO LOW POINTS. Extend the line upward past the highest high point.
+
+3. For a downtrend within the period of consideration, draw a line from the highest high point to the lowest minor high point PRECEDING THE LOWEST LOW such that the line DOES NOT PASS THROUGH PRICES IN BETWEEN THE TWO HIGH POINTS. Extend the line downward past the lowest high point.
+
+Suggestions for the first time: Print off some Yahoo or whatever charts for one of the big indexes  perhaps a 5 Day, 3 Month and 1 or more years. I suggest you use a line chart for convenience. In the Uptrend (2 above) you have your ruler BELOW the chart line  you are below the action. In the Downtrend (3 above) you have your ruler ABOVE the chart line  you are above the action. Simply reread the section above word for word and you will have it in no time.
+---
+
+Continuing
+
+---
+In an effort to provide some assistance, I'd like those of you experiencing difficulty to try something different tomorrow. Using only Price, Volume, Channels and Gaussians, I want you to try and anticipate what comes next while looking for the FTT's. I do not mean to say, I want you to predict what comes next, but rather based on where you find price and volume now, what should happen in the subsequent bar(s). Speak to yourself out loud as you do it. I know that sounds rather silly, but it actually helped me, and still helps me when I speak with others via phone during market hours.
+
+The process should work something like this:
+
+"O.K., Price failed to reach the left trend line on really big (30,000 contracts) - huge even - volume on that last bar. PRV Volume (30 seconds) shows 2000 contracts traded and volume is red. No way volume reaches the same levels as last bar. Price already failed to exceed the last bar high. This might be an FTT right here. If it is an FTT, I expect to see decreasing red volume, followed by increasing red volume and decreasing price."
+
+Now you would continue to monitor price and volume looking for changes to your expectations and noticing how the market changes confirmed or invalidated your hypothesis.
+
+Expect to make errors. Expect to be incorrect in your analysis. But, keep talking yourself through each bar until you reach the midday. Review your morning. How did you do?
+
+The above exercise forces a trader to look at the big picture (forest), while at the same time, focusing on the details (trees). At some point, you'll simply become somewhat "in tune" with the market's ebbs and flows. You'll know that price has to come down to a certain level in order to make that "Point Three" Formation. Think how you'll amaze yourself when you think it in advance and then it happens.
+---
+
+More
+
+---
+01/03/2007
+
+ As I annotated my charts tonight (Yes, in hindsight :D ) I ran across this series of Price bars, and felt pretty confident some of you may have confused the Hitch for an FTT. After all, we just had a point three formation (on both the Thick Olive and Thick Green Channels) and even in hindsight, it looks like an FTT. Why isn't it? Take a look at volume (Yellow Highlighted Area). Note the significant difference in volume between the Hitch Bar and the Black Bars on either side.
+
+"Well, that's all fine and dandy Spyder, but how do I know that volume will turn out like this without the benefit of hindsight?"
+
+Fair Question and one that has, no doubt, caused a great deal of frustration.
+
+The answer is one that few people want to accept, and that answer is (for right now), "It doesn't matter."
+
+Yes, that's right. It doesn't matter."
+
+Read that again.
+
+It doesn't matter!
+
+"Spyder, you have certainly lost it. How can the answer not matter?"
+
+Easy. Your errors teach you. First, they teach you how to recognize the differences between flaws and FTT's, but most importantly, your errors teach you how to trade your way out of the mistakes we are all bound to make each and every day. I still get fooled by a Hitch now and then, but because I made the errors before (multiple times) and learned from them, I recognize those errors much faster now.
+
+Using PRV Volume to compare one volume bar to the next (if one of the Tradestation guys could snip an enlarged picture of the Stacked Volume Gizmo for the yellow highlighted area that would be great) allows a trader to monitor the market for the signals which present an FTT or (in this case) a flaw. Now, I could type out each flaw (and we will do this down the road) complete with pictures and video and compare and contrast with the FTT formations, and everyone would have information overload. You'd spend half your time trying to match a price and volume pattern with a specific definition, rather than monitoring price and volume to learn. Such a method of transference fails to provide a sufficient foundation for success.
+
+So for the time being, better we all learn to recognize a mistake quickly. Doing so provides opportunity to quickly correct the error and place yourself back on the right side of the market. Keep an eye on both Gaussian Formations and PRV to monitor your own progression outlined above (talking to yourself during the day :D ).
+
+Example: At some point on the either the 10:00 AM Bar or the 10:05 AM Bar, a trader feels he sees an FTT forming and enters short. As price moves with the trade direction, the trader feels he made a correct decision. However, after noticing volume levels (and price heading off the lows) concern begins to creep in. Finally, the 10:05 AM bar closes, and the 10:10 AM Bar opens. PRV levels of volume not only show black volume, but also, higher volume levels than the previous two bars. In addition, price failed to head lower than the previous low. The trader now sees the 10:05 bar quite differently and sees it cannot be an FTT. Since the trader now feels they did not have an FTT, the correct course of action requires a reverse trade, to place the trader back on the right side of the market.
+
+Notice, how in the above example, the trader fails to see what would normally occur during an FTT - decreasing red volume followed by increasing red volume. In the beginning expect to have a loss while monitoring. As one gains experience the mistake becomes a wash until finally, a trader can recognize their errors so quickly, the mistakes end up being profitable.
+
+I hope you all find the above information useful.
+
+https://www.elitetrader.com/et/attachments/hitch-jpg.36885/
+
+---
+
+More Q/A
+
+----
+01/05/2007
+
+Q: I understand how an FTT makes a logical point one, but does a point one have to be an FTT? If we get a bar that extends fully to the LTL or even expands the channel and then prices reverse, can that be a valid point 1, or should the new RTL be drawn from the following bar that failed to traverse?
+
+A: Point One's do not have to be on an FTT. They may occur anywhere on a chart.
+----
+
+An example of chart annotated by Spydertrader in January of 2007:
+https://www.elitetrader.com/et/attachments/01-05-2006-es-5min-jpg.36969/
+
+
+Q/A
+
+----
+01/08/2007
+
+Q: Spydertrader, how did you identify the low of the 15:00 bar on Friday as a new pt 1 (for green channel)? 
+
+A: An FTT, often creates a "Point" on a "Point Three" Formation. The further the 'taped' channel progressed, the more we realize we are in a "Point One" uptrend. When we have a BO after an FTT, we only need to wait for the pullback to confirm the "Point Three" Formation. You start to think ahead and (in your mind's eye) 'see' where price needs to go to create an uptrend.
+
+----
+
+I chime in! :) In response to someone who posted a YM chart.
+----
+01/26/2007
+
+Here is my version of the YM07H.
+
+We may differ a bit in how we see the channels. :)
+
+This is a 5 min chart of YM. It is not related to the 2 min YM which will be discussed next month.
+
+I have been watching YM for sometime now and for the time being, I feel more comfortable with this instrument than ES.
+
+https://www.elitetrader.com/et/attachments/ym0126072-gif.38064/
+---
+
+I did not follow Spyder's directions and instead focused on YM. In my many, many phone calls with him, he would drop hints here and there that he was not pleased! :)
+
+The poster above responds! :)
+---
+01/26/2007
+
+I hope I didn't open up a can of worms by posting my YM chart a few days ago! :( I'm gona sit tight and take the teachers lead.
+---
+
+In late January of 2007, Spydertrader traveled to Tucson, AZ to conduct a seminar and have Jack participate in them. It started on a Friday and ended on the Sunday.
+I drove there on Sunday to meet him and see some of the presentation. I was very surprised to see at least 15 people attending whom nearly all of them were posters
+on ET. I was told that many more had left the day before. One of the attendants was one of the owners of Elitetrader. Later, I came to realize most of the people were
+drawn to this event because Spydertrader was making highly succcessful live trading calls on the ET chatroom which apparently shocked much of the participants.
+
+Q/A
+
+Summary
+
+---
+01/30/2007
+
+As January draws to a close, I wanted to make sure everyone understands several basic concepts before moving forward.
+
+Resolution
+
+Referring to 'level of detail,' beginners should focus on the 'Coarse' Levels - or what I commonly refer to as 'The Forest.' Coarse level resolution has the beginning trader focus on trading 'FTT to FTT' intraday. These are the major trends we often see throughout the trading day. Following the FTT's which present themselves at this level provides 4 to 8 trades each day. We refer to these traders as 'FTT Level' traders. 'Sub FTT' Level traders look for FTT's occurring within the 'Legs' of the trading day. 'Sub-Sub' FTT traders look for FTT's within the Traverses (taped channels). See Attached 'Levels' Chart Below.
+
+Gaussians
+
+Focusing on these repeatable Gaussian patterns seen time and time again permits the transitioning trader to see how a retrace turns into a reversal. Not only must one understand how a \/ - B2B or a \/ - R2R allows a trader to anticipate market turns, but also, everyone needs to understand how the Gaussian Patterns show the difference between Change and Continuation. Remember, the system differentiates between continuation and change. This subtle difference creates the needed mindset shift required to 'see' the market for what it really is. A beginning trader must understand Gaussian Volume Formations prior to moving forward with the curriculum.
+
+Sufficiency
+
+Currently, our 'complete data set' results from viewing Price and Volume changes within a context. Channel trend lines provide our context along with market sentiment. An FTT marks the moment at which we see sentiment change. When observing the input parameters (currently ES Price and Volume), we reach conclusions based on complete data sets - meaning price and volume - and not simply one alone. When we use complete data sets to reach a conclusion, we say we have 'sufficient' information to proceed. we do not seek additional data beyond this point. As we move forward and add additional tools to obtain additional information, this concept becomes increasingly important. In short, when we have enough data to reach a conclusion, we do not seek additional data. Instead, we take action.
+
+Time
+
+Lastly, a beginning trader must understand the value of time and experience. If you have reached this point in the Journal and have not practiced locating the FTT's (using ES price and Volume only) for a minimum of 20 trading days, please do not continue reading past this point until you have completed the 'January' portion of the syllabus. Failure to take the time to build a proper foundation provides a recipe for certain failure. Allow yourself the time needed to absorb the material. The number one mistake beginning traders make (when learning a new system) is allowing their desire to reach 'Expert Level' Status to override their common sense. Take the appropriate time to prepare yourself at each level, and do not rush the process.
+---
+
+---
+02/01/2007
+
+Q: I'm glad you brought this up, the blue box illustration. Is it possible that the Chicago PMI # that was released at 9:45 caused this price action? I think a 9:45 economic release is also pretty atypical. 
+
+A: Although Volume on my own charts appears a little different than the attached example shown by Mak, I do not view the price action as all that atypical. Understanding that we all see things differently, decreasing red volume combined with decreasing price tells me to expect the trend to change (See Jokari Window). While we do not yet know for sure how or when our larger (grey) channel plans to materialize (in fact, we do not even know it exists in the normal sense), we can expect a coming change in trend by understanding how price first must retrace (decreasing red in this example) before it can reverse. Since we do not see the anticipated increasing red volume (in fact volume turns black), we can know for sure we simply experienced a retrace (non-dominant volume) of an uptrend. Interestingly, we do not even need to know the parameters of the uptrend to know the clue provided by decreasing red volume. We simply need to have our eyes focused on the correct 'resolution' level. For beginning traders that resolution is coarse.
+
+I hope the above explanation provided some clarity for you without mucking up the water further.
+https://www.elitetrader.com/et/attachments/retrace-jpg.38317/
+
+Q: Am I correct in thinking that the rule FTT to FTT refers to this situation of a direct step, rather than an FTT that signifies the ending of the most recently formed channel? 
+
+A: It would depend on one's orientation with respect to 'resolution' level (See earlier post with three levels annotated). However, one can drop down to finer resolutions in an effort to catch all the FTT's which appear directly or indirectly from channel to channel. I have recommended beginner traders stay at the most 'coarse' of resolution levels until they gain experience. Perhaps, it is this resolution phase shift which has caused you difficulty in the past?
+---
+
+Now, we move on to the second topic of the syllabus.
+
+---
+02/01/2007
+
+The YM leads the ES
+
+- Jack Hershey
+
+The above often cited phrase has generated significant controversy over the years. One need look no further than the library of work posted by Jack (on ET or USENET) to find many examples. As one who witnessed countless occasions where the YM diverged both in direction and pace from the ES, I once failed to see the logic behind Jack's assertion. However, my failure to comprehend stemmed from my own self created obstacles. You see, I had incorrectly interpreted the above quoted statement and added my own modifier.
+
+Jack did not say, "The YM always leads the ES on every tick."
+
+Notice, by running the phrase through my own mental filter, I sent myself down the wrong path. I, in effect, created my own hindrance to success. Fortunately, I figured out the error of my ways.
+
+Now, we can spend our time looking for examples where the YM fails to lead the ES, but really, how does that help a trader make money? Instead, by focusing on the FTT, we can use the YM to provide an advance warning of an FTT formation allowing us to nail the ES FTT on the exact bar on which it forms.
+
+First we need a measurement of Volume Pace. Similar to the fashion in which we added ES Volume lines, add the same lines to the YM at the following levels:
+
+1200 High
+600 Medium
+400 Low
+200 DU
+
+I use 250 for my YM DU level, but the above Volume levels Jack has recommended.
+
+Now that we have our metric for evaluating Pace, we simply annotate the YM in the same fashion as we do the ES - in an effort to locate the FTT's slightly ahead of time. Remember, we want to keep both the ES and the YM on the same resolution. When you annotate, be sure to focus your eyes on the 'bigger picture' (Forest) with respect to the YM. otherwise, you will think you see an FTT everywhere you look (bacteria, on the leaf, on the limb, of the tree, in the forest).
+
+Attached, please note an example of the YM leading the ES on an FTT. The charts come from December 18, 2006 - if memory serves.
+
+Briefly:
+
+On the YM, the 13:46 bar Opens at 13:46 and Closes at 13:48 - surely we all agree. On the ES, the 13:45 bar Opens at 13:45 and Closes at 13:50 - surely we all agree.
+
+And now,
+
+Please see, on the attached chart, how an FTT on the YM signals (a minimum of) two full minutes in advance of an FTT on the ES, and thus, provides a short signal. Notice too, only two tics separate the high and the close of the 13:45 ES bar.
+
+At the end of today, review each FTT on the ES and see for yourself how the YM provided you an advance warning by 'matching up' the correct time frames. Can you see how the YM gives out its signals in advance? Can you also see how the YM also provides signals which turn out to be Hitches, Dips or Stalls on the ES? You should then also see how staying on the 'Big picture' avoids any concern about these 'flaws' creating a problem. We simply hold right through them.
+
+I'll have more later on using the YM, but I wanted to begin with the above as a "first pass." As always, if the above post creates more questions than it answers, please feel free to post them here.
+
+- Spydertrader
+
+http://www.elitetrader.com/vb/attachment.php?s=&postid=1346565
+
+Edit: Ignore the indicators on the above charts. As you know, we no longer have them on the ES and the YM.
+
+Q: In a nutshell, you are saying that more often than not we should be able to see an FTT forming on ym in advance of ES, thus giving us about 2 minutes warning. 
+A: What I am saying to you is The YM leads the ES when it matters - at sentiment change. Since our methodology involves recognizing the market as it transitions from continuation to change status, The YM provides an early warning for the ES.
+
+Q: 2min YM leads ES 5min movement is logical. What about the 2min ES, Is it also predictable for ES 5min trending. 
+A: The idea behind the YM leading the ES has less to do with timeframes, and more to do with 'smart money' involvement in the marketplace. Equating the ES two minute to the YM two minute isn't quite like comparing apples and oranges. It's more like comparing Red Delicious and Golden Delicious Apples. While both make for a great snack, you'd only want to 'bake' with one. Using the other makes for a really crappy pie.
+
+In short, if I am going to go through the trouble to bake a pie, I'd like to make sure it doesn't end up tasting like crap. As such, using the 2 minute YM as a leading indicator of ES Price insures one uses the best 'ingredients' available.
+
+Good Trading to you.
+---
+
+Although this was stated as a mantra, it was difficult to prove. Spydertrader himself came to discard this later on.
+
+---
+
+Doubts began to appear in some poster's minds.
+
+---
+02/26/2007
+We're at 250 pages or so. Do you suppose it's possible we missed some stuff. I spent the day reviewing posts related to volume as that's the next focus of my journey. Below I copy/pasted some words by Makosgu that I somehow missed in my torrent of channel work.
+
+****************************************
+For each VOLUME PACE, I have a different expectation for how far the bar will extend. This is the real eye opener for PRV. Given my continous rt PRV value, I have an expectation for how large the PRICE bar will be. The +/- tells me whether I can expect to extend the DOMINANT direction (+PRV) or retrace back against the DOMINANT direction (-PRV).
+
+*****************************************
+I am "LOOKING" for dominants. If I have a DOMINANT going against the grain (ie. direction of the channel), I reposition and start new channels. Dominants require +PRV. For a -PRV, I am on alert for either new boundaries or for the next +PRV dominant...
+*****************************************
+At the end of a short short term channel it is a B\/B
+At the end of a long short term channel it is a R\/R
+If I have increasing volume that is going against the previous dominant, (ie. the increasing side of a R/\B or B/\R) then the extreme of the previous PV Gaussian cycle was my FTT. For spyder and I, we view it from the perspective of if the surge does not reach my LTL, it FAILED TO TRAVERSE
+******************************************
+If you get hung up on 2 bars, you miss the big picture. If the majority of the bars are business as usual, do not concern yourself with the 2 outlying bars. Alot of traders screw up all the time by concerning themself with every little detail. PV is about the herd, NOT the actions of a lone trader within the hred. If you nail identifying DOMINANTS and NON-DOMINANTS, then you will "see" that the big picture is a continuous non-failing sequences of these cycling pairs. Every CHANNEL, PENNANT, LATERAL have cycling Ds and NDs. Sometimes, you get the D and ND on the same bar. For now, classify these two bars as having both a traverse (dominant) and retrace (non dominant).
+********************************************
+Since pts 1,2,3 are critical values of the channel, I explicitly correspond pts 1, 2, 3 with volume.
+********************************************
+We always have to differentiate concepts that are rigid (ie. +/-, pt1,2,3) from those that are dynamical. The period of a gaussian is dynamic and is in accordance with the pace. The characterisation is that when the PACE is relatively fast (ie. MEDIUM/FAST/EXTREME), the period of the gaussian is long (ie. 15M-45M). When the PACE is slow (ie. SLOW/DU/VDU), the period of a gaussian is short (ie. 5M-15M).
+---
+
+State of things
+
+---
+02/27/2007
+
+We all have been at this for a few months now, and before moving forward, I wanted to take stock of where people stood. Without placing anybody on the spot, I'd appreciate it if we could temporarily digress to see how everyone's reality meets with their expectations.
+
+How did everyone do today? You don't have to provide actual blotters, or execution reports, but I would prefer you gave an honest opinion. If people continue to experience some difficulties, I'd like to have those difficulties resolved before moving forward.
+
+Specifically ....
+
+How did your trades (real, simulated or monitored) go today?
+
+How did you feel during the trades? Anxious? Nervous? Ecstatic?
+
+Can you 'see' the market as it unfolds?
+
+Where do you see difficulty, and where do you see improvement?
+
+Can you correctly use Channels and Gaussians to correctly anticipate direction?
+
+and finally ....
+
+How can I help, or what additional aspects need further clarification?
+
+I realize this slight digression may take us somewhat off track with respect to the syllabus. However, I feel it is extremely important that everyone work through whatever difficulty they currently have before adding any additional tools. With that said, I look forward to everyone's honest input and critique of the process thus far.
+---
+
+A chart sample
+
+---
+02/28/2007
+
+Today's ES Chart - Note the Gaussians and their differences.
+
+https://www.elitetrader.com/et/attachments/02-28-2006-es-5min-jpg.39939/
+
+---
+An exercise
+
+---
+02/28/2007
+
+Draw in the Gaussians, Volume Bars and Channels.
+
+https://www.elitetrader.com/et/attachments/pricebars-gif.39962/
+
+---
+
+Responses:
+
+---
+https://www.elitetrader.com/et/attachments/pricebars_edit-gif.39966/
+https://www.elitetrader.com/et/attachments/changau-1-jpg.39969/
+https://www.elitetrader.com/et/attachments/sdrill-png.39976/
+https://www.elitetrader.com/et/attachments/drilla-jpg.39979/
+https://www.elitetrader.com/et/attachments/bmpricebars-gif.39986/
+https://www.elitetrader.com/et/attachments/gaussian-drill-jpg.39994/
+---
+
+Respond to a poster:
+
+---
+03/01/2007
+The Forest has no flaws.
+
+Price does not know where you entered, and therefore could not have 'lashed back at you.' The market knows only two words - continuation and change. Change on one resolution level (flaws) mean continuation on another. Rather than base your monitoring off your entry, listen to the market. You appear to have monitored on a lower resolution than planned. If you found yourself within an HVS, then you attempted to monitor with tools not designed to handle such a fine resolution. The tools you do have, ES, YM, Price, Volume Channels and Gaussians provide input at the Coarse Level resolution.
+
+In short, you attempted to perform brain surgery with a pick axe and shovel when you needed a scalpel and scissors.
+
+You learned a valuable lesson today. You learned you need to build a stronger foundation before attempting to head off the reservation. See how easy it is to be sucked down into the the abyss? Next time you attempt to SIM Trade, monitor the market and not your P & L. Act as if you caught the exact tic that provided your entry signal (FTT or Point Three). Then see what the market tells you to do from the Coarse Level.
+
+There'll be time anuff for countin', when the dealin's done.
+
+More words of wisdom.
+
+---
+03/01/2007
+
+Pr0Crast's Sim trade provides an excellent segue into what I hoped to discuss this evening - falling into the clutches of the next lower (or beyond) resolution level and not making it back.
+
+Attached, I have shown two different Gaussian formations - one much larger than the other in an effort to assist you in determining:
+
+"How Large is the Forest?"
+
+First some reminders. When you find yourself in a Point Three channel, you need to know which color bars dominate. It seems simply enough, yet too often we 'forget' which side controls the day at this point in time. Note the first highlighted area of the attached chart. We begin where Price breaks through the 'sea' green up channel (left side of chart) providing increasing volume as Price heads lower. Good so far. As we approach Point Two, we see a black volume and Price Bar. Uh oh? Is it a flaw? Is it an FTT? Is it a WTF? We tense up and wonder if the trend has ended because we forget Price is about to do (or more accurately going to attempt to do) exactly as we should expect - retrace back and form a Point Three. In this example, Price never makes it back to the right side trend line. In fact, price heads even lower on the next bar. Only later does price actually make it to the right side. Note the black volume bars - they are decreasing (just as expected). Price even helps us out by instantly reversing as it formed a Point Three - heading lower quite quickly - and showing increasing red volume (again, as expected) all the way down. No need to worry about mysterious black bars within this Forest. It's simply Price doing (or attempting to do) what it does all the time - attempt to retrace to form a Point Three.
+
+The above red Point Three Down Channel formed the Final Leg of our 'Kelly' Green Point Three (Big Red Circle). From there, we see (first) decreasing black (as expected), and then in one large bar, we traverse the entire channel for the break out. While certainly unexpected, we to receive increasing black volume every step of the way - all the way, to the top.
+
+Now, here is where it starts to get a bit messy. In the third highlighted area we have a Point Three red Downtrend once again (Medium Red Circles). If you watch the red volume bars within the highlighted areas, you see exactly what we would expect, decreasing red volume, for our retrace. However, these increasing black volume bars often confuse us and make us wonder, "Did we do the right thing here?"
+
+Again, Price is doing nothing more than what we would expect. Price is attempting to retrace through this channel. Fails. Continues on, and attempts the process once again. On A Tree Try level, we have FTT to FBO over and over again. When you find yourself confused as to direction (such as in this case here) ask yourself, "What is my context?" Down channel? Retrace? Of a Big Kelly Green Forest? Oh well then, I have nothing to worry about until I see a Point Three (opposite direction) or an FTT. IF you do not understand the size of the Forest in which you find yourself operating, you will freak out, lose your cool or just plain exit out of frustration.
+
+After we hit Bottom, the blue arrow takes us back up to the top where we repeat the process when encountering an FTT.
+
+However, just so you understand about the size of the Forest. Note the Brown Arrows among the Gaussians. This Very large Kelly green Forest shows us how we go from Retrace to Reversal (small red circle in volume pane) over an hour and 15 minute period of time. This is important to note due to what happened just before the last highlighted area. Had you forgotten to note the decreasing black volume, you may have seen the price formation as a Point Three Uptrend (14:30 - 15:05) and found yourself on the wrong side of the market.
+
+Had you drawn in that formation (See dotted pink lines), the bar just before the Point Three of the Down Channel would have ben your FTT. Now decreasing black volume would have told you in advance of the FTT (pink circled) that this simply wasn't right providing you ample opportunity to reverse and catch the express train lower. Note again how over the 'big picture' we see decreasing to increasing red volume - just as we see it on a smaller scale.
+
+Always know your context (How large a Forest in which you currently find yourself operating) and avoid a very common error - ending up on the wrong side of the market.
+
+- Spydertrader
+
+http://www.elitetrader.com/vb/attachment.php?s=&postid=1379701
+---
+
+---
+03/02/2007
+
+In an effort to assist those following along, I have altered my annotation style to include only The Forest Level Resolution. Keeping in mind my previous post with respect to "How Big is the Forest?" Note the Gaussian changes which occur. Are they different on my chart when compared to your own? Do you 'see' things as they are, or as you'd want them to be? Are you monitoring on the correct resolution level, or do you only think you monitor correctly? In an effort to assist you to know the proper resolution level, I have added the following guidelines for data gathering.
+
+Forest Level - Point Three Channels and Gaussians
+Tree Level - FTT's (and the above)
+Limb Level - Tapes (and the above)
+Leaves Level - FTT's of Tapes (and above)
+Bug Level - Intra-bar Changes (and above)
+
+If you find yourself confused about a bar changing color halfway through a five minute period, are you really focused on the Forest? 'Cuz it sounds an awful lot like you are looking for bugs, on a leaf, on a limb, on a tree, in the Forest.
+
+Stay focused on your current resolution level to allow you to properly learn about the next finer resolution level. From the Forest, you can learn about FTT's and flaws without concern for loss. From the Trees, you can learn about the tapes and how they contain temporary micro-trends throughout the day. Everyone must build a strong foundation at their current level of expertise, before moving forward.
+---
+
+More Q/A
+
+----
+03/03/2007
+
+Q:There's this FTT where you mention "A significant portion of this bar is red volume". What exactly do you mean by this?
+A:'Significant portion' means, "more than a small amount." 
+
+Q:Are you talking about red volume while the bar was being formed? 
+A:To be more precise, I'm speaking of the Intra-Bar changes which occurred in real time. A Gaussian change occurred within the bar itself. Increasing red volume peaked and decreasing black volume began.
+
+Q:If yes, I suppose it would be wise to wait before entering (assuming you enter on FTT) until two bars later which also was an FTT but with black volume. 
+A:On the Forest Level, you need a Point Three to enter. On the Tree level, you enter on FTT's but (as a beginner) exit on an FBO. If you 'see' the bar in question as still part of the increasing red Gaussian (then changing Intra-bar to decreasing black, you may better 'see' the market signals - in this case change (FTT) - change (FBO) - change (second FTT) - continuation (BO of RTL).
+
+Note the attached chart. If you cannot 'see' the bar marked as "This Bar" as having (initially) characteristics associated more closely with the 'increasing red' portion of the Gaussian Curve, then later changing (within the bar itself) to characteristics more closely associated with the next part of the Gaussian (decreasing black), then you may inadvertently draw incorrect Gaussians (blue arrows) leading you to believe a change confirmation occurred - where none yet exists. The only reason one even considers this bar 'black' is due to the one tic difference in price from open to close. The blue arrows show B2B. However, this cannot be correct as we currently find ourselves within the Orange Forest. Using the correct Gaussians (black arrow), we are able to more accurately assess the Red Bar at the end of the chart - entertaining the idea that the bar has formed a Flaw (A Stall actually) rather than believing we have encountered an FTT. This entire exercise shows you how easy it is to find yourself several levels down into resolution levels when your intent was to remain at the Forest Level.
+
+Monitor the Gaussians at the correct resolution level just as you do with price.
+
+https://www.elitetrader.com/et/attachments/gaussianhelp-gif.40132/
+
+Q:May I ask about the PVR ? Is this where we assess how much vol we have within the first 30 secs of the bar in order to give a projection of what kind of vol we might have for the entire 5 min bar..?
+
+A:PRV (Pro-Rata Volume) compares Volume levels NOW in order to anticipate Volume Levels by End of Bar. If one has 2000 contracts traded in the first 15 seconds of the Bar, then one can anticipate seeing 40,000 contracts traded by End of Bar (four 15 second intervals per minute x 5 minutes per bar x 2000 contracts = 40,000 contracts). Comparing this anticipated volume with the previous bar actual volume allows you to 'see' continuation or change at finer resolution levels. In addition, comparing Peak Level Volume levels can permit one to anticipate where an FTT might form.
+
+As discusssed earlier in this thread, Mak explains his use of PRV in this post. The linked post references the attached spread sheet.
+
+Q:If you all are worried about what the volume is doing inside a five minute bar, why don't you look at a one minute volume chart? An intelligent post here recently to that effect by BA_Trader seemed to be completely ignored. 
+
+A:Actually, you raise a very good question. BA_Trader has been at this a while. Most likely, his experience allows him to monitor at a finer resolution level - bar to bar or even within a bar (what I have termed leaves or bug level). Those starting out, monitor at the Coarse Level (Forest) for decision making. As such, PRV plays a very small role at this Point (Forest Level). At the Coarse Level (Forest) Resolution, bar to bar changes only matter when the Point Three forms, and again when Price exits the Channel. Whatever price does within the channel doesn't matter at the beginner stages. With few opportunities for PRV to make an impact (beginning and end of a Point Three Channel), monitoring PRV levels becomes a 'mind training' exercise the rest of the time. Why not go down to a 1 minute level? Because People on the Forest Level need to monitor at a much more Coarse Level Resolution for decisions.
+
+Mak has posted how one can 'see' these changes at even finer resolution levels than a 1 minute chart. However, one must learn to crawl before attempting to walk run or fly. At this point in the beginner level learning curve, we need to use the correct tool at the correct time, as well as take time needed to train the mind for the future.
+
+Q:It is said that this methodology works on all markets on all time frames given addiquate volatility. Most of my trading is on the DAX, but I am thinking that such a thinly traded instrument is causing the WTF's for me.
+
+A:Any Market, Any timeframe - provided sufficient Liquidity exists.
+----
+
+Discussion on DAX:
+
+Note the attached DAX Chart.
+
+1. You need to do a much better job with annotation. If you cannot properly place channels into your charts, how can you expect to correctly differentiate between continuation and change? By example, note your bright green up channel (coming in from the left of the yellow box. Check your chart, and see if your Point Three is correct. It isn't. It should be on the next bar. How does that change the landscape?
+
+2. You failed to place the light blue channel into you own chart. It's a Point Three Down Channel. Your chart has a 'tape' channel - ignoring the previous high bar. Had you drawn in this down channel, note how price in your 'problem bar' creates an FTT (circled red).
+
+3. Your 'problem bar' in hindsight doesn't tell you the entire tale of the day. In real time, things looked quite different, so we have to describe this bar as if it were in real time - now.
+
+As Price approaches your right trend line, we see decreasing red volume (as expected) while price 'retraces' the 'Forest.' We don't see increasing red volume here when Price breaks the light green trend line (a clue you don't have the Forest drawn correctly [see above] telling you your 'channels' are off.) We then see a flaw (stall) arrive on the scene. No worries as price remains within our Point Three Down Channel (See why you have to draw the channels correctly?) The next bar (The 'Problem Bar'), we do see (on a PRV basis) increasing volume, and in the beginning, it is red. Again, we expect this as price breaks our channel (our correctly drawn in up channel - not on my chart). As Price approaches the left trend line of the down channel, it stops and starts to head higher. An FTT (Point One)! A signal for change. Here within our problem Gaussian, as Price traverses the down channel, we start to see a change take place Intra-Bar. First, we have decreasing black volume (close your eyes and visualize the change - or check a 1 minute chart to verify), then increasing black volume appears as Price breaks the RTL of the down channel. Next, we have a flaw show up again (stall) followed by our 'top' (Point Two). So in real-time had you drawn in your channels correctly, you'd have seen an FTT and known the market had signaled change.
+
+We see the same thing after Point Two (Yellow), Another Point Three Down channel (Peach) moves into an FTT creating our Point Three. As expected, we see increasing black volume as Price moves higher into the Forest.
+
+5. You do a Good Job annotating your last down channel on this snip. Note how Price maintains its position within this smaller Forest - showing decreasing red volume right up until Price Breaches the RTL of our WIDE up channel.
+
+Hopefully, my Intra-Bar Narration of your 'Problem bar' provided some clarity. I recommend practicing your annotations and making sure you correctly add the proper trend lines to your charts. Without the correct trend lines, you miss so much of the story.
+
+https://www.elitetrader.com/et/attachments/dax-jpg.40154/
+---
+
+Q/A
+
+---
+03/04/2007
+
+Q: Any particular reason why you did not annotate the 13:10 bar as an FTT and the 13:15 bar as an FBO? 
+A: In my mind (at the time) I did consider the 13:10 bar as a possible FTT. I imagine many people did. Again, in a sorta' 'real-time like' version of hindsight, we need to look for data sets which confirm an FTT or data which does not. Considering the 13:15 bar initially sees price head higher, it definitely looks like FTT to FBO or BO - when one looks at Price only. Checking down at Volume, however, paints quite a different story. On a PRV basis, Volume showed to be significantly less than the previous bar - a telltale sign of a flaw. If one had thought the 13:10 bar formed an FTT (and as a result, a Point Three Up Channel - See dotted blue lines on attached chart snippet), we would expect to see ever increasing levels of Black Volume as time moved forward (and Price exited the Down Trend). Instead, we do not 'see' confirming FTT data. Rather, we 'see' confirming 'flaw' data, and as it turns out, that is exactly what we 'see' on the charts - the type of flaw known as a 'dip' On the Forest Level Resolution, none of this matters due to price remaining within the channel.
+
+At lower levels of resolution, a flaw represents a signal for change, similar to an FTT. Flaws signal a very short term signal for change. In the beginning, Flaws look exactly like FTT's. It's on the next (and subsequent bars) where we can tell the difference.
+
+Q:When you/others mention about LTR, RTL,LTL,RTL,are they refer to the changes of trend lines/channels or the Price Bars???
+A:We have two different contexts to understand with the use of these abbreviations - location and direction
+
+Location:
+
+LTL = Left Trend Line
+RTL = Right Trend Line
+
+Direction:
+
+RTL = Right to Left (direction of Price between the Channel lines)
+LTR = Left to Right (direction of Price between the Channel Lines)
+
+In the attached chart snippet, I have marked the RTL (right trend line) with a Pink Arrow, and I have marked the direction price is moving LTR (Left To Right) with a Blue Arrow.
+
+https://www.elitetrader.com/et/attachments/rtl-jpg.40173/
+
+Q:Perhaps I get confused as to what type of market action dictates a tape or a channel.
+A:Nothing to do with 'market action.'
+
+Tape = Two Bar Channel
+Point Three = Three Bars / Points used to create the channel.
+
+
+03/06/2007
+Q:In this case, how and when do you know that looking for a pt3 and a short entry is not the way to go. Is it the gaussian on YM at 10:40 indicating change?
+A:
+1. The Gaussian on The YM does indicate a change, but
+
+2. The Decreasing Black (Green) Volume forming a lateral price movement on the ES provides a clue at a much coarser resolution level.
+https://www.elitetrader.com/et/attachments/channel-jpg.40320/
+
+Q:I still don't understand exactly how you guys use Gaussians in your analysis.
+A:Gaussians permit you to understand the context in which Price operates - the 'size' of the Forest. If, for example, you find yourself viewing a Price retrace of an Up Channel, one would expect decreasing red volume to occur over the entire traverse. Knowing the size of the Forest allows you to monitor for continuation and change while experiencing stress free trading because you know where you are, and more importantly, you know what comes next. Just as we place importance in drawing channels correctly, so too, must one monitor the Gaussian formations within that same channel context. Too often, traders choose a finer resolution with which to monitor Gaussian formations without even realizing it. I'll try to include some notations on Gaussians in my ES Chart tomorrow.
+
+Q:I don't see where the forest is for today so far..
+A:Everyone needs to learn to apply the correct Gaussian Formation with the correct channel. Note the decreasing black volume across the entire blue down channel (black arrows). Note also, the increasing black volume (within that overall channel) applied to the specific up channel (green arrows). Just like Channels, Gaussians have a fractal nature to them as well.
+https://www.elitetrader.com/et/attachments/decblk-jpg.40347/
+
+Q:If you went Long at the BO of the RTL or even earlier at the FTT, and then price comes back into the red, down channel, as it did, would you, or did you, quickly reverse to Short? 
+A:Starting from the Orange Channel (Tree Level) FTT, Note the attached chart snippet. The answer to your question resides in the location of your current resolution level. If a trader monitors Price on the 'limb or leaf' level resolution, a change signal results when price forms an FTT within the green taped channel (Red Circle). As such, one would enter short. At the 'leaf or bug' resolution level, one sees 2 signals for change within a single bar (Green Highlighted) with one long and one short (based on DOM and Tic Charts). A trader on the 'Forest level' Resolution sees a Point Three formation developing and sees continuation (Yellow Highlight). The Trader who monitors Price on the 'Tree' level Resolution does not yet 'see' an FTT forming within a channel, and as such, views the current data as continuation as well.
+
+Knowing what resolution level one needs to monitor (based on experience, skill set, and tools) provides the trader with the correct 'focus' necessary to correctly view the market. Changing resolution levels within a formation while continuing to think one currently monitors on the same resolution level provides a recipe for confusion, loss and failure.
+
+I hope you find the above information useful.
+https://www.elitetrader.com/et/attachments/resolutions-jpg.40644/
+
+Q:Could you pls explain on your carryover channel? I did not have the same channel and cannot see or replicate the way you did this.
+A:See attached chart. I drew in these lines on yesterday's ES chart (yellow highlight). As such, I simply carried them over from the previous day. As you can see, as the market ended the day, the large movement of price (up and down) created a channel with a decreased slope.
+
+https://www.elitetrader.com/et/attachments/eod-jpg.40856/
+---
+
+A good summary from a poster
+---
+03/27/2007
+
+Since we're still in the month of Gaussians and PV, I wanted to post while we're still on topic.
+
+From Jack's "Building Minds for Builiding Weath", PV is:
+
+If the Volume trend is UP, then the Price trend will CONTINUE, or,
+If the Volume trend is DOWN, the the Price trend will CHANGE
+
+When I apply the above statements to channels and Gaussians, I read them as follows:
+
+If Price is in an operating UP channel and the dominant Gaussian peaks (B2R's) are decreasing, then anticpate CHANGE, or,
+If Price is in an operating UP channel and the dominant Gaussian peaks (B2R's) are increasing, then anticpate CONTINUATION.
+
+And of course, similar for operating down channels:
+
+If Price is in an operating DOWN channel and the dominant Gaussian peaks (R2B's) are decreasing, then anticpate CHANGE, or,
+If Price is in an operating DOWN channel and the dominant Gaussian peaks (R2B's) are increasing, then anticpate CONTINUATION.
+
+By "operating", I mean you have found Gaussians that sync well to your channels. I believe this is an important statement. Gaussians should validate your channels. But these are my opinions.
+
+If I understand PV and have described this properly, Increasing/Decreasing DOMINANT Gaussians are important to recognize. Although this is probably true at any fractal, I'm really talking about Gaussians that are wider than a bar or two. Sure, tapes operate, but I'm talking about Gaussians we see in the trees and Forest.
+
+I've attached a "theoretical" Gaussian/PV chart. In the Up channel, there are 3 "wide" Gaussians. And the dominant peaks are decreasing. What's happening here? Well, Price is moving higher on lower/decreasing BLACK volume. Right? And note the channel is "operating". PV says anticipate CHANGE when the Price trend is UP and the Volume trend is DOWN (decreasing). So, anticipate CHANGE.
+
+In the down channel, there are again 3 wide Gaussians. But this time, the dominant peaks are increasing. Price is moving lower on increasing RED volume. PV says a Price trend will CONTINUE if the Volume trend is UP (increasing). So, anticipate CONTINUATION or NO CHANGE.
+
+https://www.elitetrader.com/et/attachments/pv4-png.41496/
+---
+
+Spydertrader responds
+
+---
+With respect to your interpretation of the Jokari Matrix (See Attached), you appear to have the correct understanding with respect to the Price-Volume Relationship. In addition, your charts provide a clear example of the phenomenon of 'overlapping trends' and how this overlap validates the various resolution levels. However, I caution your viewpoint with respect to 'operating channels.' Channel - Gaussian Synchronization exists within a binary framework. Channels and Gaussians either sync, or they do not sync. If they do not sync, then you have an incorrect channel. No varying degrees of Synchronization exist. Just as we see the fractal nature of channels on your chart, so too, do Gaussians exists within this same fractal framework.
+
+By example, if Price exits a right trend line on decreasing volume, you have a clear indication and signal from the market. The signal says, "You have an incorrect channel." Even if no possible signal existed prior to that point in time, even if no logical method of drawing the new (or fanned in this case) channel existed before this current point in time, the market has spoken loud and clear.
+
+Gaussians and Channels must always exist within a state of Synchronization. If they do not, a mistake exists somewhere, and requires an immediate fix. Either, the trader has drawn in an incorrect channel, or the trader finds themselves monitoring on an incorrect Resolution Level.
+
+Instead of viewing Synchronization as a 'better or worse' phenomenon, try making the ever-so-slight shift to a binary paradigm. Doing so may help provide some extra clarity as to how the market unfolds, as well as, how price heads in a direction because it can only head in that direction.
+
+If you don't see the bold type yet (as you view the market), don't worry, you will. :D
+
+Again, nice work with the Jokari Matrix and your charts. 
+---
+
+Moving on to the next topic in the syllabus
+
+---
+04/01/2007
+
+Stretch / Squeeze
+
+With the arrival of April (and oddly enough, April Fool's day), we move to the next portion of our syllabus - Stretch / Squeeze.
+
+What is Stretch / Squeeze (STR/SQU), and how does it work? Why does STR/SQU create a dangerous situation for those individuals who choose not to use it correctly? How does one calculate STR/SQU?
+
+To understand STR/SQU, one must first understand how the futures and cash markets interact. In a general sense, STR/SQU seeks to provide a 'signal for change' based on fair value in relation to the premium. For Jack's explanation of STR/SQU, see this post. For a detailed discussion from last year regarding STR/SQU, review this discussion.
+
+STR/SQU creates a dangerous situation for a trader who fails to use it correctly because doing so places the trader on the wrong side of the market. As I discussed in this post, a trader on the correct Resolution Level only monitors change at certain 'Action Points' throughout the trading day. Just as we have seen with all other tools, we also need to use STR/SQU only at those same 'action points.' In other words, using STR/SQU at the incorrect time can cause negative results.
+
+To calculate the STR/SQU we use the following formula:
+
+((YM07M -INDU) -'offset')
+
+Several methods exist for calculating the 'offset' value. Some have chosen to use the 'premium' value from indexarb.com, while others, choose to simply use the offset created by the difference between the YM and the INDU to 'zero out' the formula. In this fashion, one can chart the STR/SQU value over time (using a one minute chart of Histogram design). Mak has used a third method for STR/SQU comparing the ES to YM while adding some IF1IF2 logic for good measure. :D Determining which method to use for each individual trader, best results by, determining which method works within a specific charting platform (or Excel).
+
+For Qcharts users, Place the following formula (copy it exactly) into a quotesheet, and create a one minute chart of that formula (in Histogram Style). See attached screen capture.
+
+Please, remember to recalculate the 'offset' value (at minimum) prior to the beginning of each market day. On occasion, one will need to recalculate the offset intra-day. When you see the STR/SQU values 'skewed' to one direction or another, you'll know it is time to recalculate.
+
+I calculate the 'offset' value using the close of the 15:58 PM Eastern Time bar for the YM and the close of the INDU. I recalculate during periods of calm (e.g. CCC or no price movement), when noticing my histogram skewed away from the zero line.
+
+In an environment where the futures lead the cash, we say STR/SQU provided a signal when we see levels exceed +2 (Stretch) or fall below -2 (Squeeze) on our chart. In other words, STR/SQU provides both signals for continuation and change. When STR/SQU falls within the -2 to 0 to +2 zone, we say STR/SQU sits at neutral.
+
+By example, if a trader had just entered short, a 'Squeeze' signal (below -2) on STR/SQU provides continuation. However, had the same trader entered long, the same 'Squeeze' signal (below -2) on STR/SQU, provides a signal for change. Keep in mind, we use STR/SQU only on our 'action points' as determined by our individual Resolution Level.
+
+O.K. So where do we go from here? Spend some time monitoring STR/SQU through the day. Learn how it can provide two different signals within the same bar during periods of High Volatility. Note also, how such a fine level monitoring (Bug Level) currently sits far beyond our current focus. Take some notes to 'see' how STR/SQU acts around FTT's, Point Threes and Spike Bars. In other words, spend some time learning this new tool before working it into a regular position within your monitoring paradigm.
+
+Lastly, If a trader has not yet spent the appropriate time monitoring the YM and the ES, or if a trader hasn't yet mastered PRV Volume, Price Channels and Gaussians, then one should not add STR/SQU until completing the previously mentioned tasks - and practiced to an appropriate level of proficiency.
+
+I hope you all find the above information useful.
+
+https://www.elitetrader.com/et/attachments/str-squ-jpg.41742/
+
+Q:Permit me a comment, as I once implemented this idea in NQ. The fundamental problem is that premium rises as price rises, and premium falls as price falls, all very slowly. 
+A:1. Your assertion above fails to account for several variables - one of which is when the cash and futures invert. 2. The temporary changes in premium value provide superior signals during periods of odd harmonics (See Jack Hershey, Grob109, Bubba7). 3. We seek to monitor the temporary differences which materialize from time to time, and not every wiggle, head-fake and / or short term retrace (at this point in the learning process).
+
+Q:Therefore your approach of periodically adjusting the offset is weak at best, and at worst masks the more subtle changes of premium on a faster scale that you are looking for.
+A:Adjusting the offset from time to time places the formula back at the 'zero' line when signals become skewed in one direction or another. Adjusting does not mask subtle changes. More importantly, adjusting the 'offset' (when needed), prevents the development of 'false' signals.
+
+Q:Ultimately I found the whole exercise to be a waste of time, as all it did was reinforce what you can already see happening in price and volume. 
+A:Perhaps, we could agree to allow others to determine their own value, rather than, have someone of dubious credibility proclaim the entire exercise 'a complete waste of time' each time I introduce a new monitoring tool? After all, you have gone on record as saying your efforts amount to nothing more than dissuading others from learning what you so often already use.
+---
+
+As Spydertrader refined and simplified this methodology as he went along, he discarded this indicator as well. I never found it to be of any use.
+
+More Insights
+
+---
+04/28/2007
+Jack often recommends waiting until bar 4 of the day before beginning to trade. Waiting allows the Futures markets to 'sync' with the cash and affords a trader the opportunity to 'see' the market as it begins to unfold before taking a position.
+
+As to what I look for at the open, I want to see continuation or change of the previous day's sentiment, and enter a position accordingly. On most days, we can easily see change (or continuation) of the previous day's sentiment (either AH or pre-market) by simply monitoring YM - before the opening bell. However, occasionally, we see where the market hasn't quite made up its collective mind with respect to continuation or change. On these days, we see the market open inside the previous day's final bar (or final several bars). In such a circumstance (what some professionals refer to as 'a split open'), I wait for the market to 'break' in one direction or the other.
+
+On Friday, the market appeared to be saying change from the previous day, and then on bar two, the market said change again. Once one recognizes the market hasn't created an FTT, but rather an HVS, we (as beginners) needed simply to 'wait' for direction to reveal itself. More advanced level traders would have traded each bar (or even Intra-bar) 'slaloming' back and forth until Price exited the lateral. As beginning traders, we want to spend more time observing than trading. we want to learn from Friday's open how we can handle such an environment in the future. We need to make sure we use all the tools available to us and find a sufficient data set which allows us to reach a conclusion of continuation or change.
+
+I can say, having the DOM as a tool does assist the trader to 'see' not necessarily the HVS sooner, but rather, the signal for change sooner, and as such, provides the ability to 'slalom' through an HVS. Even if you choose to simply hold through an HVS (as I often do), having the ability to 'see' price bounce between two extremes in a single bar (and knowing those extremes in advance) instantly alerts your brain to the fact "a possible lateral is forming here." After you 'see' this phenomenon unfold enough times, you (and your brain) automatically makes the connection from lateral to HVS to flaw to hold (or for more experienced traders, slalom).
+
+Combine DOM with STR / SQU and Volume which shows decreasing red and black bars, and you have all the information you need to stay on the right side of the market.
+
+---
+04/28/2007
+
+Sometime in late April, I called Spydertrader at 9:30 EST/6:30 AZ. For four hours, he described the market me as he was trading. While we were on the phone, I followed him bar to bar as I watched my screen. Every single prediction that he made, immediately came true. It was as if he was describing the market the day before! He had full awareness of nearly every tick!
+
+More insights
+---
+Since a number of people appeared to have missed the HVS Continuation on Friday, I wanted to take a moment, and hopefully, provide some points of clarification.
+
+As we know, an HVS results from lateral Price movement, or as Jack says, an 'Even Harmonics' situation. We also know (as beginning traders), lateral price movement means continuation requiring the trader to take the following action: Hold. Certainly everyone can understand the concept of "holding through lateral Price movement." Why then, do we often see such confusion with respect to the HVS Price formation? Perhaps, the answer resides from confusion over which direction Price initially entered the lateral channel.
+
+As discussed previously, we can distinguish an HVS from other Price formations based on the Volume data. We see both decreasing black and decreasing red volume within an HVS (See Yellow highlighted area of attached chart). Once recognized, a beginning trader simply holds in the direction of the current trend. Now, that sounds easy enough, but how (in real time) can a beginning trader determine which direction (long or short) the current trend represents? The answer resides in Price.
+
+How Price enters the lateral channel determines how Price exits the lateral channel (unless an overriding signal for change develops within the lateral channel itself). In other words, If Price enters the lateral channel long, Price exits the channel long. If Price enters the lateral channel Short, price exits the lateral channel short. In both cases, the lateral channel represents continuation: (Hold).
+
+We see two such examples on the attached chart snippet (pinkish arrows). Example One: At the open on Friday, we see Price gap down and immediately enter into an HVS. On Bar Four, Price heads lower as it exits the lateral forming an FTT on bar Five. Example Two: On Bar Eight, Price creates an FBO as it bounces off the 20 SMA, reverses, and heads lower into an HVS. At the end of the HVS (Bar 13), Price heads lower breaking out of the lateral channel. Again, the lateral channels represent continuation of the Price Trend in both examples.
+
+Unless the market provides an overriding signal of change (FTT / FBO) within (or at the end of) a lateral channel, the same dynamic operates at, around and within all Lateral Price Channels.
+
+As always, annotating correct Price Channels (which always match Gaussian Volume Formations) place the trader in the correct mental framework (mindset for lack of a better word) to 'see' the current trend. Note the Brown Down Channel on the chart snippet. This channel represents a 'steeper' carryover channel (and one I neglected to annotate on my original chart). By annotating this 'steeper' Point Three Channel, we can easily see how Price enters the Lateral from the short side as our FBO becomes a Point Three of the down trend. Had we annotated correctly, even if we missed seeing the 10:05 Bar (Bar Eight) as an FBO, everyone can most certainly 'see' it is a Point Three Down Channel. Clearly, a long position, in such an environment, places the trader on the incorrect side of the market.
+
+In summary, Lateral Channels may represent left to right traverses of both Up and Down channels. Determining which trend one needs to follow, and how one arrives at the right side of the market, results from careful consideration of Price. Even if one believes they 'see' the market correctly, a trader needs to remain mindful of the possibility something remains amiss. However, if we note the direction Price entered the Lateral Channel, we can anticipate the correct exit.
+---
+
+Continuing
+
+---
+04/30/2007
+
+I want to thank everyone who spent time answering my Housekeeping Questionnaire by posting their viewpoints to the Journal, as well as those, who sent me their opinions via PM or email. I appreciate your efforts and consideration. If you have not yet had an opportunity to respond, please feel free to do so. The process not only helps me to 'see' where we need to go next, but also, it helps each individual 'see' where they need to focus in order to make the next step.
+
+I realize many reading along want to move forward and begin to study the DOM and learn how it provides signals for change. Some have already moved into this arena. Before I posted my questions today, the vast majority of individuals who sent PM's, IM's, emails or posted their thoughts about moving forward, felt ready and eager to forge ahead. However, after reviewing the posts from this afternoon and this evening, I see many opportunities for improvement. In other words, while each individual may feel ready, it doesn't necessarily follow that they are ready to move onto the next step.
+
+In addition, It is at this very point (during past attempts at transference of these methods) where the "One More Tool" Phenomenon has manifested itself. I have seen the same sequences develop within this thread as well. Already, I sense many believe, 'If I only had (Insert Tool Name Here), I could improve and become profitable."
+
+Nothing could be further from the truth.
+
+When Jack traded these methods (on hand drawn charts, mind you), he only had the S&P Futures, The DOW Futures, Channels, Gaussians and STR / SQU as his tool set. He did not have 20 SMA, MACD, Stochastics (of any flavor), DOM, T&S, or Tic Charts. As a result, it only stands to reason, that we should be able to do the same.
+
+Therefore, after careful consideration, and after thorough review of many posts and charts shared across the last month, I feel delaying the introduction of the DOM until next month, while at the same time, spending the month of May focusing on the fundamentals required to trade these methods profitably provides the best course of action needed to create a strong foundation for success. I understand some may feel disappointed that we (once again) have delayed moving forward, but if people experience difficulty now, it certainly doesn't become easier as we add the fine level tools. Much better to fix things now, rather than, wait until later.
+
+To that end, I have a request for each of you.
+
+While reviewing many of the responses, I noticed some people had experience in one area, but lacked proficiency in another. Each respondent had different areas of expertise and different areas where they experienced challenges.
+
+Those of you who feel you can easily 'see' things (using one tool or another or all the tools) as they unfold, please take a moment to attempt to articulate why you 'see' the market as you do. If you still have difficulty in one area or another, leave that part out for now. Try to express as clearly as possible how you Draw Channels, Annotate Gaussians, Use PRV, Use YM, Use Str / SQU to assist you to locate the FTT or Point Three. Please discuss areas where you feel you have a proficiency in an effort to help those who have difficulty. If everyone contributes in this fashion, each post provides the assistance needed for another trader. Those of you who feel you cannot 'see' things clearly, please attempt to articulate (as clearly as possible) how you monitor and make decisions throughout the trading day - include how you decide to finally 'take action' on a trade (mentally, for real or on a sim). In this fashion, others who do have an expertise in one area can 'see' how your monitoring and decision making differs from their own. As a result, we as a group can provide assistance to each other in a much more rapid and helpful manner.
+
+Use charts where possible.
+
+Also, if anyone sees something during the trading day they find confusing, please post the time and situation you found challenging as soon as possible. In this fashion, I can focus in on an explanation - similar to Bundlemaker's Chart and Question with respect to Friday Morning's HVS.
+
+Lastly, I plan to review any response made to the 'Checkup Questionnaire' and seek to provide some additional clarity with respect to the areas of challenge mentioned in the individual posts. In addition, I plan to take each area identified as needing improvement and provide examples of correct vs. incorrect use of the tool or annotation, as well as, provide explanation as to how one should use the information. In other words, I plan to reinforce the importance of trading in the NOW, rather than, 'seeing' things after they happen.
+
+I appreciate the patience afforded me by those who feel the time has come for them to move forward with their studies, rather than, undergo a review. It is not my place to point out who should, and who should not, begin to study the DOM. I leave that choice up to the individual trader. However, I strongly believe this delay provides everyone a benefit. Those that help to assist others will definitely see the benefits of the 'See One, Do One, Teach One' Paradigm - as they reinforce that which they already have internalized. Those that need assistance in one area provide benefit to another, while receiving assistance from someone else. Following such a process makes everyone a winner in the end.
+---
+
+
+Moving on to the next topic in the syllabus
+
+---
+Depth of Market (DOM)
+
+Our first foray into the World of Intra-bar Signals of Change brought the STR / SQU Indicator into our Toolbox. Unfortunately, STR / SQU only brings us so close to the actual signal of change. STR / SQU certainly isnt a scalpel, and although quite effective at the appropriate time, it only provides a broad signal. However, with the use of the DOM (and its partner - T & S), we have the ability to anticipate signals of change before they occur. In this context, STR / SQU then can provide a confirming signal  again when used appropriately. While I plan to roll out different aspects of the DOM over the next few days, I wanted to provide a place where everyone can begin to use this tool.
+
+As I always, I expect everyone to monitor the DOM at first  noting the changes in the various levels as they appear over time. This does not mean stay glued to the DOM all day.
+
+We want to look for a wall of contracts on either the Bid or the Ask side.
+
+As Jack has often noted, the minority rules this situation. When Price encounters a DOM Wall, Volume must come in and eat through the wall (or contracts must be pulled off the Price Level) before Price can proceed through this Price level. In other words, if the wall remains intact, we can anticipate change. If size eats away at the wall (without other contracts replacing those filled) we can anticipate continuation.
+
+Imagine taking a bucket of water and dumping it onto your kitchen floor. The water spreads out in all directions, right? Now, place a brick on the floor. Dump the water in the same spot. Notice how the water hits the brick  and bounces away. Remove the brick, and the water can, once again, head in the direction previously occupied by the brick.
+
+In essence, the above example provides an excellent analogy for what we hope to see using a combination of The DOM and T & S. We want to monitor to determine if our wall remains in place, disappears entirely or moves to a different location. For now, we should focus on monitoring for when a wall remains in place vs. disappears. This leaves us two questions: What do we look for (the wall) and when do we look?
+
+In an uptrend, if we notice a wall on the Ask (See Attached), we can anticipate change as long as the wall remains in place.
+
+Please, do not assume the levels shown in the above examples to be absolute in nature. The numbers of contracts on a wall are less important than the changes which take place across the Bid / Ask pair.
+
+How do we know if we have size eating away at the Price Level or if the spoofers (those individuals who fake orders on the DOM) are pulling their contracts? We can see this through the use of T & S (Time and Sales). If we have a wall decreasing its size without a corresponding trade on the T & S, then we can safely assume the smart money has decided to pull their contracts in anticipation of Price continuing the trend. The same is true when we see multiple trades of size (greater than 50 contracts) eating away at the DOM Wall. Normally, youll see a combination of these two (pulled contracts and size hitting the wall) when the market finds itself in continuation mode. If we see, no (or very little) size hitting the wall, and the wall remains stable (no, [or few] pulled contracts) we can anticipate change as the smart money anticipates Price heading in the opposite direction.
+
+O.K., so, when do we look at the DOM?
+
+For now, I want you to look at the DOM at the extremes of price  meaning at the Right, or at the Left Trend Line. Once you have witnessed the creation of, and how price reacts to, a DOM Wall, then, and only then, should you place the DOM into your Toolbox.
+
+Once in the Toolbox, the order of use works like this:
+
+1. When ES approaches a trend Line, look to the YM.
+2. If the YM is approaching either of its Trend Lines, look to the STR / SQU.
+3. If STR / SQU sits in neutral (-2 to +2), look to the DOM / T&S.
+4. If The DOM shows a wall, monitor that Price Level by watching the number of contracts on that Wall and Monitoring what (if any) size hits the T & S.
+5. If the wall comes down, we have continuation.
+6. If the Wall remains intact, we have change.
+7. Take appropriate Action (Hold or Reverse).
+
+The above information should get everyone started.
+
+I plan to have additional information posted over the weekend, but for now (and even after I post the additional information), everyone needs to focus on quickly locating and then determining continuation or change based off the DOM Wall remaining in place or not.
+
+Lastly, as with all the other tools, we should only use these tools at the appropriate resolution level in an effort to avoid heading too far down the rabbit hole. Trust me when I say, now that we have Intra-bar tools at our disposal, its now easier than every to follow Alice and head rapidly of the reservation. 
+
+
+https://www.elitetrader.com/et/attachments/wall-jpg.44871/
+
+---
+
+Similar to STR/SQU, this was also dropped as the framework became more streamlined.
+
+
+A visual example of Hitch
+
+---
+06/01/2007
+
+https://www.elitetrader.com/et/attachments/hitches-gif.44948/
+---
+
+Q/A
+
+---
+06/02/2007
+
+Q:Would anyone care to give a brief (if this is possible) explanation of Harmonics? 
+A:I apologize for the delay in responding. I wanted to locate some nice examples before providing an answer.
+
+With respect to Odd and Even Harmonics, we want to envision Price Bar formations which appear similar to a particle wave formation. By 'seeing' Price Bar formations in such a fashion, we can correctly anticipate the signals for continuation or change. Odd Harmonics appear at tops and bottoms of trends, while Even Harmonics appear within the trends themselves. As such, Even Harmonics represent continuation and Odd Harmonics represent change. Below, I have attached several examples of the wave formations depicted by Even and Odd Harmonics. In addition, I have provided actual chart examples of these phenomena.
+
+Odd Harmonics
+
+In the world of physics, we see Odd Harmonics producing both Square and Triangular Wave Formations. In trading, we see these same formations developing at Tops and Bottoms of trends. As such, Odd Harmonics represents change. Note both 'Spike' Bars (Triangular Wave Odd Harmonics) and Double Top / Bottoms (Square Wave Odd Harmonics) form at the ends of both up channels and down channels.
+
+
+Turning back to the world of Physics once again, we see Even Harmonics form a continuous wave movement with even frequency and amplitude. Note how Even Harmonics form a nice Lateral Channel (Yellow Arrows). We see the same thing in the world of Trading. Even Harmonics produces Lateral price Channels, and as a result, we hold through these laterals as we see them as continuation.
+Lastly, in an Up Trending Market, we can expect to see more Triangular Wave Odd Harmonics at the Tops and More Square Wave Odd Harmonics at the Bottoms of trend channels. Many refer to this phenomenon as, "the market appears toppy." The Triangular Odd Harmonics occur more frequently at the tops because of swings in Market Sentiment. People get a little nervous around their perceived 'tops' and want to 'bank' their profits. As a result, we have many market participants all rushing for the exits creating wild swings in price Volatility. Whereas, at the bottoms of these trends, market participants have a more relaxed attitude (after previously banking their money) and take their time entering in a more 'orderly' fashion (no need to rush).
+
+The opposite effect occurs in Down Trending Markets where the Square and Triangular dominant formations simply switch locations. In a Bear Market, Triangular Wave Odd Harmonics occur with greater frequency (no pun intended) at the bottoms of channels, and Square Wave Odd Harmonics occur more frequently at the 'tops' of trends.
+
+Tools
+
+STR / SQU often provides an extremely clear signal for change during periods Odd Harmonics. DOM Wall locations often provide early clues to periods of Even Harmonics.
+---
+
+Spyder's examples of harmonics in the markets:
+https://www.elitetrader.com/et/attachments/doubletop-jpg.44984/
+https://www.elitetrader.com/et/attachments/spiketop-jpg.44985/
+https://www.elitetrader.com/et/attachments/ccc-lateral-jpg.44986/
+
+
+
+I'm not sure if anyone, Spyder included, really understood this concept. Jack often used scientific and mathematical examples as methaphors i.e. Gaussians. My best and simplistic understanding of even/odd harmonics is the two images below. Objectively evaluate this. Nevertheless, this is another example of an unnecessary complex addition that not only did not add much to understanding of PVA concepts, but very much confused it!
+
+I early July, Spydertrader traveled to Tucson for a long term stay. Several individuals who were ET posters and lurkers went with him. One or two of them were programmers and they were there to confer with Jack in order to automate this whole framework. At this point Spydertrader is immensely successful in this ES trading and feels confident that he can make a lot of money through discretionary trading. As he told me, he felt that he can 'own' every market when the framework became fully automated.
+
+Continuing
+
+---
+I originally labelled the attached Flaw a stall (due to the Price Volatility), but after further review, I decided the attached Price action provided the best example of a Hitch to date. Keep in mind, Hitches normally have 3 tic or less volatility. The attached examples shows 4 tics of volatility technically making it a Stall. However, for the purposes of education, it fits the mold near perfectly. The Volume levels of the Hitch appear skewed in this example due to End of Day Effects, but I am sure everyone can 'see' the example listed below.
+
+https://www.elitetrader.com/et/attachments/hitch-jpg.46869/
+
+---
+
+Moving to the next topic in the syllabus
+
+---
+08/02/2007
+
+The Tic Chart
+
+As we move into the August portion of the syllabus, we begin our study of our final tool for these methods - the tic chart. As the DOM before it, and the STR / SQU before that, The Tic Chart represents an Intra-bar tool (the scalpel and scissors) far removed from the sledgehammer and the pick axe learned in the beginning months of this journal. The Tic chart provides the trader the ability to see the signal for change almost as it occurs in real time. In other words, the trader can now 'see' change and act upon it - almost to the very tic at which the signal for change occurred.
+
+In order to learn to 'see' this change take place, one must configure their Tic Charts accordingly. The best way to 'see' the Tic changes is to use a "One-Tic Range" chart. In addition, you want to set the color changes of these 'one tic range bars' so a tic up creates a black Price and Volume bar and a tic down creates a red Price and Volume bar. Be sure to set the 'no change' value to a neutral color (in an effort to remove any bias from the chart itself). In such a fashion, you'll be able to see both the Price changes and the Volume changes which occur at the tic level. Quotetracker works quite well for this task. Unfortunately, the folks over at Qcharts haven't been nearly as helpful (I'm sure Ezzy can elaborate here). So, for those of us still using Qcharts, The Medved's (Quotetracker) have an excellent platform for viewing the 'one tic range' charts - including Volume.
+
+Now, a bit of background ...
+
+As pointed out in a previous post, we can use tic charts in combination with other tools as a means to create comfort and confidence in the signals we receive. A trader can use STR / SQU, DOM and Tic Charts - in combination - to learn to 'see' the sequences which repeat over and over again in the market each day. In this manner, these tools become more of a training tool - used by the trader to develop the mental pathways needed to 'see' what must come next. In addition, a trader can use the combination of tools to 'confirm' a signal after entering into a position. Lastly, a trader can use different parts of the tic charts to look for signals of continuation and change.
+
+"O.K. Great, but what are we supposed to look for and how do we use the tic chart?"
+
+One need look no further than the hand drawn chart posted above to locate the classic signal for change as represented by the Price portion of the tic chart. However, Volume also plays an important role in the tic chart. Remember Gaussians? Well, they too exist at the tic level, and one can 'see' the Gaussian shifts occur within the ES five minute bar, simply by monitoring the Volume pane of a 'one tic range' chart. In other words, When a shift in market sentiment occurs, this sentiment shift is visible on the tic chart itself. Pretty cool, eh? Harmonics, Gaussians, Channels all exist within the 'one tic range' chart. Now, I'm not trying to suggest one attempt to draw trendlines on a fast moving chart like this, but if one has developed the ability to mentally 'superimpose' a trend channel onto the tic chart, you'll understand exactly what I am talking about.
+
+Here is how you need to go about learning to use this tool. First, spend a few days, maybe a week or two, simply monitoring the tic chart throughout the day. Get to know how the ebb and flow of the market materializes at the tic level. Make note of how the Gaussian formation develop and change when sentiment changes. Note how price enters and leaves various market formations (hitch, dip, stall, HVS etc.). Pay special attention to the sequences of events which occur with the STR / SQU, DOM and Tic chart.
+
+After spending some time learning how the tool functions, then place it into the list of tools to use throughout the trading day. As with other Intra-bar tools, one can receive multiple signals within the same five minute ES bar (during periods of extreme volume). Keep in mind what signals correspond to your individual resolution level. Begin with the ES, and sweep through the various data sets in an effort to locate the signals for continuation and change which exist on all monitoring tools.
+
+While I am sure many will have questions with respect to what the tic charts tell them, by monitoring both the ES and the YM tic charts for a while, looking for the information pointed out above, I'm confident most will find the charts an invaluable addition to their trading toolbox.
+
+As we move forward in the month, I plan to post some examples of these points of change.
+
+Q:My concern is that this tic "formation" is going to appear on any bar that closes several tics from its low. Of course, context is important but if we are anticipating an FTT, as in the attached example, I can imagine that this would encourage frequent false identifications and overtrading.
+A:Context always plays a role in whatever signal for change we hope to 'see' on our tools. However, volume pace plays an even greater role as to whether or not the situation you describe appears. As we move into higher levels of Extreme Volume, multiple signals materialize within each ES 5 minute bar. These Intra-bar signals occur, from time to time, within wider range Price bars. Since we have now entered the Intra-bar world, the answer to the question, "What must come next must be an Intra-bar answer - and not a full bar or multiple bar answer.
+
+Q:The attached chart shows stretch, a wall on the DOM, ym FTT vol, and the tic "formation" but the net result was nothing like a turn. Ideally, as these new tools enable us to identify FTTs more quickly, it would help if they also reduced the likelihood of misidentification. Was this a case of "one that didn't work out" or are there other clues that would have avoided a reversal at this point?
+
+A:Keep in mind that these tools are not designed to locate FTT's. They are designed to locate 'signals of change.' FTT's do represent a 'signal of change,' but FTT's are not the only signal of change (a topic for another month). For now, focus on differentiating the differences between continuation and change using this specific tool. Later, you'll have the ability to differentiate all signals of change from one another by arriving at a different answer to the question, "What must come next?"
+
+I hope the above provides some clarity.
+---
+
+Spyder describes what prompted him to trade futures
+
+---
+Q:Spyder can you give us a little background about how you proceeded to move into futures. Did you just annotate for a few months before ever actually trading? Did you start right off with always in or did you just do point threes for awhile or some other partial strategy? 
+A:
+Just over a year ago, I received an invite to attend a meeting out in Tucson. The participants of the meeting, for the most part, were individuals who wished to work together in an effort to nail down cold the 'Futures Methods' and to help build a web site. Prior to that meeting, I had never even looked at a Futures Chart. I had attended some of the Paltalk Futures Discussions back 3 or 4 years prior, but it all sounded so confusing back then (2003). As a result, I chose to stick with Equities. When I arrived at the meeting last June and looked at my first chart of the ES, I watched in amazement as I could 'see' the same patterns and sequences (I had followed for 3 years trading equities) repeat, over and over again, in futures. The difference was - what took a month in Equities to develop occurred in the span of 30 minutes on the ES.
+
+So, I began to call the market during the meeting. "Better get short guys, that is Peak Volume right there. The market is going down," I'd say. Or, "That's a 'Bruno R' set up, so you all need to be long." Time after time, my ability to catch the turns seemed almost uncanny. To prove to myself that this wasn't just some fluke, I continued throughout the day to repeat the process, and then, I did the same thing the next day. By the end of the meeting I realized I needed to learn how this stuff all was supposed to work. In other words, I could 'see' the signals, but I had no idea why or how I could 'see' them. Because I had never read any of the Futures stuff, I then had to ask questions of all the others in attendance, "I'm I supposed to look at this indicator, or that? Why do I care about Volume again? Sweeps Chart? Huh? WTF is a damn flaw?!?!?!" I also had to learn the new vocabulary (Gaussian?? WTF is a Gaussian?). The same road you all travel now, I travelled last summer.
+
+My problem was this. I could do it from the start, but had no idea why or how. The reason I could do it was that I had spent three years 'seeing' the same signals on Equities without recognizing it. In other words, I knew when to exit on Equities ("Well that Stock looks like its moved far enough. Time to sell."), but had no idea why I knew (it was because of an FTT it turns out).
+
+As a result, I spent June until November (2006) trading and learning to follow the steps to knowledge. I started learning to draw channels (and oh you should see some of my crappy channels from back then), and followed Jack's Indicator Sequences" logic, but something seemed to be missing. I used all the tools, but still, something wasn't there. I could trade (and trade pretty well - even in tight range days of late summer), but I still didn't know why. Sometime in November of last year, the light bulb flashed, the lightening bolt hit, the fog had cleared - however one wishes to describe it. I simply closed my eyes, mentally went back in time to the days 40 - 50 years ago when Jack traded this stuff full time, and peered over his shoulder to 'see' what things occupied his desk.
+
+As I mentally looked over Jack's shoulder back in the day, I could 'see' the contents of his desk. Phone, Pencils, a whole lot of Butcher Paper to draw the charts, Ruler to draw the lines. Now, what was on the charts? Hmmmmmm. MACD? Nope. Stochastics? Nope. T & S? Tic chart? DOM? Nope. Nope. Nope.
+
+That left Price, Volume and maybe Str /Squ. O.K. So If Price and volume is there, that means Channels and Gaussians need to be there too, but what could Jack be looking for? What 'signal' did he hope to find? AHHA!!! The FTT!
+
+After snapping back into reality and the present day, I immediately reviewed all my trades (posted to the Final Page of Journal One) to see where the FTT's fell. Sure enough, if I missed an FTT on an equities Trade, Price always went against me and I lost money, but if I caught the FTT, I did quite well in the trade. Once sure I had found what made the whole process work (differentiating between continuation and change), I made this post which described my 'overall' understanding of the methods. Since then, I have from time to time, stumbled across several AHA! Moments derived mostly from occasions when one part of my brain allows the other part of my brain in on what it already knows. In addition, I have shared everything I know (among these many pages) with respect to how I view the markets and 'see' the methodology unfold in real time.
+
+To sum up this rather long story, many similarities exist between the road I travelled one year ago, and where you all find yourselves now. Differences exist as well. I stumbled through the same questions (only with answers scattered across ET and USENET) and relied on the generosity of others (Aurum, excav8Tr, Ireland, Jack, Koamana, Liz, Mak, Mikeytrader, Nwbprop, SVRZ, Txuk and a host of other usernames) to answer my questions at the time. The difference is I had three years of experience using the same methods in a different market. As a result, I understood things much faster, and I could 'see' things much clearer.
+
+Believe me when I say, everything I have posted in this Journal has, at one time or another (at one location or another), been posted by someone else in the past (going back all the way to 1998). I simply filled the role of 'Rosetta Stone' and helped with the translation. Hopefully, many have found such a role useful to their endeavors.
+
+----
+
+Q&A
+
+---
+08-04-2007
+
+Q:Some of us are interested in improving our trading by using channels, volume and whatever else we can glean out of these posts so, imho, entries and exits should not be excluded entirely because if your are not "always in" exits and entries are pretty important. If we are not to discuss these things here please let me know. 
+
+A:Entry and Exit fall under the category of execution commands. The market doesn't provide execution commands. The market provides signals for continuation or change. The trader then translates the signal for change into an execution command (take timely action). One must differentiate between the two. In other words, once one can understand the differences between continuation and change, one does not then need to decide between SCT or not. At first, it will seem a gradient situation (some signals appear clearer than others), but over time, all moves into focus. One does not choose to make the Journey to SCT or not. SCT is not a destination, it is a result of the learning process. To believe one can decide to cut the Journey short places unneeded mental roadblocks in one's way. What Dkm appears to be saying is, MADA already has an execution component. Looking at the market for 'Entry' and 'Exit' Signals is like asking The Pope directions to the Best Brothel in Rome. You might receive an answer, but you have no guarantee it will be an answer you like.
+
+Again, it isn't that nobody is allowed to discuss entry and exit. I do plan to cover execution later this year. However, as pointed out above, focusing on Entry and Exit (as signals) places your mental state about a human hair's width off from where it needs to be. 
+---
+
+Moving to next topic in the syllabus
+
+---
+09-01-2007
+
+Flaws and internals summary
+-
+
+A. Hitch
+As dominant traverses proceed the price change there is, at first, an almost continuous
+advance. Therefore, from bar to bar, the offsets and the bar length repeat one after
+another. Progress can soften after a period of time and it shows up as a momentary one
+or two bar repeat. Repeat means that consecutive nearly identical bars show up. The
+bars often do not have the volatility of the prior advancing bars. Volume will flag
+somewhat preceding this phenomena. Then the price resumes its prior advance. The
+market has momentarily caught its breath, so to speak.
+
+B. Dip
+Dips are like hitches only they are more pronounced, meaning that a small noticeable
+retrace for one bar may occur. The corresponding volume flagging is more pronounced.
+
+C. Stall
+Stalls are longer hitches and the volatility may not be less than prior bars. Picture it as a
+definite pause and dwell period that occurs not too close to the left fractal channel line.
+Volume will oscillate somewhat by flagging and then refreshing and flagging again.
+
+D. High Volatility Stall
+This formation usually occurs near the limits of the markets range and early in the day
+when volume is brisk and the market opens somewhat near the prior days range. A
+high volatility stall can be traded at the rate of one cycle per two bars and it can be
+traded in both directions with a neutral bias. The tick length of the bars gives a
+comfortable value of profit and leaves room for market fills that may not be at the limits
+of the lateral values of the range of volatility in a bar.
+
+Q:Dip - When it refers to "volume flagging is more pronounced", is that compared to prior bars or is it comparing it to hitch volume since it started out comparing dips to hitches? (I believe it's the former)
+A:To prior bars ...
+
+Q:Stall - volume flagging, refreshing and flagging again. Is that within the same bar, a PRV reference?
+A:Yes. You'll often see a stall reverse within the same bar.
+
+Q:Does a stall need to traverse the same bar more than once - example open near the high, go to the low of the bar, then retrace and close back near the high?
+A:A stall doesn't need to do so, but it often does.
+
+Hitch:
+https://www.elitetrader.com/et/attachments/hitch2-jpg.49645/
+https://www.elitetrader.com/et/attachments/0511hitch-jpg.49646/
+
+Flaws and Internal Formations
+
+Before we proceed toward a discussion regarding Internal Formations and Flaws, let's try to clear a few items off the table.
+
+First, one cannot expect to know immediately upon the open of the bar whether or not one sees an FTT or a Flaw. Almost all Flaws start out looking exactly like an FTT. Only with the passage of time can we see the subtle differences which tell us, "What wasn't that?"
+
+Second, forgotten among the many discussions and side debates of this Journal is the fundamental concept which drives all trading of these methods: Volume and Price are inexorably linked to one another. The methods both graphically and literally show the changes in market sentiment over time. While channels do provide context, and Gaussians show the ebb and flow of volume Pace, everyone needs to evaluate every post, every tool, and every bar through a lens which differentiates between continuation and change.
+
+With that said, we can now begin.
+
+We need to understand at a fundamental level just what 'flaws' represent. To the Beginning Level Trader, flaws provide an opportunity to hold through periods of uncertainty. To the more advanced level trader, 'flaws' provide additional opportunity for profit.
+
+Why the disparity? The answer is simple: Time. Beginning Level traders have not yet had enough Time in front of a computer screen to 'see' the opportunities presented by 'flaws' and view these areas as confusing. I do not mean to suggest a certain quantity of Time flips a switch allowing all a great insight into the inner workings of market microstructure - far from it. What I am saying to you is, lost in all the sound and fury is the meaning behind the bar formations - continuation or change? It should not matter if the change is an FTT, flaw or formation. Can you not see how using Price and Volume in combination alerts you to what must come next?
+
+None of this is new stuff. It's all been posted before, in one form or another, on one web site (or USENET Group) or another since 1998. But let's see if we can't try to look at these things from a different point of view.
+
+Fundamentally, Flaws represent a minority opinion in the market place. Depending on the size of the trading accounts involved, and the conviction of the traders controlling those accounts, the market will react in several, ways.
+
+The Hitch represents only a handful (compared to the entire market) of traders who have decided, on their own or in collusion, that the current trend has run its course. This small (again in relation to the overall market) throw their weight, influence and money head first into the current trend. This activity (and it does not matter at this point of the trades represent a counter trend [reverse] move or simply an exit from the market itself), briefly stops the current trend (temporarily), but this particular group of traders doesn't have the numbers (or economic clout) to bring about a trend reversal on their own. They need others to follow their lead. Since nobody follows, we see very little range in price and significantly less volume than the previous bar. The result: a temporary shift in market sentiment and a very small range with respect to Price. Since nobody followed, the temporary trend stop (or small reversal) ends, and the dominant trend resumes along its previous pathway.
+
+The Stall, on the other hand, has a few more people behind the move. A few larger accounts, a little more weight, increased clout and cash, by the use of which, this group hopes to influence the market. While the stall group does manage to push Price a little further than The Hitch Group, they too find nobody willing to follow just yet. As a result, we see a little larger Price move (when compared to the Hitch), but very little volume (normally) when compared to the previous bar. Of course, just like the Hitch, the market resumes its previous course.
+
+I'll continue with this post tomorrow, but for now, look at the last chart posted. Study it long enough and you should be able to see differences (compared to what you already know about adjacent price bars) which allow for the differentiation between continuation and change.
+
+Continued Flaws and Internal Formations
+
+With Hitch and Stall understood, we move to the next example of temporary change - The Dip. Again (as with Hitch and Stall) a minority of market participants think, feel, believe they know, the current trend has run its course, and the time has come for the market to head in the opposite direction. This group of traders has more money, economic clout, and influence (due to their relative larger numbers) than either Hitch or stall (Hitch < Stall < Dip), but not yet do they have the needed influence to motivate enough 'others' to follow. As a result, The Dip group effects change for a longer period of time than either Hitch or Stall, but The Dip Group does not yet have enough economic clout to 'change' the minds of enough individuals just yet and alter (longer term) market sentiment. Because their influence is greater than either Hitch or Stall, we see in the charts a longer period of influence (often 3 to 5 bars). Price pulls back forming a 'hat' or 'bowl' (depending on direction) and Volume drops off significantly as well (usually across several bars). If a Dip last long enough, one can often see a Dip end with an FTT - especially when watching a small traverse (limb or small tree).
+
+As you can see with these three types of flaws, each represents an ever increasing number of market participants who feel the time has come for a change in sentiment. It does not matter at this point if an individual participant chooses a reversal or an exit to articulate their respective view.
+
+The HVS, on the other hand, represents a dynamic slightly different than the previous three examples. With the HVS, you have a near 50 / 50 split with respect to how the market participants view the current trend. Support / Resistance, Long / Short, Bull / Bear, Up / Down, Good / Bad or Dog / Cat - it does not matter what terms one uses to describe the environment. What we see during the HVS is a battle between the two groups. "Things are great!" / "No, they suck!" "The market is gonna' make new highs!" / No, its going to crash worse than 1987!" "Less filling!" / "Tastes Great!"
+
+Back and forth, back and forth until one side capitulates deciding neither their opinion nor their capital can overwhelm the opposing group. Occasionally, one side gets a bit tricky and raises the white flag, regroups and comes roaring back a few tics later in the game. We have no need to worry about this trick as we see it play out in advance on the DOM (at the large walls). The important take home message here is we can spot an HVS by the decreasing levels of oscillating volume (red, black, red etc.). Price sometimes creates a lateral, but other times does not. One can trade through an HVS situation using expert level tools.
+
+CCC brings about another type of situation that differs entirely from the previous 4 examples. During periods of CCC, the market participants have chosen to not participate. They head to lunch, they leave for The Hamptons or they simply decide to wait until some scheduled News Event takes place (Fed Day). This lack of participation by the key players creates a scenario whereby noise has a far greater impact on each individual bar than during any other periods of the day. Risk has increased to the individual trader, and we, as students of these methods, often choose to exit this type of environment. We see this scenario manifested in the charts by flatlined price combined with super low (DU or VDU) level volume.
+
+More later .....
+
+---
+
+---
+09-02-2007
+
+Continued Flaws and Internal Formations
+
+Alrighty then, we have laid out the various types of flaws which pop up from time to time. We also see how Price and Volume play a role in differenciating a flaw from an FTT. In addition, we already know that flaws manefest themselves across dominant traverses, and they do so when a certain number (or contracts traded) decide the current trend has moved far enough. Lastly, we can determine what type of flaw with the passage of time using differencial analysis as to what the 'thing' cannot be and eliminating choices until we are left with the only thing it can be.
+
+Now, we do have other 'things' which crop up from time to time. These are not 'flaws' as we know them. They represent 'formations' of Price (and Volume) bars. These also provide the trader with instructions as to what must come next. Examples of these 'formations' include: Laterals and Pennents. The Pennents should be easy to spot (Flat Top, Flat Bottom and Sym). They begin with a two bar formation (but could last longer), and then Price Breaks Out in one direction or another. Now, we do not associate any sort of probability with respect to direction on a Pennent. We simply see the Pennent Formation as a momentary pause - a place in time at which the market has chosen to 'reset' and start again.
+
+The same holds true with Lateral formations. A wide range bar followed by multiple bars - all of which remain inside the Price range of the wide range bar - creates a lateral formation. The wide range bar casts its 'shadow' until Price breaks free of the lateral formation.
+
+Both Pennants and Lateral formations almost always show decreasing volume from beginning to end of the respective 'formation.' Jack has lumped all these sorts of 'things' into what he calls - Internals (short for Internal Formations). Both Flaws and Formations comprise the group Jack calls Internals.
+
+If we look at the combination of Price and Volume and how each interacts with the specific 'Internals' examples. we can 'see' how one could view a flaw or an internal formation as a signal for change. with flaws, the signal is not of very long duration - a few bars at most. With formations, the signal is forthcoming. We have no movement now, but expect to have price change occur shortly. The only exception 9off the top of my head) is when Price leaves the formation boundary, but then returns. This is sort of like when Price exits the channel and then returns. With a channel exit and return, we call the event an FBO. A similar example occurs with formations. although we do not want to call the event an FBO (in an effort to avoid confusion with the channel FBO), a similar mindset needs to be applied.
+
+"Well we broke out but came right back in, now what?" Simply wait until the next bar and look for what we always look for - Price direction on increasing volume.
+
+More Later ...
+
+Continued Flaws and Internal Formations
+
+We know that most flaws form when volume significantly differs from the previous bar. I have often discussed how this significant difference in Volume at end of bar has a 'tipping point' around the 40% to 60% level when compared to the previous bar. In other words, if the current bar Volume has somewhere around 90% (or so) of the previous bar then we think, "This bar has all the markings of an FTT." If, on the other hand, we see only 10% of the Volume of the previous bar, we think, "This bar has all the markings of a flaw." The 40% to 60% of the previous Volume bar marks the point at which we distinguish between the two.
+
+Since the beginning of this Journal, we have all had a tool, that on many bars, allows us to know, within the bar itself, that we cannot possibly end up with an FTT on this current bar. The tool to which I refer is PRV. Note the flaws on the examples I have shown. Note The Volume Levels. Is it possible that at some point within the bar itself, one should know exactly what we see because Volume cannot make it to a level where it signals an FTT? or better yet, Volume cannot make it to continuation? Of course it is. Look at those Volume bars. Can you not see how one can most definitely know before the close of the bar?
+
+If I say, we must see a certain Volume level by end of bar, what must occur within the bar for the result at the end of the bar to occur?
+
+So yes, I did not specifically spell out in step by step fashion, complete with road map and atlas, exactly how one can arrive at knowing intra-bar. But I did most definitely, on more than one occasion, spell out exactly what was needed at end of bar.
+
+I apologize for assuming everyone could make the connection between the two.
+---
+
+---
+09-03-2007
+
+Continued Flaws and Internal Formations
+
+Note Friday's Chart, and focus on the areas outlined in Yellow. Note how Volume works when price breaks free of the Yellow Boundaries. Note also how a change in dominant Volume takes place when price exists in the opposite direction of the current trend. Using these formations, in combination with PRV and Price breakout, a trader can follow this crystal clear signal from the market with respect to which side of the market is 'the right side'
+
+How to spot these formations in real time?
+
+Let's start with Pennants (FTP, FBP & Sym). By definition, Pennants represent a three bar phenomenon. However, in the real world, most Pennants only form using two bars, and on the third, temporarily pause before breaking out. When you spot a forming Pennant (meaning it looks like a Pennant before the second bar has closed) draw in your Boundary lines. If Price moves out of the Boundary lines before closing on the second bar, simply delete the lines. With experience, you'll learn to spot these formations quickly without the aid of adding the Boundary lines.
+
+Once you do have an actual pennant, beginning with the open of the third bar, begin to watch PRV very closely. When PRV starts to move (to increasing over the previous bar), you'll know to take the trade. We expect Price and Volume to 'break out' of the Pennant, and resume translation. We also, want to be on the lookout to see if this formation aided in the creation of a Point Three Channel - where Point Three falls on the last bar of the Pennant.
+
+Now, what might go wrong?
+
+Price could exit the Pennant, bounce back (off a wall or STR / SQU could fire or something else along these lines) and close back inside the Pennant formation. We want to treat this just like an FBO - meaning we consider Price to not really have broken out, so we want to 'reset' and wait again for the BO from the formation.
+
+Price could also simply go into CCC and not break out. You'll know this rare occurrence by the extremely low levels of Volume. In this case, simply sideline and await the return of normalized volume levels. When we do have CCC, you'll want to watch for a Pennant formation on the end of the CCC. Convergence often ends in a Pennant.
+
+Lateral formations are a bit different. While certainly one can 'see' Volume playing its normal role with respect to driving Price, holding or trading within a lateral formation requires a bit of additional insight. Once the Lateral begins to form (series of inside bars),*** a trader needs to determine the range (high to low) of the formation itself. Calculated by the range of the first bar in the formation, one single needs to determine if enough a range exists allowing a trader to slalom within the lateral. I personally require a six tic range here, but Jack has often spoken of needing only five tic range. Your mileage may vary. Once determined that one can trade (via range calculation), a trader than needs to determine if Harmonics plays a role.
+
+The harmonics I am speaking of is not my adjacent bar harmonics, but rather, the Harmonics PointOne articulated in previous posts, and that which Jack has outlined in the past. I encourage a review for those who need a refresher.
+
+If Harmonics 'matches' up with the current formation, a trader may simply want to hold through this formation, as it often is nothing more than a non-dominant traverse. Again, your mileage may vary.
+
+Lastly, remember the drill a while back about determining continuation or change at the end of every bar? Well, now is the time to do that little exercise again. Only this time, the bars which give you confusion, set aside for later. Once finished with the exercise, go back, and see how many of these 'confusing' bars now apply to flaws and formations. Hopefully, armed with this current knowledge, you'll experience far fewer 'confusing bars
+
+Real life example of flaws:
+https://www.elitetrader.com/et/attachments/09-04-2007-es-5min-jpg.49746/
+https://www.elitetrader.com/et/attachments/09-05-2007-es-5min-jpg.49822/
+---
+
+Note that Jack has not yet introduced the two bar formations yet.
+
+
+Q/A
+
+----
+09-11-2007
+
+Q:How does this tie in with the requirement for volume to keep reducing as price continues its way to the RTL after an FTT? 
+A:For the sake of your example above, let's assume a trader catches the FTT at the exact point of change (be it exact tic, exact volume 'at some point' or at close of bar - doesn't matter). Now, what must come next? Just as you outlined, decreasing Volume must take Price back to the RTL. As long as this continues to occur, do you want to take a trade? Of course you don't, you are holding through awaiting the break out.
+
+1. Do I want to take a trade?
+
+2. Can I take a trade?
+
+If one receives a hold signal (based on one's resolution level) from the market, one would not, could not, should not want to take a trade. The 'at some point' test does not apply unless and until one arrives at the question, 'Can I take a Trade?" At the Forest / Tree level, we don't trade the Non-dominant Traverses (exception being after an FTT). Trading Non-Doms occurs at the Limb Level.
+
+Hold Signals (for this resolution level outlined above)
+
+Decreasing Non-Dominant Volume back to the RTL.
+Increasing Dominant Volume moving away from the RTL.
+Decreasing Dominant Volume with Lateral Price Movement.
+Decreasing Non-Dominant Volume as price moves from points 2 to 3.
+Flaws
+Formation Development
+
+Now, one might receive a change signal after any of the above, but certainly one would not, could not, should not want to take a trade should one already entered correctly after an FTT, and then, received any of the above data sets.
+
+Once entered correctly on an FTT, one cannot start to look for another FTT (on the same resolution level) until after forming a Point Three Channel. Otherwise, the trader has jumped fractals, and is monitoring on multiple resolution levels (falling down the rabbit hole).
+
+Know thy resolution level and deviate not from it.
+
+09-20-2007
+
+Q: wonder how many people following this journal went through the learning and internalizing of the JH's equity, and rocket / iceberg methods ...? Those journeys may be more valuable than they seam. 
+A:It turns out, learning Equities makes for a great 'warm up drill' for understanding Futures. While I didn't walk the path of the indicators (rockets and icebergs) with respect to futures, I did learn to 'see' the market via my experience trading Equities. However, one can still find great value in the Futures Threads of old.
+
+Q:How do I know which channel is the most valid forest level channel? 
+A:Think about this question for a moment.
+
+If you feel you have two valid Forest Level Channels competing for dominance, then does it not make sense that another tool could assit your ability to trade between them? We do not see this phenomenon very often (equal level channels competing for dominance), but this morning provides an example where one could see such an event unfold.
+
+Therefore, when one feels they have reached the limits the current resolution level (or tool set) provides, then one should know where one needs to apply a different tool set (or move to a different resolution level).
+
+Having said all this, the Gaussians do show which trend has dominanted, and they have done so all morning long. 
+
+09-21-2007
+
+Q:Unfortunately, when trying to identify an FTT, as in my example on p826, price does not BO on increasing volume. By definition, we wish to see reducing volume as price returns to the RTL. How is one supposed to handle colour oscillation in this situation? 
+A:I have my 'pages' set to 40 posts per page. As a result, I do not have 856 pages, so a link to your post, or a screen shot of the exact bars referenced would help a great deal. Until then, maybe this will help (maybe it won't, but I hope it does).
+
+A Pennant forms on decreasing Volume. As a result, the second bar in the Pennant Formation, often has significantly lower Volume than the previous bar. As such, it becomes very difficult for the subsequent bar to not show increasing Volume of the Pennant Formation Second (or subsequent, if the formation has more than 2) Bar. Why care about Pennants? Ask yourself what for sure constitutes change. Every time, without a doubt, you can always see it, never a mistake change. Draw it out on a piece of paper. Now, how do Pennants differ from this "yes, I damn well do know it" example of change?
+
+If it helps, draw out an example of continuation (Every time, without a doubt, you can always see it, never a mistake ) bar by bar. Then draw the change example. At some point, you have to know you have change after continuation. What is that point? I am not speaking about FTT's or FBO's or any 'vocabulary' words. What tells you when you monitor that you have change?
+
+Pennants provide the time where we, as traders, can gather our thoughts and determine what must happen next.
+
+At some point in a developing bar, price sits at a point in time where only certain things can occur next. As time passes, and the market eliminates possibilities we eventually arrive at a point in time where only one thing remains. (We did this with Flaws a while back) At some point in time (before we reach the 'one thing' moment), even the several remaining possibilities mean the same thing - either continuation or change.
+
+It is here, where we take action.
+
+By example, consider holding a short position in a down channel. Price heads lower rapidly stopping just before the LTL, and then, Price comes up slightly (2 or 3 tics) off the low after bouncing off a smallish DOM wall (you might not even have seen the wall or even use the DOM as a tool - doesn't matter). You begin to think, "Hmmmmmm. Possible FTT right here. Did I miss something? Is this just normal Intra-bar volatility?" Before you can sort out the answers, the bar closes and the next bar opens inside the previous bar. Of course, its color flips between black and red, creating all sorts of stress, and about every other second, the Price bar starts to look like one of them there Doji Star thing-a-ma-bobs. Over time you notice that Price 'seems' to spend more time red than black. You remember the 'Formations discussion' and think, "OK, Sym Pennant, so I wait."
+
+Before you can even arrive at continuation or change, Price must transition (even if for only a brief moment) to an FTP or an FBP before you can have a for sure change event. Jack has talked about this many times with his 'market Matrix' discussions. The market cannot jump around. It does not ever (OK, I did see this once on February 27, 2007, but that was surely an extreme day) run super fast in one direction, and then, come to a screeching halt. The market transitions from one mode to the next, so segment it off, and then, look for the signals. You already do this intuitively with channels.
+
+Bottom line, if you can differentiate (now with the assistance of formations) between the market modes, you do not need to know when you have an FTT. You simply need to know continuation or change. Hence, next months discussion on "Additional Signals for Change" on the Syllabus. work through the formations first, and then, see if that doesn't help you to catch FTT's - even on the coarse level. Later, you'll be able to watch the YM for your 'signal for change' and know (in advance) the direction of the ES formation BO.
+
+Really cool stuff.
+
+---
+
+Moving on to the next topic in syllabus.
+
+---
+09-01-2007
+
+Additional Signals for Change
+
+As we once again return to our regularly scheduled programming, we find ourselves now focusing on the differences which exist between continuation and change. For everyone following along, these differences exist irrespective of resolution level (Forest, Tree, Limb, etc). However, whether or not these differences apply to the trader, results from the specific resolution level traded. By example, one signal for change (an FTT) may not apply to a Forest Level Trader who looks specifically for RTL changes. This does not mean the FTT did not exist. It simply means this particular type of trader seeks only a breach of the RTL to initiate their exit.
+
+In other words, we will discuss several 'signals for change' in the subsequent paragraphs, but they might not apply to all traders. However, what everyone can do is attempt to understand these various signals in an effort to add clarity to their own monitoring process. The more areas which appear 'clear' on the charts throughout the day, the greater the comfort level for each individual trader.
+
+Left Trend Line Bounce
+
+On occasion, Price head straight up to the Left Trend Line and either creates a Volatility Expansion before heading back to the Right Trend Line, or, Price bounces right back into the channel. In either case, we occasionally never see an FTT form. (See Attached) As a result, some traders often wonder how they can know change had taken place.
+
+<img src=http://www.elitetrader.com/vb/attachment.php?s=&postid=1626219>
+
+The answer appears most often on the YM Chart. To anticipate this type of change, we begin to watch the YM as ES Price approaches the left Trend Line. For this reason, we always want to make sure we annotate the YM Chart first. Doing so insures the fact that, when we need the information from the YM, we have already laid the ground work for quickly obtaining the required information. One simply needs to 'see' a signal for change on the YM in order to anticipate the lagging change on the ES. The same skill set used to distinguish change on the ES applies directly to the YM. What is more, we can use this change signal from the YM as our trigger to initiate a reverse (or entry0 on the ES.
+
+Flaws and Formations
+
+While we do not often see a Left Trend Line Bounce carry through to a BO of the current channel (although it does happen now and then), we can now 'see' this phenomenon as a signal for change. With both an FTT and a LTL Bounce, we have both directional and Pace changes taking place.
+
+Flaws and Formations also provide signals for change. Although these changes do not last nearly as long as an FTT or a LTL bounce, Flaws do provide short term changes in both direction and pace. With formations, we can have either Direction and Pace changes, or simply Pace changes. Either we, this temporary interruption in Money Velocity does often provide opportunity.
+
+Flaws themselves result from temporary changes in Market Sentiment. As such, one can (First by accident; then by design) trade through these 'signals for change' under certain circumstances.
+
+1. Appropriate Volatility must exist within the market itself.
+
+2. The trader must have a working knowledge of the tool set required.
+
+3. The trader must be trading successfully on the required resolution level.
+
+While STR / SQU does often signal 'change' during times of trading through flaws, both the DOM and OTR Charts provide much more laser-like information with respect to where one needs to "carve the turns" while trading through flaws. As a result, I recommend applying one's focus to the broader picture unless one has developed the required skills mentioned above. Trading through an HVS provides loads of profit when done correctly. However, doing so provides an equal amount of frustration and loss when performed incorrectly- or at the inappropriate time.
+
+Formations, on the other hand, provide an excellent opportunity for traders of all skill levels to profit. With formations, we see the market 'pause' momentarily to allow all traders to remain on the 'right side of the market.' Again, using YM as a trigger for change combined with PRV provides a very powerful 'one, two punch' for knowing when to enter, reverse or hold after a formation. In addition, Lateral formations provide multiple opportunities for trading off DOM walls, back and forth, within a very specific range. Pennants require no additional input - other than ES PRV and YM. While the formations do not always provide directional change, they do provide an opportunity for the trader to gather their thoughts, regroup if necessary and place themselves back on the right side of the market. For this reason, formations hold a very influential place with the methodology discussed here.
+
+RTL Changes
+
+We all look for the BO of an RTL on increasing Volume as a confirmation or signal for change. However, additional changes along the RTL also represent other types of change. These changes may or may not provide directional change (depending on one's resolution level).
+
+An FBO provides a signal for change. For those trading at finer resolutions, the FBO provides a signal for reversing. Other traders see the FBO as simply a reason to hold. Both viewpoints work depending on how far down the rabbit hole one trades. In addition, a breach of an RTL on decreasing volume also provides a signal for change. Although not directional in nature, this signal for change indicates slowing pace in the market. Slowing pace can often mean increased risk - especially when combined with Time of Day. Again, the YM provides clues to these phenomenon - often well in advance of anything materializing on the ES.
+
+I'll try to post more in the coming days with respect to increased details on these topics, but hopefully, I've provided enough examples to get people started.
+
+---
+
+In November of 2007, Spyder told me that the effort to automate this framework with the help of Jack is hopeless and he along with his friends were leaving Tucson. However, he believed along the way he discovered something very important. He did not disclose what that was.
+
+---
+11/12/2007
+
+November - Putting it all Together
+
+Hard to believe we've reached the point in the Journey where (almost unnoticed by many) the 'hand off' had already occurred. For quite some time, each of you has had the ability to 'carry the ball' on your own - requiring little (if any) input from me. Nicely done. I commend all the effort made, and I appreciate many continue to struggle toward this end.
+
+For those who have not yet reached this stage of the Journey, no need to fret. This month's post contains plenty of information which should assist the self- analysis process in order to allow everyone to focus on the exact areas which need attention.
+
+The single greatest flaw most struggling traders have is not trading undercapitalized or using too much leverage. No, the single greatest weakness in struggling traders (and most people in general) is an inability to perform the self-analysis required, at an accuracy level needed, to focus their efforts on the correct areas of concern.
+
+M-A-D-A
+
+Monitor
+Analysis
+Decide
+Act
+
+Our self-analysis begins with Monitoring the market correctly. We begin this process with the often mundane task of annotating our charts correctly. Always, begin with the YM first because when you need the information, youll quickly find it, rather than, have to spend time performing housekeeping tasks first.
+
+We need to have the charts fully annotated  FTTs, 123s, FBOs, Flaws, Formations, channel lines and Gaussians (complete with B & R annotations) all need to exist  without exception. Why? Two reasons. 1. Everyone needs to insure the pathways needed to correctly distinguish between continuation and change have been fully constructed within the brain. Not partially, not Im starting to see it, not, Ive almost got it, but fully constructed. 2. One cannot know if one can correctly see the market signals in real time unless one can accurately annotate the market in real time.
+
+Now, some will say, they do not have the time to annotate in such a fashion. Some will say, they miss signals when they annotate in such a fashion. I say, complete and accurate annotations occupy your time (as long as the correct moments are used for annotation) avoiding the temptation to make decisions outside ones resolution level. In additions, if one has already placed all the required information on their chart, when the time comes to use that information, the trader already has that which is needed to accurately arrive at the correct decision. Now, to be perfectly clear, extremely fast markets (middle of an FOMC breakout bar) do not represent the normal context here. Think back to when many of you first started to annotate charts. Quite a few thought, How in the hell can he get all that information down, chat in the ET chat room, post in the thread and trade? As many of you came to realize, with practice and experience, the annotation process vastly improves  requiring significantly less effort (and time) than when everyone first began. Taking the time to develop this skill (producing quickly and correctly fully annotated charts) has the added benefit of automatically preventing someone from trading before they have the requisite skills to perform.
+
+Once fully annotated, one can then compare their charts with others in an effort to compare viewpoints, and to know whether this possible source of error (an inability to correctly annotate) has merit as an area which needs additional focus, attention or improved expertise. It doesnt matter how long one has practiced drawing channels (recall the story of the carpenter who built things incorrectly for 20 years), or whether or not one thinks they already have the expertise required to annotate in their sleep, everyone must know whether or not annotations should remain on the list of possible areas of concern. Quite frequently, we all have seen chart examples posted to this thread where clearly the person posting the chart doesnt yet possess the skill they believe themselves to have. It isnt for me to say what does and what does not constitute correct in terms of annotations, but each of us does know what correct looks like. All I ask now is that everyone remain honest with themselves in their efforts to focus on what must be done.
+
+November - Putting it all Together Continued
+
+Analysis
+
+Incorrect Monitoring will lead to improper analysis as surely as the sun rising tomorrow morning. As a result, we want to always make sure, not only monitoring, but also, analysis, occurs on the correct resolution level. In addition, if one has neglected to correctly annotate their charts, then one has inadvertently increased the opportunity for incorrect analysis. In the Analysis portion of M-A-D-A, we want to think in terms of what must come next, we want to anticipate the future and note the sequences which occur as the future moves into the NOW. We perform this task by simply understanding the fundamentals of the system itself. The Jokari Window, Harmonics, Pace, P-V Relationship, Flaws, Formations, Breakouts, FBOs, FTTs and 1,2,3s all represent some portion of the methods discussed within these many pages. Now, learning what these items are is only half the battle. One needs to also understand what they are not. What I often call the Flip Side of The record logic refers to the fact that a trader can often know what must come next, not by what they see in the market, but by what they do not see. For example, we all know the transitive property which states, If A = B, and B = C, then A = C. Unfortunately, what most people fail to comprehend is the very simple C also equals A. Now, using variables the examples almost appears trite, however, when applied to the real world, and to these methods, one can clearly understand how knowing the fundamentals from both sides of the record allow one to profit. For example, decreasing black volume in a downtrend means Non-Dominant movement (retrace) back toward the right trend line. At the same time, decreasing black Volume in an Uptrend means Non-dominant movement  laterally. Same color, same amplitude, but one indicates change has occurred, while the other, indicates continuation. As you can see, one must understand the fundamentals and have the ability to instantaneously see both where we are, and where we must go next.
+
+Traders must take in all aspects of data from the Monitoring Section in order to correctly analyze the signals at hand. Pace, Time of Day, News, Holidays all play a roll in what one can expect to come next.
+
+A trader must always know where he / she stands with respect to the right side of the market. Within the analysis stage, we use the signals provided by the market in an effort to constantly update our mental compass with respect to dominant and non-dominant movement. Whether one trades only dominant traverses  entering on the RTL and exiting on the LTL  or trades at an SCT skill level commensurate with the appropriate resolution level doesnt matter. Every skill level must know the right side of the market. Volume (and by their function, Gaussians) lights the way for the trader to see what comes next. The Jokari Window provides the Decision Matrix needed to correctly analyze the NOW.
+
+If a trader does not have the ability to instantaneously arrive at a correct analysis, then clearly more work needs to be done at this point in the process prior to moving to the next level. By that I mean, incorrect analysis increases the likelihood that a trader arrives at an incorrect decision. As a quick drill to aid the process of having the correct mindset, take a chart (any chart will do), and count up all the FTTs which materialize on your specific resolution level. You should note (roughly) 10% of the total bars labeled as FTTs. Since this number represents a significantly smaller number than the total number of bars in a trading day (81), ask yourself why so many people decide so many bars are FTTs in real time. knowing every bar cannot be an FTT, allows the brain to begin to look for clues which do signal an FTT. Such is the process for teaching oneself to focus on the important data, and de-prioritize (not ignore) the less important data.
+
+Decision
+
+Once the dominos of correct Monitoring and Analysis have fallen into place, the trader then needs to determine the market mode  continuation or change. I have recommended, in previous posts) looking at the market from the standpoint of waiting until a bar closes in order to determine continuation or change. Once a trader filters out the formations (which we will call areas of uncertainty) what remains is clear and unmistakable. The market either broadcasts change or it doesnt. Again, most of the day contains nothing but continuation signals (remember the Hold button?), and as a result, we (as traders) have very little to do. The market has made our decision for us  do nothing and sit on your hands to avoid doing something stupid.
+
+Here, we must insure we have followed our correct resolution level maintaining our resolution specific rule set in an effort to avoid overtrading. Since we know from our correct analysis where we stand with respect to the right side of the market, we can then know whether or not this specific signal for change applies to our specific resolution level. Do we trade 1,2,3s or do we trade FTTs, or do we trade both? Do we trade dominant traverses only (like easyrider did with rockets), or do we trade from both sides? Taking care not to make decisions based on a Single Data Element, we look for signals of change in order to take us to the next step  Taking Timely and Appropriate Action.
+
+November - Putting it all Together Continued
+
+Action
+
+The first step to taking timely and appropriate action results from knowing that you know. By this I mean, what sufficient data set provides the signal required for a trader to know the time has come to act. For some, take action means immediate clicking of the sell button as Price exists the RTL on increasing volume while trading long. For others, Action results when Price heads higher on decreasing Volume. While the sufficient data set required for take action differs greatly among each trader and on each resolution level, one thing remains fundamental to the process: Everyone must have rock solid understanding of the fundamentals involved with the methodology in order to effectively (and immediately) take action when the data indicates.
+
+Failure to take timely and appropriate action often results when a trader allows emotional baggage from the past to override their common sense. Fear or Greed become powerful adversaries when the traders psychological state opens the door. Without rock solid fundamentals no amount of willing or hoping for the next step in the process ever works. By having full and complete confidence in the methods after weeks and months (sometimes years) of correct annotation, analysis and decision making the ease in which the trader then takes action becomes perfectly clear. Self-doubt, uncertainty, guessing and the big ones fear and greed  each fall by the wayside.
+
+Think back to the beginning of this Journal when many here chose to Sim Trade (or even Live Trade) against all advice at the time. Some felt ready to take on the market, when in reality, they had not yet developed the skills needed. Clearly, many then realized how jumping ahead before fully ready hurt their development (and some even posted this same observation). What these traders lacked at the time, was a rock solid foundation of the methodology. A foundation which at any instant, in any market environment, allows the trader to know two things: when he / she anticipated correctly, and when he / she did not. Secondarily, this rock solid foundation then permits the trader to immediately take action to fix that which resulted from error. One simply cannot hope to survive, let alone profit, in an environment where ones adversaries come to the arena fully prepared  unless the trader does the same.
+
+
+So how do we go about shortening the time for each step above and thereby give ourselves the greatest opportunity for success?
+
+We begin by first looking for, and then correctly identifying, the areas which need attention. By this I mean to say, statements such as, Im confused provide no guidance as to where one might search for enlightenment. Contrast the previous statement with, How can I avoid entering on a retrace of a retrace? and now you have an exact recipe for producing successful improvement of your trading.
+
+Nwbprop used to say that his favorite time of the day was the debrief because he often learned so much during this time. Hopefully, the lessons he learned and articulated have helped others do the very same thing  debrief daily (even several times a day if need be). After all, once one can correctly identify a problem area, one can then set out to locate a solution. More often than not, youll find the solution between your ears.
+
+So we begin this self-analysis process just as we begin any journey  at the beginning  checking to see if we annotate correctly, efficiently and fully. If we do not correctly annotate, then we must begin to make changes in order to correctly build the pathways needed within our brains to see the signals provided by the market. Once the required annotations have taken place (and an appropriate time has passed allowing the brain to actually build the pathways, and not the traders setting some arbitrary deadline), we move onto the analysis phase. Here we check to make absolutely sure we know how to read the basics. Do we understand how Gaussians lead Price? Do we know consistently what must come next? Can we see (on our specific resolution level) where we are always with respect to the right side of the market? If not, then we need to go and review.
+
+The Journal is set up for review multiple times. Each pass, something which once made little sense, or appeared to come across with one meaning may appear different another time through. Why? The context has changed, and as I always say, when the context changes the answer changes. This time the change in context resulted from a change in the trader. As a result, the trader sees things differently than before, and hopefully, this difference results in an Aha!! or two along the way.
+
+Once we have answers to our questions, and the number of questions begins to decrease on a regular basis, the time has come to move to the next phase of the process.
+
+Once everyone begins to think along the lines of continuation or change, youll notice something quite remarkable. Youll actually begin to see the change forming before you note the FTT. Why? Because youll expect it, in advance, right at the point in time specified. Many of you already have this ability without even realizing it. Its just that the subconscious part of your brain hasnt let the rest of your brain in on the secret just yet. Therefore, to improve ones decision making, we need to make absolutely sure we understand the definitions of each based on our specific resolution level. Remember, we do not need to take action until Price has crossed our lines in the sand. No rush. No panic. No fear. What is more, we must learn to anticipate the possibilities which exist at the beginning of each bar, and then, learn to mentally eliminate each possibility as time passes. In such a fashion, the trader learns to mentally walk through each bar and arrive at the at some point moment where decisions occur. Arriving early results in over trading, arriving late cuts into profits. As such, mentally walking through each bar (as a drill) teaches us what must come next.
+
+Once we have placed the entire set of dominos upright, all that remains is to knock them down. In other words, we take immediate and appropriate action. If we have correctly followed the steps above, then we should have no worries at this step. However, if we allow the emotional baggage of the past to enter into the M-A-D-A process, then we need to focus on discipline. Mentally learning to build walls around these memories of poor performance is a top priority. Never focusing on ones P & L during the trading day (in fact, dont even bring it up on your screens) helps this process immensely. The market does not know when someone entered or exited, and it certainly doesnt care about what you need Price to do, so why should you?
+
+The market does its job  provides signals  and the trader does their job  push buttons. No need to do the markets job, because the market has no plans to do yours.
+
+A few may find my words not specific enough for their needs, or some may feel no need exists to follow the path described above. I cannot answer such thinking because I am not in the mind of the individual. The decision to focus on areas which need improvement remains a matter of personal choice. One need only have an honest conversation with themselves in order to easily determine the next step in the learning process. Hopefully, the ones who need the advice the most recognized themselves in the many examples, and by doing so, they can find the motivation they need to push forward.
+
+The bottom line with this wordy post is this: Learn to know what specifically provides a challenge, and then, one can seek the specific plan need to eliminate the obstacle in your path. I cant draw channels requires a completely different focus than, I cant seem to hold through the retraces. By learning to focus on the obstacles, as well as, celebrating the small success along the way, eventually everyone can learn to build upon the lessons of the past. And really, thats what this near year long journey has been all about.
+
+---
+12-03-2007
+
+November Follow-Up (If1-If2)
+
+I have hesitated discussing the IF1-IF2 Logic until this point in the Journal for one very important reason. The reason for my hesitation stems from the fact that using IF1-IF2 incorrectly, places the trader immediately on the wrong side of the market. In other words, applying IF1-IF2 to areas for which it was never intended makes no sense at best. And at worst, creates additional problems for which the trader doesn't have a viable solution.
+
+How can one use If1-If2 incorrectly? By relying on it to provide a signal when other tools should have already provided the signal for you. If1-If2 is used as a safety net, a last ditch effort (if you will), and only in such an environment, then the likelihood of incorrectly using the logic for signal generation reduces significantly.
+
+I have never used the If1-If2 logic in conjunction with an entry. The signal for determining an incorrect entry comes much sooner than any signal provided by If1-If2. The same holds true for reversals, incorrectly applying If1-If2 logic at reversal points (especially during times of 'choppy' Price action) almost assures the trader ends up whipsawing themselves right out of the market.
+
+However, one area where one can safely use If1-If2 does exist, and I have often used the logic here - even when I either miss a better signal, or fine level tools appear to not provide the clarity I feel is needed. This area is the Outside Bar.
+
+Now, If1-If2 isn't designed to instantaneously turn a trade (or a trader) from losing into profitable. Use of the If1-If2 logic allows the trader to get back on the right side of the market - period. Nothing more; nothing less. More often than not, placing yourself back on the right side of the market provides the trader the opportunity to recoup the losses generated from the time where their trade placed them on the wrong side of the market. However, this is not always the case. Remember, If1-If2 provides opportunity. One still needs to continue to monitor the market signals as time passes - before, during and after executing the If1-If2 trade.
+
+One should only ever need to execute the If1-If2 logic once per bar - with rare exceptions (such as FOMC Announcements or other News Release reaction bars). Fortunately, the market provided one of those rare exceptions today - at 10:00 AM Eastern Time. In the very rare event one does need to execute If1-If2 more than once per bar, do not allow your brain to 'calculate' how many points you have earned or lost performing the trade. Remember, If1-If2 puts you back on the right side of the market when you have missed something that would have signaled change much earlier.
+
+As a drill, try using this logic on every bar in an effort to reinforce the importance of correctly using the logic as described in previous posts (See Oddiduro's descriptions).
+
+---
+
+Q&A
+
+---
+12-03-07
+
+Q: I guess what I am wondering is whether they present a reasonable fallback position if you do not see other signs you are on the wrong side?
+
+A: Consider for a moment how you decide whether the market has signaled continuation or change. As I posted several months ago, one can perform a simple drill to determine at the end of a bar (close) which signal the market has provided. Most people following this thread will, no doubt, find themselves in a situation very similar to what follows.
+
+Some bars quite easily show continuation, while other bars quite easily show change. A third category of bars appears 'confusing' to the trader. For now, we shall name the set of bars which fall into this third category 'uncertainty.' Most of the bars which fall into the 'uncertainty' subset represent some part of a formation (Lateral, Pennant, etc.), or at worst, a flaw (Dip, Hitch, Stall, HVS, CCC). At some point after a bar (which falls into the 'uncertainty' category) another bar begins which you know as continuation or change.
+
+Since we are operating (in the above example) at the end of the bar, can easily then draw our lines in the sand differentiating between our temporary areas of 'uncertainty' and those areas which we know signal continuation or change. One then needs to do nothing but wait while Price moves out of these areas of 'uncertainty' and into the areas where we know what must come next.
+
+With time and experience, these areas of 'uncertainty' shrink in both size and number, until the trader arrives at a place where no mater what follows the current bar, the trader automatically knows what must come next. unfortunately, the transition from such a state takes more time than most people want to admit. However, for now we can use The ES Chart (in conjunction with PRV, Channels and Gaussians) to 'light the way' through an area which a trader might find falls into an area of 'uncertainty.' Rest assured that every bar falls into a category of continuation or change, but such knowledge does not help if a trader cannot 'see' the difference. As such, mentally create a place where 'uncertainty' can play itself out, while one waits on the signals for continuation or change to materialize from your own point of view.
+
+By example, How many times has the scenario pictured below occurred during a trading day? How many times have people wondered, "Is this an FTT? Do I have change here? Should I reverse?" The example drawn below (See Attached) shows Price moving quite a distance downward, and then bouncing back up off its low to close some distance above the low. The next bar opens 'inside' the previous bar. Did the YM show Change? Did Str-Squ signal? Was there a DOM Wall? Did I miss an OTR Spike? Surely many have had these same thoughts run through their mind. What I intend for everyone to understand is that no such concern need exist.
+
+At this exact point in time, things may appear 'uncertain' to may. Will price continue downward? Will Price reverse and head higher? One need not know these answers just yet. If one already has a short position, concern over 'giving back' profits already accumulated surely exists in the minds of many. In addition, if one is sidelined waiting to enter, concern over if this is a Point One (or Three) plays a role in indecision. Again, none of these concerns need materialize. At this exact point in time we have a 'Forming Pennant' pictured below - meaning, if the bar closed right now, everyone could agree we have a Sym Pennant showing on the chart. does that sound like an area of 'uncertainty' or does everyone know exactly what a Pennant looks like, and what action to take when one arrives?
+
+As a result, at this exact point in time, no need for concern exists because what must come next before one has either continuation or change is another formation. Price cannot transition from its current position unless and until it moves through a Flat Top Pennant or a Flat Bottom Pennant. Sure, Price could move very quickly from where it is now to where it plans to go, but it must transition through another point before it can break the high, or break the low, of the preceding bar. While waiting for Price to move, the trader has time to contemplate what might come next in an effort to understand what must come next. Price can move up and break the high of the preceding bar, Price can continue lower breaking the low of the preceding bar, or Price can hold steady and not move very far at all from where we see it now. If Price moves higher, then we most certainly have change. If Price moves lower, then we definitely 'see' continuation. And finally, if Price holds steady through to the close of the bar, then our forming Pennant became an actual Pennant, and we begin the whole process over again.
+
+Certainly, the market has provided other signals during this five minute bar, but no need to concern ourselves with those for now. Simply, by using only the ES Chart, we can all but eliminate these temporary areas of 'uncertainty' and transform them into periods where we simply wait to make a decision or take action.
+
+For If1-If2, simply do the drill described and 'see' for yourself where it fits in best. I believe what you find will change your outlook from one of stress to one of calm. 
+
+https://www.elitetrader.com/et/attachments/wait2-jpg.55410/
+
+Q:If I had acted on each of these change signals at the close of each bar, the net result would have been a series of losses. Is this a correct interpretation of change / continuation if one is using ES only? 
+A:You left out a couple of key points along the way, but basically, yes, The drill described in my earlier posts allows the trader to 'see' the market and differenciate between continuation or change at the end of every bar. Now, this does not necessarily mean each change signal represents a change signal on your personal trading resolution level, but that isn;t what the drill was designed to teach.
+
+Think for a moment about the Jokari Window. What does it say with respect to Price and Volume. Locate the highlighted bar below on the Jokari Window, and what do we expect to have happen? Then, what does happen? How does this differ from when the Jokari Window appears to fail? What differences exist in such a scenario when compared to what we 'see' here?
+
+As you can see, the 'drill' I posted has to do with moving people's brains around to a different vantage point. Learn to differenciate continuation from change on every bar. Where things appear difficult, determine how one might create 'boundaries' around such areas in order to 'see' when Price and Volume move out of these 'difficult' areas and into clarity.
+
+The drill isn't designed to provide a profitiable trading methodology, although, performing the drill will put one on track toward such a goal.
+
+https://www.elitetrader.com/et/attachments/highlight-jpg.55481/
+
+Q:The Jokari window appears to fail several times. Is my interpretation of the Jokari window incorrect or are we actually seeing it fail? Is this just another way of saying "we didn't see what we were expecting therefore we have change"? 
+A:For now, stick with the Dominant Traverses and apply the Jokari Window. Non-Dominant traverse represent a different context. As such, we want to handle them differently. Again, how does the example yesterday (where we 'see' the Jokari Window [when applied to a Dominant Traverse] work exactly as anticipated) differ from an environment where we appear to 'see' the Jokari Window fail when applied to a Dominant Traverse.
+
+Differences do exist between the two examples described above.
+
+Q:The whole point is in my opinion that many aspects of this method are very subjective. (can be interpreted in different ways). Then afterwards it's easy to pick out the right one.
+A:The above does not fall under the definition of subjective. The above simply means you haven't learned to differentiate in real time. A world of difference exists between what skills you posses now compared to what abilities you'll have in the future. However, nothing changed in the interim between now and some point in the future, except for the trader.
+
+This system provides binary solutions which must fall into sequences according to certain contexts. Change the context, and the sequences required also change. As such, your interpretation of the world comes from your mental filter as you asses data from your current vantage point. Add in a few 'aha! moments' along the way, and the same data, the same posts, the same instructions, somehow appear 'changed' from when one first interpreted the data.
+
+Proof of this occurs quite frequently within this thread. One need look no further than the numerous posts which have indicated an altered perception upon additional reviews of old threads and posts. Where one interpretation existed the first time through, now (after adding to the skill set) a second, more accurate, perception exists - some times 'augmented' other times simply 'altered' - from what one 'believed' before.
+
+12-10-2007
+
+Q:Referring to dkm's post, by different context do you mean expecting the declining volume and current direction (retrace) to continue until +PRV or were you getting at something else? 
+A:Not only the above, but also, keep in mind non-dominant retraces also form out of lateral traverses. It is during these times when we often see the /\/R2R2B or /\/B2B2R Transitions. Lastly, the +PRV we anticipate could form out of either Red or Black Volume depending on where one finds themselves in the channel.
+
+Q:so how does this help me anticipate the difference between the bar that continued and the bar that reversed?
+A:Because when trend abnormalities (flaws, formations pauses, slowing) begin to appear, we know to begin to look for 'end effects' while monitoring. Think in terms of 'sequences' of events. Before when can have a sentiment change what must happen first? Enough people need to decide, "Hey, we need to head the other direction here." Before the number who feel this way reaches critical mass, we have clues resulting from insufficient numbers of these traders.
+
+Watch and 'see' the difference between strong, nicely moving trend on increasing Volume (in the beginning of a Price run) compared to how Price reacts near the end of a Price Run.
+
+12-18-2007
+Q:[1] The point 1s that you have drawn in that coincide with previous pt3's in the channel: are these drawn in hindsight or as they are developing? Typically in the past we have fanned at these "channel walkout" points and Im not sure how you'd recognize the need to begin a new, shallower channel at these points. Have you given up fanning in lieu of beginning a new channel at each pt3 ?
+A:I 'recycle' my Point Three into a New Point One, rather than, use the Original Point One because I 'see' the market in terms of 'rolling through' various points instead of starting and stopping on those points of change. I annotate my channels in real time, and when Price breaks a RTL on decreasing Volume, we often have yet to see the end of the current trend. In other words, the channel needs changing because the trend did not change. When a particular channel continues on for quite some time, I may need to use the most recent 'trough' of Price (most likely a flaw, but could be an FBO point) for the New Point One - rather than go all the way back to the Point Three. This is the way I fan my channels as I feel it gives me the best view of the actual market. Others, who may view things differently might draw their fanned channels differently. I posted on this topic before. You may want to review that post to see the specific examples I use.
+
+Q:[2] Are there any practical advantages in drawing/recognizing pennants in regards to trading them? The ones you have drawn very rarely follow their 'universal TA' application in breaking the horizontal--which is not surprising as they are only 2-3 bars. I understand that these are signified by decreasing volume, so naturally you'd wait to see increasing vol to determine direction--but isnt this always the case?
+A:I don't subscribe to any Universal TA applications with respect to Pennant formations. As I have indicated in the past, Pennants create a place where one can watch the market briefly pause, as it provides an opportunity for those studying these methods, to know the right side of the market. By using the YM as a 'trigger' for trend direction, one can often enter the trade using the ES - prior to - actual Formation BO. Trading within these formations requires use of the fine level tools. Finally, no. One does not always see increasing Volume on a formation break out. In addition, even with increasing Volume, Formation FBO's occur. Some of these formation FBO's involve changes in market sentiment - while others, do not. 
+
+Q:[3] Quite a few of the FTTs you have drawn in toward the end of the day (1:30-3:30) are also VEs on smaller fractals, including the shallower channels referenced in [1] above. Does this not defeat the purpose of the FTT in the first place? Every (or almost every) FTT we get can be drawn to be a VE on a shallower channel. Have I misinterpreted the ftt as a change signal of trend, when in actuality it only signifies a change in pace? 
+A:Most 'shallower' channels become higher fractal channels once one annotates an 'accelerated channel' inside them. I continue to leave these 'shallower' channels in place for those trading on different resolution levels than my own. technically, one can always find another channel up the totem pole, but that really isn't the point of this methodology.
+
+FTT's do not signal a change in pace. They signal a Change in Sentiment. How long this sentiment change remains in effect, and how far Price travels in the process has nothing to do with an FTT. That domino has already fallen. One then needs to look for the remaining dominos in the sequence in order to determine what must come next.
+
+
+
+---
+
+
+The journal ends
+
+---
+01-03-2008
+Hard to believe a year has passed. What a truly remarkable journey it has been. One year ago, I can honestly say I failed to anticipate the high level of interest generated by the Journal (over a million page views). However, interest alone does not quality make. All those choosing to undertake this journey â knowing the significant effort required to do so â deserve the credit for their success and the success of this discussion. I very much appreciate the time, energy and contributions made by everyone involved. In addition, the tireless efforts of the Moderation Staff (notably â Baron, Joe and Magna) often go unrewarded. I appreciate their efforts over the last year keeping the discussion on topic and relatively flame free. Lastly, the professional courtesy afforded within the confines of this discussion stands out as a model for success. I appreciate everyone maintaining such high levels of professionalism throughout the year.
+
+While many still endeavor to âseeâ the light at the end of the tunnel, without a doubt, everyone has witnessed a change â both in themselves, and, in the other thread participants. Can anyone honestly look at any chart the same way again? :D This simple change in mindset represents the fundamental alteration required to move forward with this process. For some, the mind has yet to âshiftâ to the new way of viewing the market. For others, this shift occurred long ago. Wherever one sits along the learning path, they should draw confidence from the fact others have traveled the very same road on their way to success. In other words, nobody need feel left out, left behind or left needing more.
+
+While a tendency often exists to seek out that one next tool, one perfect indicator, and one all knowing guru which can provide that final clue towards profitability, such a journey wastes time and provides nothing more than improper focus. All everyone has ever needed exists prior to the creation of this Journal. As long as an individual has ingrained within themselves the fundamentals required to trade the system, then all that remains is for the trader to focus on themselves as they battle their internal demons â fear and greed. You are all much closer to the end of the journey than the beginning â much closer than any of you realize. As everyone should have learned by now, The Journey really is more important than the destination.
+
+Clearly, much work needs accomplished before everyone reaches their own personal trading goals. In addition, the collaborative iterative refinement process provides benefits to all participants as they follow the Medical School Paradigm of âSee One. Do One. Teach One.â To that end, I have opened âThe Iterative Refinement Journalâ in an effort to provide an environment conducive to the learning process. While I still plan on taking a much needed (and long overdue) respite from posting, I do plan on contributing to the process from time to time.
+
+Again, thank you all for your contributions, focus and eagerness to participate. I wish everyone tremendous success in the not too distant future, and look forward to the opportunity to meet each of you (one day) to shake your hand for a job well done.
+
+Good Trading to one and all.
+---
+
+At this point Spyder ended all attempts to automate this framework and returned to discretionary trading. His timing could not have been any more impecable as in that era, the greatest year of trading was upon astute traders. While he started another journal on ET, he was actively trading. In March, he gave me and several others a demonstration on an entire day of trading. This time he was not actively trading but describing all the topics that he covered in his journal in great detail. He told me personally that he will return to Tucson and resurect his automation project with Jack as soon as he has amassed ten million dollars in his account. He went to Tucson on May 2010!
+
+In 2009 and possibly in 2010, he attended Trader's Expo in Las Vegas and NYC. I did not attend any of these events. He conducted seminars for many who came to know him from his posts on ET. Apparently, he WOWED nearly everyone in attendance.
+
+On 07-05-2009, he started a new journal on now a defunct site http://www.traderslaboratory.com. This time, he discarded YM 2 minutes, DOM, T&S, and STR/SQU. By this time, Jack had introduced the two bar configurations which Spyder heavily emphasized in this jornal. Additionally, containers, Gaussians, lateral formation and movement were covered in detail.
+
+Here is his first post:
+
+-------
+07-05-2009
+Volume leads Price. Always. And without exception.
+
+In order to comprehend how the above statement (both in concept and in practice) represents a true and accurate assessment of market dynamics, a trader needs to understand the basic structure of all markets and how such markets operate. Since all markets represent a fractal nature, it turns out, Mandelbrot had it right all along. By correctly and thoroughly applying a framework, in an effort to ‘see’ the various fractals operating on a market, a trader can begin to see the Price / Volume Relationship at work – all day, every day.
+
+Succinctly, unless and until the components of one fractal reach completion, the next slower fractal cannot begin. It trading terms, unless and until the Volume Cycle Sequences reach completion, the current Price Trend cannot end.
+
+In general terms: if Volume is increasing, then the Price Trend is continuing.
+
+Such is the essence of the Price / Volume Relationship.
+
+Much debate has ensued over the years with respect to whether or not Volume represents helpful and / or useful information with respect to understanding Price change. In addition, those individuals who do find value in Volume analysis have long argued their viewpoint for the best methodology for divining the information from Volume itself. For those interested in continuing such discussions, I recommend reviewing the plethora of threads already in existence as I have no plans to engage in yet another long drawn out Lincoln-Douglas, Presidential or Academic style debate.
+
+Rather than create yet another environment for posting opinions or sowing the seeds for epic battles over dogmatic philosophies, my goal here is to provide a framework, for anyone with an interest, to learn how to learn to ‘see’ the Price / Volume Relationship at work as shown through the fractal nature of all markets. In other words, this thread isn’t about me teaching people to trade, ‘calling’ trades or seeking converts to a new religious cult. This thread is about the individual trader developing the skills needed, and the knowledge required, to learn to trade based on what the market says, instead of what the trader believes (or I post).
+
+So, what can one expect from this thread?
+
+Over the next few posts, I plan to detail the fundamental building blocks used in order for a trader to thoroughly, correctly and consistently annotate a chart across three separate trading fractals. By learning to see the visual cues provided by Price and Volume (Trend Lines and Gaussians), a trader can develop the ability to see the Price / Volume Relationship at work. I expect a number of questions with respect to the need for me providing clarification on a number of posts moving forward. Everyone should feel free to post as frequently as necessary in order to completely comprehend the various aspects of The Price Volume Relationship as presented. I encourage active participation from those attempting to learn.
+
+In addition, everyone can expect to see plenty of information which flies in the face of conventional wisdom and long held belief systems. Contradicting conventional orthodoxy and religious dogma, when it comes to individual trader beliefs, often creates an almost visceral response from those who feel (for some unknown reason) threatened by the mere discussion of alternative viewpoints than exposed in the mainstream literature. Again, I have no desire to debate the validity of that which I use to trade on a daily basis. Anyone who feels they ‘know best’ or simply considers the information already presented devoid of value, should stop reading immediately.
+
+To reiterate, this thread will not teach you to trade. If you are looking for a canned set of rules for entry and exit, look elsewhere. However, this thread will teach you to learn how to teach yourself to trade using the only tools you’ll ever need – a chart and your own brain.
+
+Lastly, the market speaks on every single bar delivering its signals to the trader in a timely fashion – and well in advance of the next trend. It turns out; one need not know how long a particular trend will last. One only need know the signals for when a particular trend has come to an end. As all trends overlap, where one trend ends, the next trend begins.
+
+The basic principles involved in learning The Price / Volume Relationship require no more than a few paragraphs to articulate. The repeated and consistent application of those principles onto the market represents the bulk of the effort required of the individual.
+
+To Be Continued ....

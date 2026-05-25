@@ -1,0 +1,69 @@
+Great questions.
+
+I can only answer from my trading perspective.
+
+1. SFC
+From my experience and Spyder's teachings, you will only look for this signal after point 3
+or peak volume. We can break it into categories:
+a. High volume on compressed bar as we saw several examples of in this session. We can define
+compression as volatility (high - low) is a fraction of last high volume\high volatility bar.
+Perhaps the fraction can be 50% or lower
+b. Testing of the high volume\high volatility bar with low volume and\or volatility.
+c. If there is a Formation of a lateral by a peak volume bar that has a very high volume\high volatility, then failure
+to exit that lateral or having a FBO of it can be classified as a SFC. This could be difficult to model.
+d. Extreme peak volume. I have seen countless examples of very high volume in one direction being immediatly reversed.
+
+I don't know if this covers all the invariants - if at all!
+
+2. P2 > P1
+From my experience, more often than not yes.
+
+3. Retrace vs. reversal
+Spyder actually answered this specific question in his TraderLab journal. The only way to know
+for 100% certainty is if the price goes above/below point 1.
+
+4. Fractal promotion
+I believe this very much is dependent on P2. If P2 is significantly higher (say 50% <=), then
+the fractal is promoted.
+
+5. Event vs. sequence driven
+Spyder told me in a phone conversation that when asked he said the framework is
+very much event driven. However, sequences or order of events (OOE) is so woven into
+the fabric of this framework that both terms maybe one and the same.
+
+6. Volatility
+I can't fight the image. It was created by MAK and he accumulated large number of bars with their volatility and volume.
+What the data showed which is more often than not,
+volatility varies linearly with volume and vice versa.
+
+7.  Why do laterals work?
+I really don't knnow. Does the reason matter? :)
+
+8. What invalidates dominance persistence?
+Well, perhaps a high volume R2R
+
+9. Was Spyder actually trading probabilistically rather than deterministically?
+The impression that I got from speaking to him that it was the latter.
+
+10. Did Hershey fundamentally misunderstand his own discovery?
+In August 2003, Jack was demonstrating his trading prowess to a group of us
+in a Paltalk room. I did not know Spyder at the time but he may have been one
+of the participants. Jack took one sim trade in ES. I can't recall it was either long
+or short. The market went this direction for one or two bars and then against him.
+He continously told us that it will turn around. It did not! He ended the session by 
+saying that he needs to rest. We never saw him in that room again. I really don't think
+he really knew how to trade. It is very possible that he did not even invent this framework.
+Spyder mentioned to me a few times that from what he could gather, Jack learned it from
+a fellow engineer at IBM. As I mentioned before, Jack very much valued complexity and expended a lot
+of effort in creating it. I don't want to minimize what Jack did. However, it is best to 
+know thet truth.
+
+11. What is the minimal irreducible state representation?
+Great question! I think split volume was Spyder's effort in this path.
+He truly believed that a volume flip in one bar was the ultimate signal.
+The tests that I ran in his presence invalidated that theory.
+
+I think I will have to post more charts and let you come to your own conclusions
+regarding these questions.
+
+------

@@ -1,0 +1,66 @@
+Now, we get into the actual trading narratives.
+
+---
+GMAI gapped down huge (-13.9%).
+
+Volume exceeded dry up levels at 9:41 AM triggering an alert from my monitoring and charting software (Quotetracker).
+
+MACD: -.2057
+Stoch: 10.3348
+Price: $12.23
+
+While it is true, Volume exceeded Dry Up (DU) prior to 11:00 AM, we do not take this trade. Remember, we look for 'price improvement as well, and we do not have that here - quite the opposite. Therefore, we eliminate GMAI from current consideration and focus on the other stocks in our list. The next logical question would be: "Couldn't we have shorted GMAI?" The answer is "Yes", but we have a very good reason for not doing so.
+
+Jack Hershey briefly mentioned the ability to short stocks with his system in the thread I posted regarding methods for daily analysis. Jack was unable to expand on these 'shorting methods' prior to the thread being closed. The VAST majority (in fact almost all) of the documents and posts refer to The Jack Hershey Equities Method as a 'trading from the long side only' strategy. The majority of this journal will focus on the long side as well.
+
+---
+
+More:
+
+---
+The 11:00 AM cutoff has passed without providing a trade based on our criteria for entry. No trades for today. Since we have no trades to monitor (from previous trading days), time to unplug and pursue 'non-trading' activities. Always good to have a balance in life.
+
+I normally create my lists around 10:00 PM Eastern Time for the next trading day. I will continue to make them available around that time each evening.
+
+A Note on GMAI: Since we strive to reach a goal of 10% on each trade we take, keep track of GMAI to see if we WOULD have reached our goal. At $12.23, we would need the price to reach $11.00 before rising to $12.84 (stop loss) within 4 days time.
+---
+
+And:
+
+---
+Unless I have stocks to monitor from a previous day, I walk away at 11:00 AM if no signals to trade occur. I might check back after the close to see what happened with trades I did NOT take (for failing to meet all the necessary criteria).
+
+Today, I looked at the chart of GMAI after the close and noticed a few things. First, price has continued to fall, but both MACD and Stoch turned around in the last hour. Is this a change in trend? or short covering? Second, volume continued to decline in pace until around 1:00 PM when volume increased again. Is this the P,V relationship at work? The market should provide the answers to these questions tomorrow.
+
+Keep in mind that we want to see actual volume exceed DU Volume by 11:00 AM. It is rare to have a stock that makes FRV by EOD without making DU Volume by 11:00 AM. From Don Cameron's MSN Web Site we see the percentage of volume (on average) that occurs at times throughout the trading day.
+
+10:30 a.m. 0.25
+11:15 a.m. 0.33
+12:15 p.m. 0.5
+1:15 p.m. 0.6
+2:15 p.m 0.7
+3:15 p.m. 0.9
+
+With a third of the volume in any stock occurring by 11:15 AM, it follows that we should see DU Volume by 11:00 for stocks making FRV by EOD (FRV = 3 times DU).
+---
+
+Spydertrader proceeded to journal every trade that he made from late September 2004 until end of the same month in 2005. He closed this journal with posting the full results of these trades in an Excel spreadsheet.
+
+In the span, the results were as follow:
+
+Number of trades: 85
+Number of long trades: 80
+Number of short trades: 5
+Number of winning trades: 52
+Number of losing trades: 17
+Number of wash trades: 16
+Percentage of winners: 65%
+Percentage of losers: 21%
+Percentage of washes: 14%
+Average winning trade: 5.89%
+Average losing trade: -1.93%
+Max winning trade: 17.6%
+Max losing trade: -5%
+Total return: 273.4%
+Starting capital: $50,000
+Final capital: $136,500

@@ -1,0 +1,51 @@
+On 12/29/2006 he wrote:
+
+---
+As promised, I have split off the Futures trading Discussion into its own Thread in an effort to minimize the level of confusion between Hershey Equities and Hershey Futures Trading. Jack now refers to Equities as PVT and Futures Trading as SCT. However, we do not concern ourselves with SCT at the present time. In fact, SCT remains far removed from the place where we begin our Journey. While we may consider SCT as our destination, The Journey begins with the FTT (Failure To Traverse).
+
+What is the FTT? And why is it so important? The following posts provide a brief overview of how the FTT operates. Please review the posts (a few times to make sure you have things straight in your mind) before continuing further.
+
+FTT discussions (#1):
+---------------------
+Trends exist in every trading vehicle, and on every time frame. Whether the current trend is (or will be) of short, intermediate or long duration I cannot say in advance. However, one doesn't need to know how long the current trend plans to remain intact. One only needs to know when the current trend changes in order to bank profits.
+
+First, lets look at a trend. Wednesday's ES Chart trended quite nicely throughout the entire day. More importantly both the orange and blue (thick) trendlines were drawn in a whole day in advance. Ridiculous? Far from it. Scroll back a few posts from the above linked chart to locate Thursday's ES Chart and match up the trendlines for Wednesday. No magic beans, no voodoo, no 'hindsight' analysis. Clearly the trend continued from Tuesday on into Wednesday. Such an analysis remains unmistakably clear. Once a trader has determined the dominant trend direction, one simply need to wait for the signals in order to anticipate the trend change.
+
+The FTT (Failure to Traverse) marks the turning point of a trend, and more importantly, a change in trend direction. Whether the change in direction continues for a short, intermediate or long term doesn't matter. Once one locates the FTT, one simply enters and monitors for the sequences of events to unfold in an effort to determine the next action (hold, reverse or exit).
+
+How do you know which actions to take? The market tells you in advance.
+
+What follows an FTT repeats time and time again independent of trading vehicle and time frame monitored. After an FTT manifests, we have three possible results: 1. an FBO (Failure [of Price] to Break Out), 2. a BO ([Price] Break Out) or 3. another FTT (Failure of [Price] to Traverse). Which of these occurrences materializes also maters not, as the trader profits first from the price changes occurring between the FTT point and the resulting 'end effect' (FBO, BO, additional FTT). The trader profits second from the resulting actions taken (Exit, Hold or Reverse) once the 'end effects' of the FTT play out.
+
+'Seeing' the markets in this manner causes a paradigm shift in one's trading. As a result, one begins to move from a "win / loss" mindset into a "profit a little / profit a lot" viewpoint. Additional tools exist (and have associated documentation throughout ET) to 'fine tune' the analysis. However, all one really needs is Price (and for those of us less skilled, Volume) in order to 'see' these trend changes in real time, and more importantly, to extract profits.
+
+I understand completely the almost instinctual response many traders have to even the suggestion that one can 'see' into the future and correctly anticipate future price direction. To understand the differences between prediction and anticipation one needs to simply alter the way in which one views, not only the markets in specific, but all problems in general. Allow yourself, for one brief moment, to observe a situation from a different point of view. Set aside, for the time being, preconceived notions and 'truths' to which all traders hold dear. Consider, for a second, that what i have posted here actually has merit. After all, you have seen it before Surf ...
+
+Monitor the following symbol for a while, and note what precedes a Failure of Price to respect a trendline. The market provides an early warning for this phenomenon. Some people have named it FTT (Failure to Traverse). I have noted two such occurrences on the daily chart for RNOW, and a couple of others exist as well. Simply, add the trendlines (not drawn in) to locate the early warning. Note also, the dates each colored trend line made its way onto the attached chart. See how price respects the trendlines and the 20 SMA (circled areas). How the FTT and trend line use relate to profitable trading has recently been discussed at the end of Journal II.
+
+FTT discussions (#2):
+---------------------
+Monitor the following symbol for a while, and note what precedes a Failure of Price to respect a trendline. The market provides an early warning for this phenomenon. Some people have named it FTT (Failure to Traverse). I have noted two such occurrences on the daily chart for RNOW, and a couple of others exist as well. Simply, add the trendlines (not drawn in) to locate the early warning. Note also, the dates each colored trend line made its way onto the attached chart. See how price respects the trendlines and the 20 SMA (circled areas). How the FTT and trend line use relate to profitable trading has recently been discussed at the end of Journal II.
+
+FTT discussions (#3):
+---------------------
+Rather than post these points (and as a result, find myself involved in a flame war over accusations of hindsight trading), I'd rather provide you the 'quick and dirty' methodology behind both futures and equities. This way, you can 'see' for yourself as these signals develop (in both equities and futures).
+
+The process begins with drawing channels correctly. Now, I don't mean to suggest the 'Holy Grail' exists simply by drawing lines on a chart. However, I drew in yesterday both the dark blue (up trend lines) and the purple (down trend lines). I added the 'increased volatility' lines (also dark blue) as the market moved higher this morning. As you can see, whether price respects these areas of support / resistance often provides signals for anticipated future price direction. For those traders who enjoy the use of 'Pivot Points' in their trading, channels are nothing more than 'dynamic' pivot points. In other words, the support / resistance levels change over time.
+
+Next, add the 20 SMA to your charts if you haven't already done so. Time and time again (in both futures and equities) price finds itself influenced (one way or another) by the 20 SMA (thick bright blue line).
+
+Once you have the dominant trends in place, you then move onto looking for the traverses. I use red and green lines for the traverses (as seen on the chart). I cannot stress enough the importance of knowing where price sits with respect to the dominant trends. Without knowing where price falls within these trends, one cannot locate the FTT's (Failure to Traverse) - they key to trading the Hershey Methodology profitably.
+
+In the attached chart, we have two larger trends taking place- The dominant down trend (continued form the previous day) represented by thin purple lines, and the non dominant (at present) up trend (represented by dark blue thin lines). To locate an FTT within these specific trends, you need to see where price fails to traverse (FTT) when moving in the same direction as the dominant trend. Monitor the traverses (green and red lines), and when price fails to reach the other side of the channel, you have an FTT (again when moving in the same direction as the dominant trend).
+
+I have color coded the FTT ---> FBO / BO runs in order to more easily recognize the trends in which they occur. The Dark Purple, Light Purple, Bright Blue and Black FTT's mark the downtrend (thin dark purple lines). The Red and Orange FTT mark the up trend (dark blue thin lines). The yellow lateral channels (what Jack calls CCC [convergence, congestion and centering] in futures) represents areas normally found after a trending move.
+
+Many other tools have a place for assisting the trader to traverse the dominant and non dominant channels (DOM, Stretch / Squeeze, 2 minute YM Chart, MACD Histogram (5,13,6) Stochastics (5,2,3) and (14,1,3) and Time and Sales). However, I have not included those tools here, nor where one might find the most appropriate time to use these tools. Once you locate the FTT, you enter in the opposite direction of the trend. We do this, because when we have an FTT, we know either an FBO, or a BO (again in the opposite direction) follows. This set up occurs time and time again in both equities and futures.
+---
+
+Prior to this journal, Spydertrader referenced the work of Nick Schmitz which you thoroughly analyzed in the above mentioned prompt:
+
+12/30/2006
+---
+Back in the mid-1990's, one of Jack's students coded an automated Equities Trading program. The student gave a copy of the program to Jack, but Jack never used the program. For those of you who have read the USENET and MSN posts, Jack referred to this program as 'The Floppies.' By clicking the link below, you can download a .zip file containing a copy of this code (in the Floppies Folder). I have yet to experience any success getting the program to work - meaning I cannot turn the thing 'on.' :D Perhaps, some of the more experienced programmers who follow these discussions will have more success than I. Should anyone have success translating the code (and / or getting it to work), please let me know.

@@ -1,0 +1,62 @@
+In a later post in 09/26/2004, he posted:
+---
+Jack Hershey provides a detailed explanation of his methods and how to go about the process. Rank is a function of both the number and strength of cycles exhibited by the stocks we look to trade. The higher the rank, the stronger and more frequently the stock price has moved for an individual equity.
+
+The first function of a 'rank' differentiates the stock from those without rank. We create our 'Hotlist' out of stocks with ranks. We eliminate stocks from consideration that have no rank.
+
+Jack recommends dividing ones capital into several 'streams' of money enabling the trader to maximize his / her money velocity. A trader uses one of the streams of money on one day, and subsequent streams for the following trades. Should the system trigger buy signals for two equities on the same day, Jack advises trading the higher ranked stock.
+
+It is for the above two reasons we calculate rank - first to focus on the best candidates to trade, and second, as a tie - breaker.
+
+As to why you have a different rank that I posted: I probably used an older version of my Chart Script without realizing. Thank-you for calling it to my attention. Review the link posted above to see how Jack describes completing the daily analysis sheet, and you should have a complete understanding of rank.
+
+Hotlist: Jack teaches (in his stocktables.com lessons) to create three lists of ten stocks out of his 'initial universe' obtained using the criteria I posted earlier in the thread. This method has the effect of automatically scoring the stocks. The three lists of ten stocks (30) is then used to create the Hotlist. It is for this list (Hotlist) Jack Hershey teaches us to calculate the dry up for each, and if a stocks volume is in dry up the day before and exceeds dry up volume by 11:00 AM, we have a signal to go long (other criteria also apply - see criteria above). I have found that by keeping the daily Hotlists and merging them to create what I call a 'Final Universe' list we have more stocks in dry up the day before, and more opportunity to trade. As a result, I calculate the dry up levels for all my stocks in the 'Final Universe list' adding to it any stock from that Hotlist that was not previously in the 'Final Universe List.' Stocks in this list that exhibit dry up volume on the day before are placed into my 'Watch List.' This list of stocks is what I watch each morning.
+
+Hopefully, the above provides some clarification for you.
+---
+
+On 09/27/2004 he wrote:
+
+---
+We use the daily charts to look for the above principles. Each morning, I load my watchlist into Quotetracker to monitor Volume and Price. I set the alert functions in the Quotetracker Program (available at http://www.medved.net/quotetracker/ ) to signal an alert when volume has reached Dry Up Levels in each particular stock. If dry up levels are reached prior to 11:00 AM, I look at the MACD and Stochastic Indicators to check for the appropriate levels (settings and levels posted in Methods sections of this thread - same settings for the time frames I use). The time frame I use here (Jack calls them 'fractals') for monitoring is 30 minutes. Jack advises monitoring on one fractal and entering a trade on the next shortest fractal. Keep in mind that Jack phones his orders into his broker and uses market orders to enter into a trade.
+
+Although I have held a stock for under a day (because it reached my target price in under 4 hours), I do not 'Daytrade' these methods. Jack teaches a trading cycle of 6 to 8 days. For this Journal, I use a 4 day cycle. A shorter cycle falls in line with Jack Hershey parameters, as Jack has often suggested that increasing the number of cycles (reducing the hold time) improves money velocity. I have no doubt that one could create a successful daytrading strategy using Jack's Fundamental Teachings as a foundation for such a trading system.
+---
+
+In another post on the same day, he wrote:
+
+---
+The concepts of Dry Up Volume (DU), First Rising Volume (frv) and Peak Volume are continuing themes throughout the teachings of Jack Hershey.
+
+I have seen Jack define the three concepts as follows:
+
+du Volume: Lowest volume prior to a volume breakout
+frv: 3 times du Volume
+Peak: 2 times frv
+
+We want to enter a stock as volume begins to break out. Since stocks that hit du Volume by 11:00 AM NORMALLY continue on to reach frv by the end of the day. Jack uses this 'pro-rata' approach to anticipate the volume and price breakouts for a particular stock.
+
+Last November, many of the stocks on the Hotlist were in dry up. However, beginning in the spring and continuing through the summer until now, few (if any) of the Hotlist stocks were in dry up. As a result, I created a 'Watchlist' containing previously hotlisted stocks monitored from my "Final Universe List". This watchlist frequently has between 8 and 13 stocks already in dry up (using several different dry up calculations). In the last 30 days, only two stocks appearing in the Hotlist have also been in dry up (TASR and CRDN).
+
+Since Jack uses an 'eyeballing' approach when 'bulking' stocks through clearstation after creating his lists at the stocktables.com web site, his calculation of du Volume should differ from the various other methods for calculating dry up. From Jack's Usenet Posts, I have seen him use "Three Stages of Dry Up." These three stages are TC2000 (Version 3.0) Equations that return DU1, DU2 and DU3 lists. A search of the Elitetrader archives yields several results for calculating dry up levels ('eyeball' lowest volume, 30% of 65 day average volume, 5 day average volume before price breakout, average lowest volume in six months, average 20 days before breakout). I hope to determine the 'best' method for du Volume Calculation by the end of this year. It is possible that the divergences noted in previous 'Hershey Equities' Discussions could have resulted from the varying methods of dry up calculation including Jack's own varying methods. 
+---
+
+Once more on the same day, he wrote:
+
+---
+For clarification purposes:
+
+FRV = 3 times Dry Up (DU) Volume. It is the First Rising Volume (FRV) that causes the price to break out. We use DU Volume by 11:00 AM as our indicator that FRV is LIKELY to occur - since stocks that hit their DU Volume by 11:00 AM NORMALLY reach FRV by end of day. 
+---
+
+Again on the same day:
+
+---
+[Question from another poster]:
+how do you cull that to the final five (or whatever the number ends up being - in your example above it was five). Are those five the only ones out of the three lists of ten that meet the requirements you list for float, volume, etc (I think you listed four)? 
+
+I apologize for my confusion. Yes, I understand the question now. Thank-you for the clarification. Today's Hotlist contains only stocks that meet our selection criteria. We start with some 10,000 different companies narrowing the field to about 100 or so from the stocktables.com web site using the criteria mentioned previously (high eps and rs rank). We then narrow the field further to 30, and finally to 4. I have seen the Hotlist contain as few as 2 stocks, and as many as 15. We arrive at our Hotlist by running all 30 stocks (from the three lists) through the Chart Script at Wealth-Lab keeping only those stocks that have a rank (at this point we were left with five stocks). Then we check our final exclusion criteria (float, positive EPS, etc.) to make the final cut (at this point we would have 4). Jack Hershey monitors his Hotlist to look for stocks to trade based on the parameters previously mentioned. I compare the Hotlist to the 'Final Universe' list (attached to a previous post) comparing DU values for each stock (via Chart Script) to the previous trading day volume. Any stock in the Hotlist NOT already in the final universe list, I add and monitor daily. Any stocks from the 'final universe list' in DU I place into the 'Watch List' and monitor via Quotetracker.
+
+I hope that clears things up. Again, I apologize for my misunderstanding.
+
+---
